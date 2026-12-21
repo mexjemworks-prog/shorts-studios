@@ -24,8 +24,32 @@
     "Ignaz Semmelweis",
     "Birsa Munda",
     "Tsutomu Yamaguchi",
-    "Wootz steel"
+    "Wootz steel",
+    "Lachit Borphukan"
   ],
-  "pending": {},
-  "posted_no": 4
+  "pending": {
+    "20261221_1831": {
+      "path": "/home/runner/work/shorts-studios/shorts-studios/history-studio/output/20261221_1831.mp4",
+      "title": "Lachit Borphukan: Mughal Sena ko Harane wala Ahom General | Bhoola Hua Itihaas #5",
+      "tags": [
+        "lachit borphukan",
+        "battle of saraighat",
+        "ahom army",
+        "mughal empire",
+        "assam history",
+        "history shorts",
+        "itihaas ki kahaniyan",
+        "indian history"
+      ],
+      "description": "Discover the gripping story of Lachit Borphukan, the legendary Ahom general who commanded the naval Battle of Saraighat in 1671 and thwarted the powerful Mughal forces.\n\nFacts from Wikipedia: https://en.wikipedia.org/wiki/Lachit_Borphukan\nIllustrations are AI-generated (storybook style).\n\n#LachitBorphukan #AssamHistory #Saraighat #ItihaasKiKahaniyan #Shorts #Shorts",
+      "check": "Source: https://en.wikipedia.org/wiki/Lachit_Borphukan\n\nClaims used:\n- Lachit Borphukan was an army general known for commanding the Ahom Army.\n- He won the naval Battle of Saraighat in 1671.\n- He thwarted an invasion by Mughal forces under Mirza Raja Ram Singh I.\n- He died in April 1672 and is a symbol of Assam's historical autonomy.\n\nNarration:\n1. Itihaas ki ek aur kahani, jo tumko shayad hi pata hogi... ek aisi mahayuddh ki jismein ek choti si sena ne vishal Mughal fauj ko hila diya.\n2. Par ek problem thi - samne khadi thi duniya ki sabse taakatwar Mughal sena, jiska netritva Mirza Raja Ram Singh I kar rahe the.\n3. Tab kamaan sambhali ek naye commander ne, jinhone Assam ki raksha ke liye apna sab kuch daav par laga diya.\n4. Lekin asli kahani toh ab shuru hoti hai... 1671 mein ladhi gayi Battle of Saraighat mein unhone paani par aisi chaal chali!\n5. Unki naval fleet ne aisi ranneeti banai ki Mughal nau-sena ko buri tarah haar ka samna karna pada.\n6. Isi mahan vijay ne unhe Assam ke itihaas aur wahan ki swatantrata ka sabse bada prateek bana diya.\n7. Roz ek bhoola hua itihaas - kal ki kahani aur bhi shocking hai, subscribe karo!",
+      "no": 5,
+      "run_id": "50868497383",
+      "file": "20261221_1831.mp4"
+    }
+  },
+  "posted_no": 4,
+  "made_slots": [
+    "2026-12-22-am"
+  ]
 }
