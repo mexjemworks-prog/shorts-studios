@@ -1,0 +1,85 @@
+name: Check approvals and post
+on:
+  schedule:
+    - cron: "*/10 * * * *"    # every ~10 minutes (GitHub may skip some when busy)
+  workflow_dispatch:          # "Run workflow" button = post right after you tap Approve
+permissions:
+  contents: write
+  actions: read
+jobs:
+  gta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    concurrency:
+      group: gta
+      cancel-in-progress: false
+    defaults:
+      run:
+        working-directory: gta6-studio
+    env:
+      GTA_ENV: ${{ secrets.GTA_ENV }}
+      GTA_YT_TOKEN: ${{ secrets.GTA_YT_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Load keys
+        run: |
+          printf '%s\n' "$GTA_ENV" | tr -d '\r' > .env
+          printf '%s' "$GTA_YT_TOKEN" > token.json
+      - name: Check Telegram for Approve / Reject
+        run: python studio.py poll
+      - name: Save memory
+        if: always()
+        working-directory: .
+        run: |
+          git config user.name "studio-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add gta6-studio/state.json
+          git diff --cached --quiet || git commit -m "GTA approvals"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+  history:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    concurrency:
+      group: history
+      cancel-in-progress: false
+    defaults:
+      run:
+        working-directory: history-studio
+    env:
+      HISTORY_ENV: ${{ secrets.HISTORY_ENV }}
+      HISTORY_YT_TOKEN: ${{ secrets.HISTORY_YT_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Load keys
+        run: |
+          printf '%s\n' "$HISTORY_ENV" | tr -d '\r' > .env
+          printf '%s' "$HISTORY_YT_TOKEN" > token.json
+      - name: Check Telegram for Approve / Reject
+        run: python hstudio.py poll
+      - name: Save memory
+        if: always()
+        working-directory: .
+        run: |
+          git config user.name "studio-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add history-studio/state.json
+          git diff --cached --quiet || git commit -m "History approvals"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
