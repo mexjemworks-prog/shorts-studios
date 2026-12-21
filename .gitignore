@@ -1,0 +1,8 @@
+output/
+.env
+token.json
+client_secret*.json
+__pycache__/
+*.pyc
+gta6-studio/assets/clips/
+gta6-studio/assets/_downloads/
