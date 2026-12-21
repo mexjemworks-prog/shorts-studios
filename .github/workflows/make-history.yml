@@ -6,6 +6,16 @@ on:
     - cron: "7 15 * * *"      # ~8:30 PM India time
     - cron: "7 16 * * *"      # backup ~9:30 PM
   workflow_dispatch:          # "Run workflow" button = make one now
+    inputs:
+      style:
+        description: "Style of this video"
+        type: choice
+        options: [normal, game, explain]
+        default: normal
+      topic:
+        description: "Topic (optional, e.g. Iron Pillar of Delhi). Empty = the AI picks a trending one"
+        required: false
+        default: ""
 concurrency:
   group: history
   cancel-in-progress: false
@@ -43,7 +53,15 @@ jobs:
           printf '%s' "$HISTORY_YT_TOKEN" > token.json
           printf '%s\n' "$GTA_ENV" | tr -d '\r' | grep '^GEMINI_VOICE=' > ../gta6-studio/.env || true   # same narrator voice as GTA
       - name: Make the video and send it to Telegram
-        run: python hstudio.py make
+        env:
+          STYLE: ${{ inputs.style || 'normal' }}
+          TOPIC: ${{ inputs.topic }}
+        run: |
+          if [ "$STYLE" = "normal" ]; then
+            if [ -n "$TOPIC" ]; then FORCED="$TOPIC" python -c "import os,sys,hstudio as h; h.FORCED_TOPIC=os.environ['FORCED']; h.make()"; else python hstudio.py make; fi
+          else
+            python hstudio.py "$STYLE" $TOPIC
+          fi
       - name: Keep the video for posting after Approve
         if: always()
         uses: actions/upload-artifact@v4

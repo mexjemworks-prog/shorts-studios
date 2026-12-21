@@ -41,6 +41,10 @@ try:
     import gamehud
 except Exception:          # the game look is optional
     gamehud = None
+try:
+    import explainhud
+except Exception:          # the explainer look is optional
+    explainhud = None
 
 ROOT = Path(__file__).parent
 OUT, MUSIC = ROOT / "output", ROOT / "assets" / "music"
@@ -57,6 +61,25 @@ WIKI = "https://en.wikipedia.org/w/api.php"
 SCENES = int(os.getenv("SCENES", "7"))
 MAX_SECONDS = float(os.getenv("MAX_SECONDS", "50"))
 GAME_STYLE = os.getenv("GAME_STYLE", "off").lower() in ("on", "1", "yes", "true")   # history told like a video game
+EXPLAIN_STYLE = os.getenv("EXPLAIN_STYLE", "off").lower() in ("on", "1", "yes", "true")   # "why was it built like this?" explainer
+
+EXPLAIN_PROMPT = """
+
+EXPLAINER MODE: this video is an engineering / science explainer - "why or how was it built / made like this?" (like the 3D explainer
+channels). Explain the real reason step by step, simply, using only what the article says. Keep the Hinglish narration but calm and clear.
+In EVERY scene add a "diagram" object that will be drawn on top of the picture:
+  scene 1: {"kind":"title","title":"the question in 2-6 words, e.g. Kile pahadon par kyun?","sub":"Illustration"}
+  other scenes - pick what fits the sentence:
+    {"kind":"label","labels":["1-2 word part name","another part"]}      point at two parts of the thing
+    {"kind":"line","label":"1-3 words"}                                    a path, wall, line of sight, distance
+    {"kind":"arrow","label":"what moves, e.g. Paani neeche"}               movement of water, air, force, people
+    {"kind":"measure","cells":["number+unit","number+unit"]}               ONLY numbers that are in the article
+    {"kind":"compare","items":[["Thing A",0.9],["Thing B",0.3]]}           two things compared
+    {"kind":"steps","items":["step 1","step 2","step 3"]}                  how it was made, max 3 short steps
+    {"kind":"none"}
+  Use at least 4 different kinds. Labels are short Roman Hinglish or English.
+  "image_prompt" for every scene: describe the structure or object itself clearly (wide shot, cut-away, top-down or close-up view of
+  its parts) so the diagram makes sense; no people's faces."""
 
 GAME_PROMPT = """
 
@@ -296,7 +319,12 @@ def pick_topic(state):
              if world_day else
              "TODAY: an INDIAN story - an unknown or forgotten Indian hero, ruler, warrior, explorer, scientist, temple, fort or event "
              "with a dramatic angle (viewers loved 'Malik Ambar: Gulam Jisne Mughal Hilaye' and 'Nain Singh Rawat: The Secret Pundit Explorer').")
-    print("Topic focus:", "world" if world_day else "India", flush=True)
+    if EXPLAIN_STYLE and explainhud:
+        focus = ("TODAY: an ENGINEERING / SCIENCE 'how or why was it built like this' story - a fort, stepwell, temple, dam, bridge, "
+                 "weapon, metal, tool or ancient invention whose design has a clever reason (e.g. why forts were built on hills, how "
+                 "stepwells stayed cool, why the Iron Pillar of Delhi does not rust, how Damascus steel was made). "
+                 + ("Outside India this time." if world_day else "From India."))
+    print("Topic focus:", ("explainer, " if EXPLAIN_STYLE else "") + ("world" if world_day else "India"), flush=True)
     prompt = (TOPIC_PROMPT.replace("@FOCUS@", focus).replace("@CHANNEL@", CHANNEL)
               .replace("@NEWS@", "\n".join("- " + h for h in history_headlines()) or "(none)")
               .replace("@TRENDING@", "\n".join("- " + t for t in trending_titles()) or "(none)")
@@ -407,7 +435,9 @@ def romanize(scenes):
 def write_script(art):
     prompt = (SCRIPT_PROMPT.replace("@CHANNEL@", CHANNEL).replace("@TITLE@", art["title"])
               .replace("@ARTICLE@", art["text"]).replace("@N@", str(SCENES)))
-    if GAME_STYLE and gamehud:
+    if EXPLAIN_STYLE and explainhud:
+        prompt += EXPLAIN_PROMPT
+    elif GAME_STYLE and gamehud:
         prompt += GAME_PROMPT
     for _ in range(3):
         try:
@@ -482,7 +512,8 @@ def cf_image(prompt, path, hero=False, w=960, h=864):
         return False
     url = (f"https://api.cloudflare.com/client/v4/accounts/{os.environ['CF_ACCOUNT_ID'].strip()}"
            "/ai/run/@cf/black-forest-labs/flux-2-klein-4b")
-    text = (HERO + ", " if hero else "") + prompt.strip().rstrip(".") + ". " + STYLE + (", tall vertical 9:16 composition" if h > w else "")
+    look = explainhud.STYLE if (EXPLAIN_STYLE and explainhud) else STYLE
+    text = (HERO + ", " if hero else "") + prompt.strip().rstrip(".") + ". " + look + (", tall vertical 9:16 composition" if h > w else "")
     fields = {"prompt": text, "width": str(w), "height": str(h)}
     refs = [Path(x) for x in (HERO_REFS or [HERO_REF]) if Path(x).exists()] if hero else []
     for attempt in range(3):
@@ -1147,7 +1178,21 @@ def build_video_full(scenes, work, out, cards):
     hook_img = hook_banner(HOOK_TEXT) if HOOK_TEXT else None
     chip_img = series_chip() if SERIES_NO else None
     sub_img = subscribe_card(C.font)
-    hud = game_hud(scenes, durs) if GAME_STYLE and gamehud else None
+    explain = EXPLAIN_STYLE and explainhud is not None
+    hud = game_hud(scenes, durs) if GAME_STYLE and gamehud and not explain else None
+    ehud = None
+    if explain:
+        plan = []
+        for k, sc in enumerate(scenes):
+            g = dict(sc.get("diagram") or {})
+            if g.get("kind") not in explainhud.KINDS:
+                g["kind"] = "none"
+            plan.append(g)
+        if plan and plan[0]["kind"] != "title":
+            plan[0] = {"kind": "title", "title": HOOK_TEXT.title(), "sub": "Illustration"}
+        ehud = explainhud.ExplainHUD(plan, durs)
+        hook_img = None
+        print("Explainer style: on")
     sfx_path = None
     if hud:
         sfx_path = gamehud.sfx_track(hud.sfx_events(), total, work / "sfx.wav")
@@ -1167,15 +1212,19 @@ def build_video_full(scenes, work, out, cards):
         fr.alpha_composite(shade)
         lay = Image.new("RGBA", (FW, FH), (0, 0, 0, 0))
         ld = ImageDraw.Draw(lay)
-        for (x, y, sp_, r, ph) in dust:
+        for (x, y, sp_, r, ph) in ([] if ehud else dust):
             yy = (y - t * sp_) % FH
             xx = x + 14 * math.sin(t * 0.6 + ph)
             ld.ellipse([xx - r, yy - r, xx + r, yy + r], fill=(255, 235, 190, 70))
         fr.alpha_composite(lay)
         if hud:
             fr = hud.apply(fr, i, lt)
+        if ehud:
+            fr = ehud.apply(fr, i, lt)
         wi = word_index(words[i], lt, durs[i])
-        if (i, wi) != cap_key:
+        if ehud and cap_key != (i, -1):
+            cap_key, cap_img = (i, -1), explainhud.captions(words[i], -1)
+        elif not ehud and (i, wi) != cap_key:
             cap_key, cap_img = (i, wi), caption_full(words[i], wi)
         pop = min(1.0, lt / 0.18)
         fr.alpha_composite(cap_img, (0, int(1500 - cap_img.height + (1 - pop) * 24)))
@@ -1582,13 +1631,22 @@ if __name__ == "__main__":
         cloud.poll_once(tg, handle, load_state, save_state, say)
     elif cmd == "make":
         make()
+    elif cmd == "explain":   # one explainer video, optionally on a topic you choose
+        EXPLAIN_STYLE = True
+        FORCED_TOPIC = " ".join(sys.argv[2:]).strip()
+        if explainhud is None:
+            raise SystemExit("explainhud.py is missing from the history-studio folder.")
+        make()
+        if not cloud.IN_CLOUD:
+            bot(max_hours=3)
     elif cmd == "game":      # one game-style video, optionally on a topic you choose
         GAME_STYLE = True
         FORCED_TOPIC = " ".join(sys.argv[2:]).strip()
         if gamehud is None:
             raise SystemExit("gamehud.py is missing from the history-studio folder.")
         make()
-        bot(max_hours=3)
+        if not cloud.IN_CLOUD:
+            bot(max_hours=3)
     elif cmd == "bot":
         bot()
     elif cmd == "daily":
