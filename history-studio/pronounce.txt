@@ -1,0 +1,3 @@
+# Fix words the voice says wrongly. One per line:  word = how it should be written (Devanagari works best)
+# Example:
+# dhamake = धमाके
