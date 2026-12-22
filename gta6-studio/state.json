@@ -21,10 +21,11 @@
     "Iran bans GTA 6 over violence, nudity and sexual content, but gamers can still access it - Moneycontrol.com",
     "EXPLAINED | GTA 6 made $3.8 billion in a day. Why are Iran and Iraq banning it? - Open Magazine (Sun, 20 Dec 2026 12:30:31 GMT)",
     "Iran Joins Iraq And Others In Banning GTA 6 Over Violence And Adult Content: Everything To Know - ETV Bharat (Mon, 21 Dec 2026 10:08:03 GMT)",
-    "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay And Much More In Patch 5.0 - Nintendo Life"
+    "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay And Much More In Patch 5.0 - Nintendo Life",
+    "[REPORTED] GTA 6 Story Completion – Only 11% Have Finished It - Meteora Web (Tue, 22 Dec 2026 06:56:08 GMT)"
   ],
   "pending": {},
-  "topic_i": 0,
+  "topic_i": 4,
   "pexels_used": [
     "px26619",
     "px31806",
@@ -46,11 +47,21 @@
     "px312473",
     "px89894",
     "px69861",
-    "px141631"
+    "px141631",
+    "px141675",
+    "px13441",
+    "px2611"
   ],
-  "slot_i": 12,
-  "tg_offset": 392350118,
+  "slot_i": 13,
+  "tg_offset": 392350119,
   "made_slots": [
+    "2026-12-22-am",
     "2026-12-22-am"
-  ]
+  ],
+  "uploaded": {
+    "20261222_0907": "72L_Q7TU-rU"
+  },
+  "uploaded_hashes": {
+    "72L_Q7TU-rU": "540788e2654cbf487ae564343fee8cc361b431d9c2dfdb78b0381d0a03bffa68"
+  }
 }
