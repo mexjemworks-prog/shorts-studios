@@ -1,6 +1,7 @@
 {
   "used": [
-    "[REPORTED] GTA 6 Story Completion – Only 11% Have Finished It - Meteora Web (Tue, 22 Dec 2026 06:56:08 GMT)"
+    "[REPORTED] GTA 6 Story Completion – Only 11% Have Finished It - Meteora Web (Tue, 22 Dec 2026 06:56:08 GMT)",
+    "[REPORTED] GTA 6 runs at up to 45 FPS on Steam Deck – with compromises, but natively - Notebookcheck (Tue, 22 Dec 2026 10:10:00 GMT)"
   ],
   "pending": {},
   "made": [
@@ -10,15 +11,25 @@
       "level": "REPORTED",
       "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUUN3eDFIOGRuX3ZydE1YdXphQkJXTWtXQll6NlZ0dFV6WF9vc1JMNUV5RjF3VWdzaTV0aVhqcG1wWm1Cbk1sWnFfaFN1azBuTURoUlFIRERGc3FHcWxQNkk1SHJ5U3J5bEtpQjhZOWRkd3RBcWY1eGctczRiNjRHMGd5dGN2X1E?oc=5",
       "headline": "[REPORTED] GTA 6 Story Completion – Only 11% Have Finished It - Meteora Web (Tue, 22 Dec 2026 06:56:08 GMT)"
+    },
+    {
+      "stamp": "20261222_1444",
+      "title": "GTA 6: Can It Run On Steam Deck?",
+      "level": "REPORTED",
+      "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN3dXSm1xNDJnTzZaZUF6NGtCTTQ5NVE5Y2NJdS0tUkVkNnVzczFURm02eFlrTU44eHNycFNVQmxzaWthdm5ESlVVS3JPV29TMGlFSUFqMWlvUmtwOUNOSEJsRnROY2dnRlY2dm9abEdRbkFJOHZGXy1kX0owNnQ0WlA4MHg4SkxTMnJEUTR5Q29oVU1ET1FCUU5VTG1lZmJVUHVYS0VTeXM4ZjQ2WkhyTEJBVUp6dw?oc=5",
+      "headline": "[REPORTED] GTA 6 runs at up to 45 FPS on Steam Deck – with compromises, but natively - Notebookcheck (Tue, 22 Dec 2026 10:10:00 GMT)"
     }
   ],
   "topic_i": 4,
-  "slot_i": 0,
+  "slot_i": 1,
   "pexels_used": [
     "px268239",
-    "px15936"
+    "px15936",
+    "px33256",
+    "px2946"
   ],
   "made_slots": [
-    "2026-12-22-am"
+    "2026-12-22-am",
+    "2026-12-22-pm"
   ]
 }
