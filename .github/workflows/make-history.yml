@@ -10,8 +10,8 @@ on:
       style:
         description: "Style of this video"
         type: choice
-        options: [normal, game, explain, 3d]
-        default: normal
+        options: [3d, normal, game, explain]
+        default: 3d
       topic:
         description: "Topic (optional, e.g. Iron Pillar of Delhi). Empty = the AI picks a trending one"
         required: false
@@ -48,7 +48,7 @@ jobs:
           sudo apt-get install -y -qq ffmpeg fonts-liberation fonts-dejavu-core fonts-noto-core
           pip install -q -r requirements.txt
       - name: Install the 3D drawing tool (only for the 3d style)
-        if: inputs.style == '3d'
+        if: (inputs.style || '3d') == '3d'
         run: |
           pip install -q "playwright>=1.49,<2"
           google-chrome --version || python -m playwright install --with-deps chromium
@@ -59,7 +59,7 @@ jobs:
           printf '%s\n' "$GTA_ENV" | tr -d '\r' | grep '^GEMINI_VOICE=' > ../gta6-studio/.env || true   # same narrator voice as GTA
       - name: Make the video, send it to Telegram, wait ~35 min for your tap
         env:
-          STYLE: ${{ inputs.style || 'normal' }}
+          STYLE: ${{ inputs.style || '3d' }}      # the daily scheduled videos use 3d
           TOPIC: ${{ inputs.topic }}
         run: |
           if [ "$STYLE" = "normal" ]; then
