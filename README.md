@@ -12,6 +12,13 @@ Each video comes to Telegram with Approve / Reject. "Check approvals and post" r
 
 Keys live only in the repository Secrets: `GTA_ENV`, `GTA_YT_TOKEN`, `HISTORY_ENV`, `HISTORY_YT_TOKEN`.
 
+## History channel: 3D animated style
+
+**Actions → Make history video → Run workflow → Style: `3d`** (topic optional) makes an animated film: cut-out paper characters in a
+drawn 3D world, with the usual Hindi voice, captions, music and Telegram Approve / Reject. It is drawn by code (`history-studio/world3d/`),
+so it uses no AI pictures. The AI script picks from 18 places and 31 objects for each scene. If the drawing fails, the same
+story is made with normal pictures. The daily scheduled videos keep the `normal` style.
+
 ## GTA channel: SEO review mode
 
 - Approved GTA videos are uploaded **PRIVATE**. The studio never makes them public and never schedules them.
