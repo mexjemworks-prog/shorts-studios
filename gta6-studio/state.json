@@ -20,10 +20,29 @@
     "Team LastHope Esports wins JioBLAST and KRAFTON India’s Gully Wars Showdown",
     "Iran bans GTA 6 over violence, nudity and sexual content, but gamers can still access it - Moneycontrol.com",
     "EXPLAINED | GTA 6 made $3.8 billion in a day. Why are Iran and Iraq banning it? - Open Magazine (Sun, 20 Dec 2026 12:30:31 GMT)",
-    "Iran Joins Iraq And Others In Banning GTA 6 Over Violence And Adult Content: Everything To Know - ETV Bharat (Mon, 21 Dec 2026 10:08:03 GMT)"
+    "Iran Joins Iraq And Others In Banning GTA 6 Over Violence And Adult Content: Everything To Know - ETV Bharat (Mon, 21 Dec 2026 10:08:03 GMT)",
+    "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay And Much More In Patch 5.0 - Nintendo Life"
   ],
-  "pending": {},
-  "topic_i": 4,
+  "pending": {
+    "20261222_0520": {
+      "path": "/home/runner/work/shorts-studios/shorts-studios/gta6-studio/output/20261222_0520.mp4",
+      "title": "Avatar Legends Game Me Aaya Patch 5.0!",
+      "tags": [
+        "avatar legends the fighting game",
+        "avatar legends patch 5.0",
+        "switch 2 crossplay",
+        "avatar legends update",
+        "gaming news in hindi",
+        "gta 6 hinglish daily",
+        "nintendo switch 2 games",
+        "fighting game updates"
+      ],
+      "description": "Avatar Legends: The Fighting Game ke naye Patch 5.0 me Switch 2 crossplay aur bohot kuch add hua hai. Tumhara favorite fighter kaun hai?\n\nSource: Nintendo Life\nStock videos: Pixabay.\n\n#AvatarLegends #Switch2 #GamingNews #Patch5 #HinglishGaming #Shorts",
+      "run_id": "50979077986",
+      "file": "20261222_0520.mp4"
+    }
+  },
+  "topic_i": 0,
   "pexels_used": [
     "px26619",
     "px31806",
@@ -41,8 +60,15 @@
     "px64597",
     "px3134",
     "px5715",
-    "px140111"
+    "px140111",
+    "px312473",
+    "px89894",
+    "px69861",
+    "px141631"
   ],
-  "slot_i": 11,
-  "tg_offset": 0
+  "slot_i": 12,
+  "tg_offset": 0,
+  "made_slots": [
+    "2026-12-22-am"
+  ]
 }
