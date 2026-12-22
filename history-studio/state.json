@@ -26,7 +26,8 @@
     "Tsutomu Yamaguchi",
     "Wootz steel",
     "Lachit Borphukan",
-    "Voynich manuscript"
+    "Voynich manuscript",
+    "Velu Nachiyar"
   ],
   "pending": {
     "20261221_1831": {
@@ -49,10 +50,11 @@
       "file": "20261221_1831.mp4"
     }
   },
-  "posted_no": 5,
+  "posted_no": 6,
   "made_slots": [
     "2026-12-22-am",
-    "2026-12-22-am"
+    "2026-12-22-am",
+    "2026-12-22-pm"
   ],
-  "tg_offset": 260827080
+  "tg_offset": 260827081
 }
