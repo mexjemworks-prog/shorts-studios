@@ -24,6 +24,8 @@ from pathlib import Path
 import requests
 from PIL import Image, ImageDraw, ImageFont
 import cloud
+import review
+import sources
 
 try:
     from dotenv import load_dotenv
@@ -104,10 +106,42 @@ def fetch_news(limit=12, query=None):
     r.raise_for_status()
     items = []
     for it in ET.fromstring(r.content).iter("item"):
-        items.append({"title": it.findtext("title", ""), "date": it.findtext("pubDate", "")})
+        src = it.find("source")
+        items.append({"title": it.findtext("title", ""), "date": it.findtext("pubDate", ""), "link": it.findtext("link", ""),
+                      "outlet": (src.text or "").strip() if src is not None else "",
+                      "source_url": src.get("url", "") if src is not None else ""})
         if len(items) >= limit:
             break
     return items
+
+
+def check_sources(news):
+    """Give every headline a story-check label; look for more outlets for the weak ones; drop the unverifiable."""
+    pool = list(news)
+    for n in news:
+        n["check"] = sources.classify(n, pool, review.key_words)
+    weak = [n for n in news if n["check"]["level"] in ("UNVERIFIED", "REPORTED")][:5]
+    for n in weak:
+        q = " ".join(sorted(review.key_words(n["title"]), key=len, reverse=True)[:5])
+        try:
+            extra = fetch_news(limit=15, query=f'"GTA 6" {q}' if TOPIC["key"] == "gta" else q)
+        except Exception:
+            extra = []
+        n["check"] = sources.classify(n, pool + extra, review.key_words)
+    kept = [n for n in news if n["check"]["level"] != "UNVERIFIED"]
+    print("Story check: " + ", ".join(f"{lvl} {sum(n['check']['level'] == lvl for n in news)}"
+                                     for lvl in ("CONFIRMED", "REPORTED", "RUMOUR", "UNVERIFIED")), flush=True)
+    return kept
+
+
+def find_used(news, headline):
+    for n in news:
+        if n["title"] == headline:
+            return n
+    for n in news:
+        if review.similar(n["title"], headline, 0.5):
+            return n
+    return None
 
 
 def trending_titles(n=8):
@@ -314,7 +348,8 @@ def write_script(news, trending):
               .replace("@HINTS@", ", ".join(asset_hints()) or "vicecity")
               .replace("@BEST@", best_recent_line())
               .replace("@TITLE_RULE@", TITLE_RULE_GTA if TOPIC["key"] == "gta" else "")
-              .replace("@HEADLINES@", "\n".join(f"- {n['title']} ({n['date']})" for n in news))
+              .replace("@HEADLINES@", "\n".join(f"- [{n.get('check', {}).get('level', 'REPORTED')}] {n['title']} ({n['date']})"
+                                                for n in news) + "\n" + sources.LABEL_RULE)
               .replace("@TRENDING@", "\n".join(f"- {t}" for t in trending) or "(none)"))
     for attempt in range(3):
         try:
@@ -324,7 +359,18 @@ def write_script(news, trending):
             if ok and bad:
                 print("Script used numbers not in the news, asking again:", ", ".join(bad))
                 ok = False
+            used_item = find_used(news, d.get("headline_used", "")) if ok else None
+            if ok and not used_item:
+                print("Script used a headline that is not in today's checked list, asking again.")
+                ok = False
+            if ok and used_item and used_item.get("check", {}).get("level") == "RUMOUR":
+                if not sources.rumour_mentioned(d["scenes"]):
+                    print("Rumour story but the video does not say it is a rumour, asking again.")
+                    ok = False
+                elif not re.search(r"rumou?r|leak", d.get("title", ""), re.I):
+                    d["title"] = (d["title"].rstrip() + " (Rumour)")[:100]
             if ok and d.get("title"):
+                d["_used"] = used_item
                 d = soften(d)
                 d["hashtags"] = [h if h.startswith("#") else "#" + h for h in d.get("hashtags", [])]
                 d["scenes"] = romanize(d["scenes"])
@@ -965,9 +1011,12 @@ def tg(method, **kw):
 
 
 def send_for_approval(vid, item):
-    kb = {"inline_keyboard": [[{"text": "✅ Approve & post", "callback_data": f"ok:{vid}"},
+    kb = {"inline_keyboard": [[{"text": "✅ Approve (uploads PRIVATE)", "callback_data": f"ok:{vid}"},
                                {"text": "❌ Reject", "callback_data": f"no:{vid}"}]]}
-    cap = (item["title"] + "\n\n" + item["description"])[:1000]
+    v = item.get("meta", {}).get("verification", {})
+    check = f"Story check: {v['level']} - {v.get('reason', '')}\n" if v.get("level") else ""
+    links = "\n".join(s.get("url", "") for s in item.get("meta", {}).get("sources", [])[:3] if s.get("url"))
+    cap = (check + item["title"] + "\n\n" + item["description"] + ("\n\nSources:\n" + links if links else ""))[:1000]
     with open(item["path"], "rb") as f:
         tg("sendVideo", data={"chat_id": os.environ["TELEGRAM_CHAT_ID"], "caption": cap,
                               "reply_markup": json.dumps(kb), "supports_streaming": "true"},
@@ -992,10 +1041,26 @@ def handle(action, vid, chat, message):
         return say(chat, "Rejected. Nothing was posted.")
     if not cloud.fetch_video(item, OUT):
         return cloud.wait_for_video(item, vid, message, load_state, save_state, say, chat)
+    st = load_state()
+    dup = review.already_uploaded(st, vid, item["path"])
+    if dup:
+        return say(chat, f"Not uploaded again - this video is already on YouTube: https://studio.youtube.com/video/{dup}/edit")
     try:
-        yt_id = youtube_upload(item["path"], item["title"], item["description"], item.get("tags"))
-        say(chat, f"Posted to YouTube: https://youtube.com/shorts/{yt_id}\n\n"
-                  f"For Instagram + Facebook: save the video above and post it as a Reel with this caption:\n\n"
+        privacy = review.upload_privacy()
+        item["tags_sent"] = clean_tags(item.get("tags"))
+        yt_id = youtube_upload(item["path"], item["title"], item["description"], item.get("tags"), privacy=privacy)
+        st = load_state()
+        review.remember_upload(st, vid, item["path"], yt_id)
+        save_state(st)
+        item["thumbnail_status"] = set_thumbnail(yt_id, item)
+        try:
+            review.on_uploaded(yt_id, item, privacy)
+        except Exception as e:
+            print("Could not write the review record:", str(e)[:200])
+        say(chat, f"Uploaded to YouTube as {privacy.upper()} - status: {review.PENDING}.\n"
+                  f"Review / publish it in YouTube Studio: https://studio.youtube.com/video/{yt_id}/edit\n"
+                  f"(The studio never makes it public by itself.)\n\n"
+                  f"For Instagram + Facebook after review: save the video above and post it as a Reel with this caption:\n\n"
                   f"{item['title']}\n\n{item['description']}")
     except Exception as e:
         msg = str(e)
@@ -1064,25 +1129,62 @@ def youtube_creds():
     return creds
 
 
-def youtube_upload(path, title, description, tags=None):
-    from googleapiclient.discovery import build
-    from googleapiclient.http import MediaFileUpload
-    yt = build("youtube", "v3", credentials=youtube_creds())
+def clean_tags(tags):
     clean, total = [], 0
     for t in (tags or []) + BASE_TAGS:  # YouTube limits the tag list to about 500 characters
         t = str(t).strip().lower()
         if t and t not in clean and total + len(t) + 1 < 450:
             clean.append(t)
             total += len(t) + 1
+    return clean
+
+
+def youtube_service():
+    from googleapiclient.discovery import build
+    return build("youtube", "v3", credentials=youtube_creds())
+
+
+def youtube_upload(path, title, description, tags=None, privacy=None):
+    """Uploads PRIVATE by default (review.upload_privacy). Never sets publishAt: publishing is done by you or an SEO tool."""
+    from googleapiclient.http import MediaFileUpload
+    yt = youtube_service()
+    clean = clean_tags(tags)
+    privacy = privacy or review.upload_privacy()
     body = {"snippet": {"title": title[:100], "description": description, "categoryId": "20", "tags": clean,
                         "defaultLanguage": "hi", "defaultAudioLanguage": "hi"},
-            "status": {"privacyStatus": os.getenv("YT_PRIVACY", "public"), "selfDeclaredMadeForKids": False}}
+            "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False}}
     req = yt.videos().insert(part="snippet,status", body=body,
                              media_body=MediaFileUpload(path, chunksize=-1, resumable=True))
     resp = None
     while resp is None:
         _, resp = req.next_chunk()
     return resp["id"]
+
+
+def make_thumbnail(video, out):
+    """A still from second 1.2 (the hook text is already on screen), 720x1280 JPEG under 2 MB."""
+    try:
+        run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "1.2", "-i", str(video), "-frames:v", "1",
+             "-vf", "scale=720:1280", "-q:v", "3", str(out)])
+        return out if Path(out).exists() else None
+    except Exception as e:
+        print("Thumbnail not made:", str(e)[:120])
+        return None
+
+
+def set_thumbnail(video_id, item):
+    p = Path(item.get("thumb") or "")
+    if p.name and not p.exists():
+        p = OUT / p.name           # on GitHub the file comes back from the run's artifact into output/
+    if not p.name or not p.exists():
+        return "not set (no thumbnail file)"
+    try:
+        from googleapiclient.http import MediaFileUpload
+        youtube_service().thumbnails().set(videoId=video_id, media_body=MediaFileUpload(str(p), mimetype="image/jpeg")).execute()
+        return "set (frame with hook text)"
+    except Exception as e:
+        print("Thumbnail upload skipped:", str(e)[:160])
+        return "generated, not accepted by YouTube: " + str(e)[:80]
 
 
 # ------------------------------------------------------------------ official assets
@@ -1136,7 +1238,8 @@ def make():
         if TOPIC["key"] == "gta" and os.getenv("SKIP_GTA", "").lower() in ("1", "yes", "on", "true"):
             continue
         try:
-            news = [n for n in fetch_news() if n["title"] not in state["used"]]
+            news = [n for n in fetch_news() if not review.is_duplicate_topic(n["title"], state)]
+            news = check_sources(news) if news else []
         except Exception as e:
             print("News search failed:", str(e)[:120])
             news = []
@@ -1197,10 +1300,26 @@ def make():
                     n_ai += 1
         print(f"AI illustrations made: {n_ai}")
     video = build_video(data["scenes"], work, OUT / f"{stamp}.mp4", hook_text=(data.get("hook_text") or "").strip())
-    source = data["headline_used"].rsplit(" - ", 1)[-1].strip() if " - " in data["headline_used"] else ""
-    src_line = f"\n\nSource: {source}" if source else ""
-    item = {"path": str(video), "title": data["title"], "tags": data.get("tags", []),
-            "description": f"{data['description']}{src_line}" + ("\n\nSome illustrations are AI-generated and are not game footage." if n_ai else "") + ("\nGTA VI media: Rockstar Games (official press kit)." if n_official else "") + (f"\nStock videos: {', '.join(sorted(set(STOCK_SOURCE)))}." if n_stock and STOCK_SOURCE else "") + f"\n\n{' '.join(data['hashtags'])} #Shorts"}
+    used_item = data.get("_used") or {}
+    check = used_item.get("check", {})
+    source = used_item.get("outlet") or (data["headline_used"].rsplit(" - ", 1)[-1].strip() if " - " in data["headline_used"] else "")
+    level = check.get("level", "REPORTED")
+    status_line = {"CONFIRMED": "Status: Confirmed news", "REPORTED": f"Status: Reported by {source}" if source else "Status: Reported",
+                   "RUMOUR": "Status: RUMOUR / LEAK - not confirmed by Rockstar Games"}.get(level, "")
+    desc_main = data["description"]
+    if level == "RUMOUR" and not desc_main.lower().startswith("rumour"):
+        desc_main = "Rumour: " + desc_main
+    src_line = f"\n\n{status_line}" + (f"\nSource: {source}" if source else "")
+    thumb = make_thumbnail(video, OUT / f"{stamp}_thumb.jpg")
+    item = {"path": str(video), "title": data["title"], "tags": data.get("tags", []), "stamp": stamp,
+            "thumb": str(thumb) if thumb else "",
+            "meta": {"topic": TOPIC["label"], "hook_text": data.get("hook_text", ""), "hashtags": data.get("hashtags", []),
+                     "scenes": [{k: sc.get(k, "") for k in ("hindi", "caption", "visual", "asset_hint")} for sc in data["scenes"]],
+                     "verification": {"level": level, "reason": check.get("reason", ""), "outlets": check.get("outlets", [])},
+                     "source": {"headline": data["headline_used"], "outlet": source, "url": used_item.get("link", ""),
+                                "outlet_site": used_item.get("source_url", ""), "published": used_item.get("date", "")},
+                     "sources": check.get("links", [])},
+            "description": f"{desc_main}{src_line}" + ("\n\nSome illustrations are AI-generated and are not game footage." if n_ai else "") + ("\nGTA VI media: Rockstar Games (official press kit)." if n_official else "") + (f"\nStock videos: {', '.join(sorted(set(STOCK_SOURCE)))}." if n_stock and STOCK_SOURCE else "") + f"\n\n{' '.join(data['hashtags'])} #Shorts"}
     topic_i, slot_i = state.get("topic_i"), state.get("slot_i")
     state = load_state()
     state["topic_i"], state["slot_i"] = topic_i, slot_i
@@ -1210,7 +1329,7 @@ def make():
     cloud.mark_made(state)
     save_state(state)
     send_for_approval(stamp, item)
-    print("Video sent to your Telegram for approval:", video)
+    print("Video sent to your Telegram for approval:", video, f"[{level}]")
 
 
 def selftest():
@@ -1266,6 +1385,29 @@ if __name__ == "__main__":
         env.write_text("\n".join(lines) + "\n", encoding="utf-8")
         say(cid, "Connected. Your studio can now send videos here for approval.")
         print("Saved TELEGRAM_CHAT_ID to .env and sent you a confirmation message in Telegram.")
+    elif cmd == "sync":          # read real status / metadata of every uploaded video from YouTube (read-only)
+        try:
+            n = review.sync(youtube_service())
+            print(f"Synced with YouTube: {n} video(s) changed.")
+        except Exception as e:
+            print("Sync skipped:", str(e)[:200])
+            review.write_dashboard()
+    elif cmd == "report":        # python studio.py report [pending|all|VIDEO_ID]
+        for p in review.export_report(sys.argv[2] if len(sys.argv) > 2 else "pending"):
+            print("Report:", p)
+    elif cmd == "publish":       # python studio.py publish VIDEO_ID [2026-12-25T18:00] - publish now, or schedule
+        vid_ = sys.argv[2]
+        at = sys.argv[3] if len(sys.argv) > 3 else None
+        try:
+            review.publish(youtube_service(), vid_, at)
+            print("Scheduled for", at) if at else print("Published", vid_)
+            review.sync(youtube_service())
+        except Exception as e:
+            msg = str(e)
+            if "insufficient" in msg.lower() or "403" in msg:
+                print("This login may only upload. To publish/schedule from here, log in again with the "
+                      "youtube.force-ssl permission, or use YouTube Studio / your SEO tool.")
+            raise SystemExit(f"Publish failed: {msg[:300]}")
     elif cmd == "poll":
         cloud.poll_once(tg, handle, load_state, save_state, say)
     elif cmd == "make":

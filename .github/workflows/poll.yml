@@ -36,13 +36,16 @@ jobs:
           printf '%s' "$GTA_YT_TOKEN" > token.json
       - name: Check Telegram for Approve / Reject
         run: python studio.py poll
+      - name: Update the SEO review dashboard from YouTube (read-only)
+        if: always()
+        run: python studio.py sync
       - name: Save memory
         if: always()
         working-directory: .
         run: |
           git config user.name "studio-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add gta6-studio/state.json
+          git add gta6-studio/state.json gta6-studio/videos gta6-studio/reports gta6-studio/DASHBOARD.md 2>/dev/null || git add gta6-studio/state.json
           git diff --cached --quiet || git commit -m "GTA approvals"
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
   history:
