@@ -1270,6 +1270,7 @@ if __name__ == "__main__":
         cloud.poll_once(tg, handle, load_state, save_state, say)
     elif cmd == "make":
         make()
+        cloud.listen(tg, handle, load_state, save_state, say)
     elif cmd == "bot":
         bot()
     elif cmd == "daily":

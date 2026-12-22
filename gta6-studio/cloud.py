@@ -61,7 +61,7 @@ def fetch_video(item, out_dir):
     return None
 
 
-def poll_once(tg, handle, load_state, save_state, say):
+def poll_once(tg, handle, load_state, save_state, say, quiet=False):
     """One pass over new Telegram taps, then exit (GitHub runs this every ~10 minutes)."""
     chat = str(os.environ["TELEGRAM_CHAT_ID"])
     state = load_state()
@@ -80,7 +80,7 @@ def poll_once(tg, handle, load_state, save_state, say):
             except Exception as e:
                 print("Could not post a waiting approval:", str(e)[:200])
     state = load_state()
-    params = {"timeout": 0, "allowed_updates": json.dumps(["callback_query"])}
+    params = {"timeout": 0 if not quiet else 10, "allowed_updates": json.dumps(["callback_query"])}
     if state.get("tg_offset"):
         params["offset"] = state["tg_offset"]
     updates = tg("getUpdates", data=params)["result"]
@@ -104,7 +104,8 @@ def poll_once(tg, handle, load_state, save_state, say):
             handle(action, vid, chat, cq["message"]["message_id"])
         except Exception as e:
             print("Could not handle tap:", str(e)[:200])
-    print(f"Checked Telegram: {len(updates)} new tap(s).")
+    if updates or not quiet:
+        print(f"Checked Telegram: {len(updates)} new tap(s).", flush=True)
 
 
 def wait_for_video(item, vid, message, load_state, save_state, say, chat):
@@ -113,3 +114,25 @@ def wait_for_video(item, vid, message, load_state, save_state, say, chat):
     st.setdefault("approved_wait", []).append({"vid": vid, "message": message, "item": item})
     save_state(st)
     say(chat, "Approved. The video is still uploading on GitHub - it will be posted on the next check (about 10 minutes).")
+
+
+def listen(tg, handle, load_state, save_state, say, minutes=None):
+    """Right after making a video on GitHub, keep checking Telegram for a while so an Approve tap is posted within
+    seconds (GitHub runs the separate approval check only about once an hour)."""
+    import time
+    if not IN_CLOUD:
+        return
+    minutes = float(minutes or os.getenv("LISTEN_MINUTES", "35"))
+    end = time.time() + minutes * 60
+    print(f"Listening for Approve / Reject for {int(minutes)} minutes ...", flush=True)
+    while time.time() < end:
+        try:
+            poll_once(tg, handle, load_state, save_state, say, quiet=True)
+        except Exception as e:
+            print("  check failed:", str(e)[:120], flush=True)
+        st = load_state()
+        if not st.get("pending") and not st.get("approved_wait"):
+            print("Nothing left waiting - done.")
+            return
+        time.sleep(20)
+    print("Still waiting - the hourly approval check will pick up your tap.")

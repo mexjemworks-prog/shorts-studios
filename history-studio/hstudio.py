@@ -1631,6 +1631,7 @@ if __name__ == "__main__":
         cloud.poll_once(tg, handle, load_state, save_state, say)
     elif cmd == "make":
         make()
+        cloud.listen(tg, handle, load_state, save_state, say)
     elif cmd == "explain":   # one explainer video, optionally on a topic you choose
         EXPLAIN_STYLE = True
         FORCED_TOPIC = " ".join(sys.argv[2:]).strip()
@@ -1639,6 +1640,7 @@ if __name__ == "__main__":
         make()
         if not cloud.IN_CLOUD:
             bot(max_hours=3)
+        cloud.listen(tg, handle, load_state, save_state, say)
     elif cmd == "game":      # one game-style video, optionally on a topic you choose
         GAME_STYLE = True
         FORCED_TOPIC = " ".join(sys.argv[2:]).strip()
@@ -1647,6 +1649,7 @@ if __name__ == "__main__":
         make()
         if not cloud.IN_CLOUD:
             bot(max_hours=3)
+        cloud.listen(tg, handle, load_state, save_state, say)
     elif cmd == "bot":
         bot()
     elif cmd == "daily":

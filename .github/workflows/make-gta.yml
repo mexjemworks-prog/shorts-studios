@@ -15,7 +15,7 @@ permissions:
 jobs:
   make:
     runs-on: ubuntu-latest
-    timeout-minutes: 55
+    timeout-minutes: 80
     defaults:
       run:
         working-directory: gta6-studio
@@ -48,7 +48,7 @@ jobs:
           key: gta-official-media-v1
       - name: Download official media if missing
         run: '[ -d assets/clips/screenshots ] || python studio.py assets'
-      - name: Make the video and send it to Telegram
+      - name: Make the video, send it to Telegram, wait ~35 min for your tap
         run: python studio.py make
       - name: Keep the video for posting after Approve
         if: always()

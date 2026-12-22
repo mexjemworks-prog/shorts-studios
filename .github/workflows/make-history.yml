@@ -25,7 +25,7 @@ permissions:
 jobs:
   make:
     runs-on: ubuntu-latest
-    timeout-minutes: 55
+    timeout-minutes: 80
     defaults:
       run:
         working-directory: history-studio
@@ -52,13 +52,13 @@ jobs:
           printf '%s\n' "$HISTORY_ENV" | tr -d '\r' > .env
           printf '%s' "$HISTORY_YT_TOKEN" > token.json
           printf '%s\n' "$GTA_ENV" | tr -d '\r' | grep '^GEMINI_VOICE=' > ../gta6-studio/.env || true   # same narrator voice as GTA
-      - name: Make the video and send it to Telegram
+      - name: Make the video, send it to Telegram, wait ~35 min for your tap
         env:
           STYLE: ${{ inputs.style || 'normal' }}
           TOPIC: ${{ inputs.topic }}
         run: |
           if [ "$STYLE" = "normal" ]; then
-            if [ -n "$TOPIC" ]; then FORCED="$TOPIC" python -c "import os,sys,hstudio as h; h.FORCED_TOPIC=os.environ['FORCED']; h.make()"; else python hstudio.py make; fi
+            if [ -n "$TOPIC" ]; then FORCED="$TOPIC" python -c "import os,sys,hstudio as h; h.FORCED_TOPIC=os.environ['FORCED']; h.make(); h.cloud.listen(h.tg, h.handle, h.load_state, h.save_state, h.say)"; else python hstudio.py make; fi
           else
             python hstudio.py "$STYLE" $TOPIC
           fi
