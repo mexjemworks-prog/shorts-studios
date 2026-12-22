@@ -25,7 +25,8 @@
     "Birsa Munda",
     "Tsutomu Yamaguchi",
     "Wootz steel",
-    "Lachit Borphukan"
+    "Lachit Borphukan",
+    "Voynich manuscript"
   ],
   "pending": {
     "20261221_1831": {
@@ -48,9 +49,10 @@
       "file": "20261221_1831.mp4"
     }
   },
-  "posted_no": 4,
+  "posted_no": 5,
   "made_slots": [
+    "2026-12-22-am",
     "2026-12-22-am"
   ],
-  "tg_offset": 0
+  "tg_offset": 260827080
 }
