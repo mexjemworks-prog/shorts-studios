@@ -8,6 +8,7 @@ Dada ki Kahani - history studio (Hinglish Shorts with Dada + Chintu).
   python hstudio.py login      one-time YouTube sign-in for the history channel
   python hstudio.py chatid     find your Telegram chat id for the history bot
   python hstudio.py make       pick topic -> Wikipedia facts -> script -> voice -> video -> Telegram approval
+  python hstudio.py 3d [topic] the same, but as an animated film: cut-out people in a 3D world
   python hstudio.py bot        wait for Approve / Reject taps and post approved videos
   python hstudio.py daily      make, then run the bot for a few hours (Task Scheduler)
 """
@@ -45,6 +46,10 @@ try:
     import explainhud
 except Exception:          # the explainer look is optional
     explainhud = None
+try:
+    import world3d
+except Exception:          # the 3D world look is optional
+    world3d = None
 
 ROOT = Path(__file__).parent
 OUT, MUSIC = ROOT / "output", ROOT / "assets" / "music"
@@ -62,6 +67,7 @@ SCENES = int(os.getenv("SCENES", "7"))
 MAX_SECONDS = float(os.getenv("MAX_SECONDS", "50"))
 GAME_STYLE = os.getenv("GAME_STYLE", "off").lower() in ("on", "1", "yes", "true")   # history told like a video game
 EXPLAIN_STYLE = os.getenv("EXPLAIN_STYLE", "off").lower() in ("on", "1", "yes", "true")   # "why was it built like this?" explainer
+WORLD_STYLE = os.getenv("WORLD_STYLE", "off").lower() in ("on", "1", "yes", "true")   # cut-out people in a drawn 3D world
 
 EXPLAIN_PROMPT = """
 
@@ -452,7 +458,9 @@ def hook_first(scenes):
 def write_script(art):
     prompt = (SCRIPT_PROMPT.replace("@CHANNEL@", CHANNEL).replace("@TITLE@", art["title"])
               .replace("@ARTICLE@", art["text"]).replace("@N@", str(SCENES)))
-    if EXPLAIN_STYLE and explainhud:
+    if WORLD_STYLE and world3d:
+        prompt += world3d.PROMPT
+    elif EXPLAIN_STYLE and explainhud:
         prompt += EXPLAIN_PROMPT
     elif GAME_STYLE and gamehud:
         prompt += GAME_PROMPT
@@ -1181,14 +1189,20 @@ def build_video_full(scenes, work, out, cards):
         print("Could not generate music (run setup.bat to install numpy):", str(e)[:100])
         bed = None
 
+    world = None
+    if WORLD_STYLE and world3d:
+        worlds = [sc["world"] for sc in scenes]
+        world = world3d.Frames(world3d.render(worlds, durs, work, FPS))
+        print("3D world style: on")
     shade = make_shade()
-    srcs = [c.resize((SRC_W, SRC_H), Image.LANCZOS) for c in cards]
+    srcs = [] if world else [c.resize((SRC_W, SRC_H), Image.LANCZOS) for c in cards]
     rnd = random.Random(5)
     dust = [(rnd.random() * FW, rnd.random() * FH, rnd.uniform(14, 40), rnd.uniform(2, 5), rnd.random() * 6.28) for _ in range(22)]
 
     silent = work / "silent.mp4"
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{FW}x{FH}",
                            "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+                           *(["-maxrate", "6M", "-bufsize", "12M"] if world else []),   # Telegram bots can send max 50 MB
                            "-pix_fmt", "yuv420p", str(silent)], stdin=subprocess.PIPE)
     n = int(total * FPS)
     print(f"Rendering {n} frames (about {max(1, n // 20)} seconds). Please keep this window open ...")
@@ -1196,8 +1210,8 @@ def build_video_full(scenes, work, out, cards):
     hook_img = hook_banner(HOOK_TEXT) if HOOK_TEXT else None
     chip_img = series_chip() if SERIES_NO else None
     sub_img = subscribe_card(C.font)
-    explain = EXPLAIN_STYLE and explainhud is not None
-    hud = game_hud(scenes, durs) if GAME_STYLE and gamehud and not explain else None
+    explain = EXPLAIN_STYLE and explainhud is not None and not world
+    hud = game_hud(scenes, durs) if GAME_STYLE and gamehud and not explain and not world else None
     ehud = None
     if explain:
         plan = []
@@ -1212,6 +1226,8 @@ def build_video_full(scenes, work, out, cards):
         hook_img = None
         print("Explainer style: on")
     sfx_path = None
+    if world:
+        sfx_path = world3d.sfx_track(starts, worlds, total, work / "sfx.wav")
     if hud:
         sfx_path = gamehud.sfx_track(hud.sfx_events(), total, work / "sfx.wav")
         print("Game style: on")
@@ -1222,15 +1238,16 @@ def build_video_full(scenes, work, out, cards):
         i = max(k for k in range(len(starts)) if starts[k] <= t)
         lt = t - starts[i]
         rem = durs[i] - lt
-        img = kb_full(srcs[i], min(1.0, lt / durs[i]), i, t)
+        img = world.next() if world else kb_full(srcs[i], min(1.0, lt / durs[i]), i, t)
         if rem < 0.3 and i + 1 < len(srcs):
             e = 1 - rem / 0.3
             img = Image.blend(img, kb_full(srcs[i + 1], 0.0, i + 1, t), e * e * (3 - 2 * e))
         fr = img.convert("RGBA")
-        fr.alpha_composite(shade)
+        if not world:
+            fr.alpha_composite(shade)
         lay = Image.new("RGBA", (FW, FH), (0, 0, 0, 0))
         ld = ImageDraw.Draw(lay)
-        for (x, y, sp_, r, ph) in ([] if ehud else dust):
+        for (x, y, sp_, r, ph) in ([] if ehud or world else dust):
             yy = (y - t * sp_) % FH
             xx = x + 14 * math.sin(t * 0.6 + ph)
             ld.ellipse([xx - r, yy - r, xx + r, yy + r], fill=(255, 235, 190, 70))
@@ -1240,12 +1257,14 @@ def build_video_full(scenes, work, out, cards):
         if ehud:
             fr = ehud.apply(fr, i, lt)
         wi = word_index(words[i], lt, durs[i])
-        if ehud and cap_key != (i, -1):
+        if world and cap_key != (i, wi):
+            cap_key, cap_img = (i, wi), world3d.captions(words[i], wi)
+        elif ehud and cap_key != (i, -1):
             cap_key, cap_img = (i, -1), explainhud.captions(words[i], -1)
         elif not ehud and (i, wi) != cap_key:
             cap_key, cap_img = (i, wi), caption_full(words[i], wi)
         pop = min(1.0, lt / 0.18)
-        fr.alpha_composite(cap_img, (0, int(1500 - cap_img.height + (1 - pop) * 24)))
+        fr.alpha_composite(cap_img, (0, int((1540 if world else 1500) - cap_img.height + (1 - pop) * 24)))
         if hook_img is not None and t < durs[0] + 0.6:
             a = min(1.0, (durs[0] + 0.6 - t) / 0.4)
             hi = hook_img if a >= 1 else Image.blend(Image.new("RGBA", hook_img.size, (0, 0, 0, 0)), hook_img, a)
@@ -1264,6 +1283,8 @@ def build_video_full(scenes, work, out, cards):
         ff.stdin.write(fr.convert("RGB").tobytes())
     ff.stdin.close()
     ff.wait()
+    if world:
+        world.close()
     print("Mixing voice and music ...")
     mix_audio(silent, voice, bed, out, random.choice(tracks) if tracks else None, sfx_path) if (bed or tracks) else run(
         ["ffmpeg", "-y", "-loglevel", "error", "-i", str(silent), "-i", str(voice), "-c:v", "copy", "-c:a", "aac", "-shortest", str(out)])
@@ -1452,18 +1473,8 @@ def youtube_upload(path, title, description, tags=None):
 
 
 # ------------------------------------------------------------------ main flow
-def make():
-    if cloud.already_made(load_state()):
-        return print("This slot's video was already made - nothing to do.")
-    state = load_state()
-    art = pick_topic(state)
-    print("Topic:", art["title"])
-    data = write_script(art)
-    stamp = datetime.datetime.now().strftime("%Y%m%d_%H%M")
-    work = OUT / stamp
-    work.mkdir(parents=True, exist_ok=True)
-    for i, sc in enumerate(data["scenes"]):
-        make_voice(sc["hindi"], work / f"v{i}.mp3", sc.get("delivery", "calm"))
+def make_cards(data, art, work):
+    """One picture per scene: AI painting, else a free Wikimedia picture, else a plain card."""
     full = LAYOUT != "table"
     gen_size = (768, 1360) if full else (960, 864)
     card_size = (FW, FH) if full else None
@@ -1488,6 +1499,29 @@ def make():
             cards.append(cover(work / f"ai{j}.png", card_size))
         else:
             cards.append(placeholder_card(sc["caption"].title(), i, card_size))
+    return cards, pics, ai_ok
+
+
+def make():
+    global WORLD_STYLE
+    if cloud.already_made(load_state()):
+        return print("This slot's video was already made - nothing to do.")
+    state = load_state()
+    art = pick_topic(state)
+    print("Topic:", art["title"])
+    data = write_script(art)
+    stamp = datetime.datetime.now().strftime("%Y%m%d_%H%M")
+    work = OUT / stamp
+    work.mkdir(parents=True, exist_ok=True)
+    for i, sc in enumerate(data["scenes"]):
+        make_voice(sc["hindi"], work / f"v{i}.mp3", sc.get("delivery", "calm"))
+    world = WORLD_STYLE and world3d is not None and LAYOUT != "table"
+    if world:
+        for sc, w in zip(data["scenes"], world3d.clean(data["scenes"], art["text"])):
+            sc["world"] = w
+        cards, pics, ai_ok = [], [], []
+    else:
+        cards, pics, ai_ok = make_cards(data, art, work)
     global HOOK_TEXT, SERIES_NO
     GAME_INFO.clear()
     GAME_INFO.update({k: data.get(k) for k in ("hero_name", "hero_sub", "hero_bars")})
@@ -1495,9 +1529,18 @@ def make():
     SERIES_NO = load_state().get("posted_no", 0) + 1
     tail = f" | {SERIES_NAME} #{SERIES_NO}"
     data["title"] = data["title"][:100 - len(tail)].rstrip(" |:-") + tail
-    video = build_video(data["scenes"], work, OUT / f"{stamp}.mp4", cards)
+    try:
+        video = build_video(data["scenes"], work, OUT / f"{stamp}.mp4", cards)
+    except Exception as e:
+        if not world:
+            raise
+        print("3D drawing failed - making this video with normal pictures instead:", str(e)[:300], flush=True)
+        WORLD_STYLE = world = False
+        cards, pics, ai_ok = make_cards(data, art, work)
+        video = build_video(data["scenes"], work, OUT / f"{stamp}.mp4", cards)
     credits = "\n".join(c for _, c in pics)
     desc = (f"{data['description']}\n\nFacts from Wikipedia: {art['url']}\n"
+            + ("Animated illustration, not real footage.\n" if world else "")
             + ("Illustrations are AI-generated (storybook style).\n" if any(ai_ok) else "")
             + (f"Pictures:\n{credits}\n" if credits else "")
             + f"\n{' '.join(data['hashtags'])} #Shorts")
@@ -1649,6 +1692,15 @@ if __name__ == "__main__":
         cloud.poll_once(tg, handle, load_state, save_state, say)
     elif cmd == "make":
         make()
+        cloud.listen(tg, handle, load_state, save_state, say)
+    elif cmd == "3d":        # one video with cut-out people in a 3D world, optionally on a topic you choose
+        WORLD_STYLE = True
+        FORCED_TOPIC = " ".join(sys.argv[2:]).strip()
+        if world3d is None:
+            raise SystemExit("world3d.py is missing from the history-studio folder.")
+        make()
+        if not cloud.IN_CLOUD:
+            bot(max_hours=3)
         cloud.listen(tg, handle, load_state, save_state, say)
     elif cmd == "explain":   # one explainer video, optionally on a topic you choose
         EXPLAIN_STYLE = True

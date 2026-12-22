@@ -10,7 +10,7 @@ on:
       style:
         description: "Style of this video"
         type: choice
-        options: [normal, game, explain]
+        options: [normal, game, explain, 3d]
         default: normal
       topic:
         description: "Topic (optional, e.g. Iron Pillar of Delhi). Empty = the AI picks a trending one"
@@ -47,6 +47,11 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-liberation fonts-dejavu-core fonts-noto-core
           pip install -q -r requirements.txt
+      - name: Install the 3D drawing tool (only for the 3d style)
+        if: inputs.style == '3d'
+        run: |
+          pip install -q "playwright>=1.49,<2"
+          google-chrome --version || python -m playwright install --with-deps chromium
       - name: Load keys
         run: |
           printf '%s\n' "$HISTORY_ENV" | tr -d '\r' > .env
