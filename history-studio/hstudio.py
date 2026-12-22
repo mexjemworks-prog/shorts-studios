@@ -270,11 +270,12 @@ Rules:
 - Use only facts stated in the article. Never invent names, dates, numbers or quotes. If the article says "according to tradition" or "reportedly", say so. Say nothing about politics or religion beyond what the article states neutrally.
 - Tell it in your own words as a fresh story, not a copy of the article's sentences.
 - Exactly @N@ scenes. Each "hindi" line is ONE short spoken sentence, max 12 words, in Devanagari (names may stay in Latin letters). Keep only the most surprising facts; skip background details.
-- STYLE TO COPY (the channel's best-performing narration, the user's favourite): it opens with the signature line "Itihaas ki ek aur kahani, jo tumko shayad hi pata hogi..." fused with the most shocking detail, then paints the person vividly with physical, visual details, mentions what people believed or said about them (only if the article says it), and builds to one big number or result. Example of the style:
-  "Itihaas ki ek aur kahani, jo tumko shayad hi pata hogi... 4 foot 8 inch ki ek aisi rani, jisne apni riyasat bachane ke liye pagdi pehni, ghode par sawaar hui aur yuddh ka netritva kiya. Andhvishwasi log maante the ki woh chogha phenk kar dushmanon ko mita deti hai. 1783 mein usne sirf baatcheet se hi 30,000 yoddhaon se Dilli ko bachaya."
-  Speak to the viewer as "tum". Scene 1 may be up to 20 words because of the signature opener.
-- SCENE 1 IS THE HOOK and decides if people swipe away. After the signature opener it must state the single most shocking or unbelievable fact right away (not "aaj main aapko...", no greeting, no "kya aap jaante hain", no channel name, no slow setup). Start in the middle of the action. Example style: "Is aadmi ne bina kisi machine ke poora Tibet naap diya - sirf kadam gin kar."
-- Scene 2 must immediately raise a question or stakes that make people stay ("Par ek problem thi..." style).
+- STYLE TO COPY (the channel's best-performing narration, the user's favourite): it uses the signature line "Itihaas ki ek aur kahani, jo tumko shayad hi pata hogi..." - but NEVER as the first words (viewers swipe away in the first second): scene 1 is the shock, and the signature line opens scene 2. Then it paints the person vividly with physical, visual details, mentions what people believed or said about them (only if the article says it), and builds to one big number or result. Example of the style:
+  Scene 1: "4 foot 8 inch ki rani ne 30,000 yoddhaon se Dilli bachayi!" Scene 2: "Itihaas ki ek aur kahani, jo tumko shayad hi pata hogi... is rani ne apni riyasat bachane ke liye pagdi pehni, ghode par sawaar hui aur yuddh ka netritva kiya. Andhvishwasi log maante the ki woh chogha phenk kar dushmanon ko mita deti hai. 1783 mein usne sirf baatcheet se hi 30,000 yoddhaon se Dilli ko bachaya."
+  Speak to the viewer as "tum". Scene 1 is max 10 words; scene 2 may be up to 20 words because of the signature line.
+- SCENE 1 IS THE HOOK and decides if people swipe away (data: almost half of viewers leave in the FIRST SECOND). Its very first words must be the single most shocking or unbelievable fact, number or question (not "aaj main aapko...", no greeting, no "kya aap jaante hain", no channel name, no slow setup). Start in the middle of the action. Example style: "Is aadmi ne bina kisi machine ke poora Tibet naap diya - sirf kadam gin kar."
+- Scene 2 = the signature line, then immediately a question or stakes that make people stay ("Par ek problem thi..." style).
+- The scene 1 "image_prompt" must be the most dramatic, striking picture of the whole story (the shocking moment itself), because it is the first thing people see.
 - Halfway through (scene 4) put a TWIST line that resets attention, e.g. "Lekin asli kahani toh ab shuru hoti hai..." followed by the most surprising part. Scenes 3-5 stay very short and fast.
 - The LAST scene gives a reason to subscribe for the daily series, e.g. "Roz ek bhoola hua itihaas - kal ki kahani aur bhi shocking hai, subscribe karo!" (max 18 words; this scene only may have two sentences). Never say "follow".
 - "hook_text" = 3-6 words in Roman Hinglish, shown in BIG letters on screen from second 0 (e.g. "BINA GPS POORA TIBET NAAPA"). It must make people curious; no names they wouldn't know.
@@ -432,6 +433,22 @@ def romanize(scenes):
     return scenes
 
 
+OPENER = re.compile(r"^\s*(itihaa?s ki ek aur kahani[^.!?…]*(\.\.\.|…|[.!?,])\s*|इतिहास की एक और कहानी[^.!?…।]*(\.\.\.|…|[.!?,।])\s*)", re.I)
+
+
+def hook_first(scenes):
+    """Viewers leave in the first second: the signature line must never be scene 1's opening words."""
+    if len(scenes) < 2:
+        return
+    s0 = scenes[0]
+    if OPENER.match(s0.get("caption", "")) or OPENER.match(s0.get("hindi", "")):
+        for k in ("caption", "hindi"):
+            rest = OPENER.sub("", s0.get(k, ""), count=1).strip()
+            if rest:
+                s0[k] = rest[:1].upper() + rest[1:]
+        print("Moved the signature line out of the first second.", flush=True)
+
+
 def write_script(art):
     prompt = (SCRIPT_PROMPT.replace("@CHANNEL@", CHANNEL).replace("@TITLE@", art["title"])
               .replace("@ARTICLE@", art["text"]).replace("@N@", str(SCENES)))
@@ -446,6 +463,7 @@ def write_script(art):
             if len(sc) >= 6 and all(s.get("hindi") and s.get("caption") for s in sc) and d.get("title"):
                 d["hashtags"] = [h if h.startswith("#") else "#" + h for h in d.get("hashtags", [])]
                 d["scenes"] = romanize(d["scenes"])
+                hook_first(d["scenes"])
                 return d
         except Exception as e:
             print("Script attempt failed:", str(e).split("?key=")[0][:300])
