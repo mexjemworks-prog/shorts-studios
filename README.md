@@ -26,3 +26,11 @@ Keys live only in the repository Secrets: `GTA_ENV`, `GTA_YT_TOKEN`, `HISTORY_EN
 - **Story check:** each headline is labelled CONFIRMED / REPORTED / RUMOUR before use; single unknown-site stories are skipped;
   rumours are called rumours in the video, the title and the description. Same-story headlines from other outlets are skipped.
 - To change the upload privacy later, add `GTA_UPLOAD_PRIVACY=unlisted` (or `public`) to the `GTA_ENV` secret.
+
+## GTA English reels (separate studio)
+
+`gta-english-studio/` makes GTA 6 news reels in **English with English subtitles** (~12:30 PM and ~7:30 PM India time, or
+**Actions → Make GTA English reel → Run workflow**). It uses the same story check (CONFIRMED / REPORTED / RUMOR, unverified stories
+skipped) and never repeats a story it already made. The finished reel goes to your GTA Telegram chat with a ready caption, tags
+and source links — **no buttons, nothing is uploaded or posted anywhere**. It never reads Telegram, so the GTA approval bot is unaffected.
+To use a different Telegram bot/chat, add `EN_TELEGRAM_BOT_TOKEN` and `EN_TELEGRAM_CHAT_ID` to the `GTA_ENV` secret.

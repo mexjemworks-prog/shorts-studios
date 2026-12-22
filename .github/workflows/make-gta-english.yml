@@ -1,0 +1,59 @@
+name: Make GTA English reel
+on:
+  schedule:
+    - cron: "57 6 * * *"      # ~12:30 PM India time (GitHub can start it a bit late)
+    - cron: "57 7 * * *"      # backup: does nothing if the midday reel was already made
+    - cron: "57 13 * * *"     # ~7:30 PM India time
+    - cron: "57 14 * * *"     # backup
+  workflow_dispatch:          # "Run workflow" button = make one reel now
+concurrency:
+  group: gta-english
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: gta-english-studio
+    env:
+      GTA_ENV: ${{ secrets.GTA_ENV }}
+      FONT_PATH: /usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-liberation fonts-dejavu-core
+          pip install -q -r requirements.txt
+      - name: Load keys (same keys and Telegram bot as the GTA studio)
+        run: printf '%s\n' "$GTA_ENV" | tr -d '\r' > .env
+      - name: Official GTA VI media (shared with the GTA studio)
+        uses: actions/cache@v4
+        with:
+          path: gta6-studio/assets/clips
+          key: gta-official-media-v1
+      - name: Use the official media
+        run: |
+          mkdir -p assets
+          if [ ! -d ../gta6-studio/assets/clips/screenshots ]; then python studio_en.py assets; else ln -sfn ../../gta6-studio/assets/clips assets/clips; fi
+      - name: Make the English reel and send it to Telegram (nothing is posted)
+        run: python studio_en.py make
+      - name: Save memory
+        if: always()
+        working-directory: .
+        run: |
+          git config user.name "studio-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add gta-english-studio/state.json
+          git diff --cached --quiet || git commit -m "GTA English state"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
