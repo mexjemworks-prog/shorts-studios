@@ -28,7 +28,8 @@
     "Lachit Borphukan",
     "Voynich manuscript",
     "Velu Nachiyar",
-    "Jaivana Cannon"
+    "Jaivana Cannon",
+    "Voyage of the James Caird"
   ],
   "pending": {
     "20261221_1831": {
@@ -49,6 +50,25 @@
       "no": 5,
       "run_id": "50868497383",
       "file": "20261221_1831.mp4"
+    },
+    "20261223_1553": {
+      "path": "/home/runner/work/shorts-studios/shorts-studios/history-studio/output/20261223_1553.mp4",
+      "title": "Voyage of the James Caird: 1300 Kilometer Ocean Survival | Bhoola Hua Itihaas #8",
+      "tags": [
+        "voyage of the james caird",
+        "ernest shackleton",
+        "antarctica history",
+        "southern ocean",
+        "elephant island",
+        "survival story",
+        "itihaas ki kahaniyan",
+        "true history"
+      ],
+      "description": "Discover the incredible survival journey of Sir Ernest Shackleton and his crew across the stormy Southern Ocean in a small boat called the James Caird. Historians regard this as the greatest small-boat journey ever completed.\n\nFacts from Wikipedia: https://en.wikipedia.org/wiki/Voyage_of_the_James_Caird\nAnimated illustration, not real footage.\n\n#ItihaasKiKahaniyan #Shackleton #JamesCaird #Antarctica #History #Shorts",
+      "check": "Source: https://en.wikipedia.org/wiki/Voyage_of_the_James_Caird\n\nClaims used:\n- The voyage of the James Caird was 1,300 kilometres from Elephant Island to South Georgia.\n- Shackleton and five companions undertook the journey.\n- The ship Endurance sank in pack ice in the Weddell Sea.\n- Harry McNish strengthened the James Caird with seal blood and lamp wick.\n- They reached South Georgia after a 17-day voyage.\n\nNarration:\n1. 1300 kilometer samandar ko ek choti naav se paar kiya!\n2. Itihaas ki ek aur kahani, jo tumko shayad hi pata hogi... Endurance doobne ke baad, 28 log ek barf ke tukde par fas gaye the.\n3. Inke paas sirf teen naavein bachi thi.\n4. Lekin asli kahani toh ab shuru hoti hai... carpenter ne naav ko seal karne ke liye seal ka khoon istemal kiya!\n5. Shackleton aur paanch saathi James Caird naav lekar nikal pade.\n6. 17 din ke baad, woh South Georgia pahunche aur paad pahad par hike kiya.\n7. Bina kisi ki jaan gaye, sabhi 28 log ghar laute! Roz ek bhoola hua itihaas - kal ki kahani aur bhi shocking hai, subscribe karo!",
+      "no": 8,
+      "run_id": "51373104196",
+      "file": "20261223_1553.mp4"
     }
   },
   "posted_no": 7,
@@ -56,7 +76,8 @@
     "2026-12-22-am",
     "2026-12-22-am",
     "2026-12-22-pm",
-    "2026-12-23-am"
+    "2026-12-23-am",
+    "2026-12-23-pm"
   ],
   "tg_offset": 260827083
 }
