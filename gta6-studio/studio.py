@@ -1241,6 +1241,9 @@ def make():
             BRIEF = json.loads(BRIEF_FILE.read_text(encoding="utf-8"))
         except Exception as e:
             print("next_topic.json could not be read:", e)
+    if BRIEF.get("slot") and not cloud.slot_name().endswith(BRIEF["slot"]):
+        print(f"Your topic is saved for the {BRIEF['slot']} video - making a normal video now.")
+        BRIEF = {}
     if BRIEF.get("query"):
         TOPIC = next(t for t in TOPICS if t["key"] == "gta")
         try:
