@@ -461,7 +461,11 @@ def gemini_tts(text, path, style):
     if _gem_tts_dead or not voice_key():
         return False
     import base64
-    prompt = f"{style}\n\n{text}"
+    style = re.sub(r"\s*Read only the text after this line\.?", "", style).rstrip(" .:")
+    prompt = f"{style}. Speak ONLY the words inside the quotes, nothing else:\n\"{text}\""
+    words = max(1, len(text.split()))
+    max_secs = words / 1.4 + 2.5     # longer than this = it also read the instructions aloud
+    too_long = 0
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": GEMINI_VOICE}}}}}
@@ -493,12 +497,19 @@ def gemini_tts(text, path, style):
                 pcm = base64.b64decode(part["data"])
                 if len(pcm) < 8000:
                     continue
+                if len(pcm) / 48000 > max_secs:    # spoke the instructions too - ask again
+                    too_long += 1
+                    print(f"  voice too long ({len(pcm)/48000:.0f}s for {words} words) - retrying", flush=True)
+                    continue
                 p = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", "pipe:0",
                                     "-codec:a", "libmp3lame", "-q:a", "3", str(path)], input=pcm, capture_output=True)
                 if p.returncode == 0 and Path(path).exists() and Path(path).stat().st_size > 1000:
                     return True
             except Exception as e:
                 print("  gemini voice unreadable:", str(e)[:80])
+    if too_long:
+        print("  Gemini kept reading the instructions - standard voice for this part only.")
+        return False
     _gem_tts_dead = True
     print("  Gemini voice not available - using the standard voice instead.")
     return False
