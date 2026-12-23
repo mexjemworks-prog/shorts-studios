@@ -24,10 +24,11 @@
     "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay And Much More In Patch 5.0 - Nintendo Life",
     "[REPORTED] GTA 6 Story Completion – Only 11% Have Finished It - Meteora Web (Tue, 22 Dec 2026 06:56:08 GMT)",
     "[REPORTED] Avatar Legends: The Fighting Game - Official Patch 5 Features Trailer - IGN India (Mon, 21 Dec 2026 17:00:00 GMT)",
-    "[REPORTED] BGMI Gully Wars: Team Last Hope Esports wins Showdown as Rs 20 lakh tournament ends - The Times of India (Tue, 22 Dec 2026 14:06:00 GMT)"
+    "[REPORTED] BGMI Gully Wars: Team Last Hope Esports wins Showdown as Rs 20 lakh tournament ends - The Times of India (Tue, 22 Dec 2026 14:06:00 GMT)",
+    "[REPORTED] GTA 6 Story Expansion: Potential release window, Story details, and Rockstar's plans - The Times of India (Wed, 23 Dec 2026 03:45:00 GMT)"
   ],
   "pending": {},
-  "topic_i": 2,
+  "topic_i": 4,
   "pexels_used": [
     "px26619",
     "px31806",
@@ -61,22 +62,27 @@
     "px186535",
     "px26531",
     "px1630",
-    "px287510"
+    "px287510",
+    "px24125",
+    "px28543"
   ],
-  "slot_i": 15,
-  "tg_offset": 392350121,
+  "slot_i": 16,
+  "tg_offset": 392350122,
   "made_slots": [
     "2026-12-22-am",
     "2026-12-22-am",
     "2026-12-22-pm",
+    "2026-12-23-am",
     "2026-12-23-am"
   ],
   "uploaded": {
     "20261222_0907": "72L_Q7TU-rU",
-    "20261222_1201": "W1P2YH_OdY0"
+    "20261222_1201": "W1P2YH_OdY0",
+    "20261223_0523": "vEQQgsoP8ok"
   },
   "uploaded_hashes": {
     "72L_Q7TU-rU": "540788e2654cbf487ae564343fee8cc361b431d9c2dfdb78b0381d0a03bffa68",
-    "W1P2YH_OdY0": "1d7074990629bb26f73e43818bc6bfbebe8e3e97d0196b8e67a572339aaa482a"
+    "W1P2YH_OdY0": "1d7074990629bb26f73e43818bc6bfbebe8e3e97d0196b8e67a572339aaa482a",
+    "vEQQgsoP8ok": "e3c289ec0365c2d212c100e2b00ab6a65e57b705a569edbee9411962709c742b"
   }
 }
