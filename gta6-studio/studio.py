@@ -351,6 +351,10 @@ def write_script(news, trending):
               .replace("@HEADLINES@", "\n".join(f"- [{n.get('check', {}).get('level', 'REPORTED')}] {n['title']} ({n['date']})"
                                                 for n in news) + "\n" + sources.LABEL_RULE)
               .replace("@TRENDING@", "\n".join(f"- {t}" for t in trending) or "(none)"))
+    if BRIEF.get("brief"):
+        prompt += ("\n\nTHE CHANNEL OWNER ASKED FOR THIS VIDEO - follow the hook, angle, description and tags below as closely as the "
+                   "checked headlines allow. If the brief has a number or claim that is not in the headlines, use the headline's facts "
+                   "instead (the brief is a wish, the headlines are the truth):\n" + BRIEF["brief"])
     for attempt in range(3):
         try:
             d = llm_json(prompt)
@@ -1222,11 +1226,34 @@ def get_official_assets():
 
 
 # ------------------------------------------------------------------ main flow
+BRIEF_FILE = ROOT / "next_topic.json"   # your own topic for the next video (used once, then removed)
+BRIEF = {}
+
+
 def make():
     if cloud.already_made(load_state()):
         return print("This slot's video was already made - nothing to do.")
-    global TOPIC
+    global TOPIC, BRIEF
     state = load_state()
+    BRIEF = {}
+    if BRIEF_FILE.exists():
+        try:
+            BRIEF = json.loads(BRIEF_FILE.read_text(encoding="utf-8"))
+        except Exception as e:
+            print("next_topic.json could not be read:", e)
+    if BRIEF.get("query"):
+        TOPIC = next(t for t in TOPICS if t["key"] == "gta")
+        try:
+            news = [n for n in fetch_news(limit=15, query=BRIEF["query"]) if n["title"] not in state["used"]]
+            news = check_sources(news) if news else []
+        except Exception as e:
+            print("News search for your topic failed:", str(e)[:120])
+            news = []
+        if news:
+            print("Your topic:", BRIEF["query"], flush=True)
+            return make_from(news, state, brief=True)
+        print("No checked headlines for your topic - making today's normal video and keeping your topic for later.")
+        BRIEF = {}
     slot = state.get("slot_i", -1) + 1
     today = SCHEDULE[slot % len(SCHEDULE)].strip()
     keys = [t["key"] for t in TOPICS]
@@ -1250,6 +1277,10 @@ def make():
         print("No fresh headlines today.")
         return
     print("Today's topic:", TOPIC["label"], flush=True)
+    return make_from(news, state)
+
+
+def make_from(news, state, brief=False):
     data = write_script(news, trending_titles())
     stamp = datetime.datetime.now().strftime("%Y%m%d_%H%M")
     work = OUT / stamp
@@ -1330,6 +1361,8 @@ def make():
     save_state(state)
     send_for_approval(stamp, item)
     print("Video sent to your Telegram for approval:", video, f"[{level}]")
+    if brief and BRIEF_FILE.exists():
+        BRIEF_FILE.unlink()          # your topic is done; the next videos pick topics by themselves again
 
 
 def selftest():
