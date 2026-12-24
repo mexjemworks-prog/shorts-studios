@@ -29,7 +29,8 @@
     "Voynich manuscript",
     "Velu Nachiyar",
     "Jaivana Cannon",
-    "Voyage of the James Caird"
+    "Voyage of the James Caird",
+    "Battle of Kasahrada"
   ],
   "pending": {
     "20261221_1831": {
@@ -71,13 +72,14 @@
       "file": "20261223_1553.mp4"
     }
   },
-  "posted_no": 7,
+  "posted_no": 8,
   "made_slots": [
     "2026-12-22-am",
     "2026-12-22-am",
     "2026-12-22-pm",
     "2026-12-23-am",
-    "2026-12-23-pm"
+    "2026-12-23-pm",
+    "2026-12-24-am"
   ],
-  "tg_offset": 260827083
+  "tg_offset": 260827086
 }
