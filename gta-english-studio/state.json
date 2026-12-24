@@ -4,7 +4,8 @@
     "[REPORTED] GTA 6 runs at up to 45 FPS on Steam Deck – with compromises, but natively - Notebookcheck (Tue, 22 Dec 2026 10:10:00 GMT)",
     "[REPORTED] 'GTA 6' has snow, but there's a catch - Mashable",
     "[CONFIRMED] Unofficial GTA 6 PC port VODKA returns with version 0.9.1 after Take-Two's DMCA takedown on GitHub - The Times of India (Wed, 23 Dec 2026 10:10:00 GMT)",
-    "[REPORTED] Travis Scott’s GTA 6 Music Video Released, Packed with References Fans Will Recognize - Beebom (Thu, 24 Dec 2026 04:23:11 GMT)"
+    "[REPORTED] Travis Scott’s GTA 6 Music Video Released, Packed with References Fans Will Recognize - Beebom (Thu, 24 Dec 2026 04:23:11 GMT)",
+    "[REPORTED] Before its official PC release GTA 6 has already made its way to Steam Deck and a... pregnancy test - VideoCardz.com (Tue, 22 Dec 2026 19:23:54 GMT)"
   ],
   "pending": {},
   "made": [
@@ -42,10 +43,17 @@
       "level": "REPORTED",
       "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MNVE2aVRveUxGUVpkWVdXWUx0NlhQMDNOVnRaN3JJMmNBUGIxZ1pWYkplempLZl94NDFNTk1weEQ1QWJ2MWdEN3ZKTG9rd05VMDhHNGxGM0FtUjN2WXZxdE1EUzhZMXZtWFVn0gFwQVVfeXFMTXVSdzAwUXh3TktvVGhDOHo1RnZIUXZIbHVUYTBKS1BtVzd0WllLNXZud3NwMy0tdWdyQ2I0R3FOdmszZG1zaDV2TWdzUmliX0tXOE5xbXN6dWdWSTFGSkhVSmVHYzgtdHNRTE9DSncyeQ?oc=5",
       "headline": "[REPORTED] Travis Scott’s GTA 6 Music Video Released, Packed with References Fans Will Recognize - Beebom (Thu, 24 Dec 2026 04:23:11 GMT)"
+    },
+    {
+      "stamp": "20261224_1348",
+      "title": "GTA 6 Running On A Pregnancy Test?",
+      "level": "REPORTED",
+      "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeGlhRkh3RnBka0JhMXdoS1p5V2ZEcURlY3dRWG1xQWMxeXJSajc5M0ZnTkMwZ1QzQjJ4S0dkXzhiWlMyd2NnQkU3SDhpSTN4Q3JhR0VMeUh3ZEtmQUxCRmZqb0UxTTlIOGJfREFkQVVWRWFNQXNJUkNhSFhVRzl5US1iWnNfRXlpVVJxRHdpMkh0R2l3U2l0OHI2TVU2WmQxTlVvQmhrZXA5MXpiYzhpd0IzeU83Q3hhUDRZS19Ubm9wQQ?oc=5",
+      "headline": "[REPORTED] Before its official PC release GTA 6 has already made its way to Steam Deck and a... pregnancy test - VideoCardz.com (Tue, 22 Dec 2026 19:23:54 GMT)"
     }
   ],
   "topic_i": 4,
-  "slot_i": 4,
+  "slot_i": 5,
   "pexels_used": [
     "px268239",
     "px15936",
@@ -55,13 +63,16 @@
     "px218213",
     "px1655",
     "px338612",
-    "px268041"
+    "px268041",
+    "px26619",
+    "px5277"
   ],
   "made_slots": [
     "2026-12-22-am",
     "2026-12-22-pm",
     "2026-12-23-am",
     "2026-12-23-pm",
-    "2026-12-24-am"
+    "2026-12-24-am",
+    "2026-12-24-pm"
   ]
 }
