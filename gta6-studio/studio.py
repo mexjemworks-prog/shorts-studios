@@ -1063,15 +1063,27 @@ def handle(action, vid, chat, message):
     try:
         privacy = review.upload_privacy()
         item["tags_sent"] = clean_tags(item.get("tags"))
-        yt_id = youtube_upload(item["path"], item["title"], item["description"], item.get("tags"), privacy=privacy)
+        sched = schedule_time(item.get("publish_at"))
+        yt_id = youtube_upload(item["path"], item["title"], item["description"], item.get("tags"), privacy=privacy, publish_at=sched)
         st = load_state()
         review.remember_upload(st, vid, item["path"], yt_id)
         save_state(st)
         item["thumbnail_status"] = set_thumbnail(yt_id, item)
         try:
-            review.on_uploaded(yt_id, item, privacy)
+            rec = review.on_uploaded(yt_id, item, privacy)
+            if sched:
+                rec["status"], rec["publish_at"] = review.SCHEDULED, sched
+                review.save_record(rec); review.write_video_report(rec); review.write_dashboard()
         except Exception as e:
             print("Could not write the review record:", str(e)[:200])
+        if sched:
+            when = item["publish_at"][11:16]
+            return say(chat, f"Uploaded and SCHEDULED - it goes public by itself at {when} IST (your topic's publish time).\n"
+                             f"Change or cancel in YouTube Studio: https://studio.youtube.com/video/{yt_id}/edit\n\n"
+                             f"For Instagram + Facebook: save the video above and post it as a Reel with this caption:\n\n"
+                             f"{item['title']}\n\n{item['description']}")
+        if item.get("publish_at"):
+            say(chat, "Your topic's publish time has already passed, so it was uploaded PRIVATE instead.")
         say(chat, f"Uploaded to YouTube as {privacy.upper()} - status: {review.PENDING}.\n"
                   f"Review / publish it in YouTube Studio: https://studio.youtube.com/video/{yt_id}/edit\n"
                   f"(The studio never makes it public by itself.)\n\n"
@@ -1159,8 +1171,23 @@ def youtube_service():
     return build("youtube", "v3", credentials=youtube_creds())
 
 
-def youtube_upload(path, title, description, tags=None, privacy=None):
-    """Uploads PRIVATE by default (review.upload_privacy). Never sets publishAt: publishing is done by you or an SEO tool."""
+def schedule_time(publish_at):
+    """Your brief's publish time (e.g. 2026-12-24T19:00:00+05:30) as YouTube's UTC time, or None if it is missing or too close / past."""
+    if not publish_at:
+        return None
+    import datetime as _dt
+    try:
+        t = _dt.datetime.fromisoformat(publish_at)
+    except ValueError:
+        return None
+    now = _dt.datetime.now(_dt.timezone.utc)
+    if t.tzinfo is None or t - now < _dt.timedelta(minutes=10):
+        return None
+    return t.astimezone(_dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def youtube_upload(path, title, description, tags=None, privacy=None, publish_at=None):
+    """Uploads PRIVATE by default (review.upload_privacy). Sets publishAt ONLY when you put a publish time in your own topic brief."""
     from googleapiclient.http import MediaFileUpload
     yt = youtube_service()
     clean = clean_tags(tags)
@@ -1168,6 +1195,8 @@ def youtube_upload(path, title, description, tags=None, privacy=None):
     body = {"snippet": {"title": title[:100], "description": description, "categoryId": "20", "tags": clean,
                         "defaultLanguage": "hi", "defaultAudioLanguage": "hi"},
             "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False}}
+    if publish_at:
+        body["status"].update({"privacyStatus": "private", "publishAt": publish_at})
     req = yt.videos().insert(part="snippet,status", body=body,
                              media_body=MediaFileUpload(path, chunksize=-1, resumable=True))
     resp = None
@@ -1357,6 +1386,7 @@ def make_from(news, state, brief=False):
     src_line = f"\n\n{status_line}" + (f"\nSource: {source}" if source else "")
     thumb = make_thumbnail(video, OUT / f"{stamp}_thumb.jpg")
     item = {"path": str(video), "title": data["title"], "tags": data.get("tags", []), "stamp": stamp,
+            "publish_at": BRIEF.get("publish_at") if brief else None,
             "thumb": str(thumb) if thumb else "",
             "meta": {"topic": TOPIC["label"], "hook_text": data.get("hook_text", ""), "hashtags": data.get("hashtags", []),
                      "scenes": [{k: sc.get(k, "") for k in ("hindi", "caption", "visual", "asset_hint")} for sc in data["scenes"]],
