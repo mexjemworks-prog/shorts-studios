@@ -27,9 +27,111 @@
     "[REPORTED] BGMI Gully Wars: Team Last Hope Esports wins Showdown as Rs 20 lakh tournament ends - The Times of India (Tue, 22 Dec 2026 14:06:00 GMT)",
     "[REPORTED] GTA 6 Story Expansion: Potential release window, Story details, and Rockstar's plans - The Times of India (Wed, 23 Dec 2026 03:45:00 GMT)",
     "[REPORTED] GTA 6 finally runs locally on Steam Deck at up to 45 FPS without a PC port, but there is a massive catch - The Times of India (Tue, 22 Dec 2026 15:45:00 GMT)",
-    "[CONFIRMED] GTA 6's Lucia Is in Travis Scott's New Video, and It Looks Like a Film - MNEEMO (Wed, 23 Dec 2026 22:32:19 GMT)"
+    "[CONFIRMED] GTA 6's Lucia Is in Travis Scott's New Video, and It Looks Like a Film - MNEEMO (Wed, 23 Dec 2026 22:32:19 GMT)",
+    "[RUMOUR] GTA 6 Could Look Beyond Christmas for a Winter Event Inspired by a Rare Moment in Miami's Weather History - International Business Times UK (Wed, 23 Dec 2026 14:29:38 GMT)"
   ],
-  "pending": {},
+  "pending": {
+    "20261224_1207": {
+      "path": "/home/runner/work/shorts-studios/shorts-studios/gta6-studio/output/20261224_1207.mp4",
+      "title": "GTA 6 Mein Winter Event? Rumour Update!",
+      "tags": [
+        "gta 6",
+        "gta 6 snow",
+        "gta 6 christmas update",
+        "gta 6 hindi",
+        "vice city snow",
+        "rockstar games",
+        "gta 6 news hindi",
+        "gta 6 rumour"
+      ],
+      "stamp": "20261224_1207",
+      "publish_at": "2026-12-24T19:00:00+05:30",
+      "thumb": "/home/runner/work/shorts-studios/shorts-studios/gta6-studio/output/20261224_1207_thumb.jpg",
+      "meta": {
+        "topic": "GTA 6 NEWS",
+        "hook_text": "GTA 6 WINTER EVENT?",
+        "hashtags": [
+          "#GTA6",
+          "#GTA6Christmas",
+          "#GTA6Hindi",
+          "#RockstarGames",
+          "#Shorts"
+        ],
+        "scenes": [
+          {
+            "hindi": "Kya GTA 6 mein snowfall wala winter event aayega?",
+            "caption": "Kya GTA 6 mein snowfall wala winter EVENT aayega?",
+            "visual": "official",
+            "asset_hint": "vicecity"
+          },
+          {
+            "hindi": "Ek nayi rumour ke hisaab se event ho sakta hai.",
+            "caption": "Nayi RUMOUR ke hisaab se event ho sakta hai.",
+            "visual": "official",
+            "asset_hint": "city"
+          },
+          {
+            "hindi": "Miami ki weather history se yeh event inspired ho sakta hai.",
+            "caption": "Miami weather history se event INSPIRED ho sakta hai.",
+            "visual": "official",
+            "asset_hint": "beach"
+          },
+          {
+            "hindi": "Fans ab Christmas ke baad is update ka wait kar rahe hain.",
+            "caption": "Fans CHRISTMAS ke baad update ka wait kar rahe.",
+            "visual": "official",
+            "asset_hint": "lucia"
+          },
+          {
+            "hindi": "Rockstar ne abhi tak koi official announcement nahi ki hai.",
+            "caption": "Rockstar ne abhi tak koi OFFICIAL announcement nahi ki.",
+            "visual": "official",
+            "asset_hint": "characters"
+          },
+          {
+            "hindi": "Kya aap GTA 6 mein snowfall dekhna chahte ho? Comment karo, subscribe karo aur bell icon dabao!",
+            "caption": "Kya aap GTA 6 mein SNOWFALL dekhna chahte ho?",
+            "visual": "official",
+            "asset_hint": "cover"
+          }
+        ],
+        "verification": {
+          "level": "RUMOUR",
+          "reason": "leak / rumour wording or only rumour sites (International Business Times UK, inkl)",
+          "outlets": [
+            "International Business Times UK",
+            "inkl"
+          ]
+        },
+        "source": {
+          "headline": "[RUMOUR] GTA 6 Could Look Beyond Christmas for a Winter Event Inspired by a Rare Moment in Miami's Weather History - International Business Times UK (Wed, 23 Dec 2026 14:29:38 GMT)",
+          "outlet": "International Business Times UK",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdlFWczFUVmxzQjFrNkZrdVhsUDEwajVKd2tCLXBZb1lVNkt1ZWJKR0hlYUpnSnhkSHA3T01waDg1eE1wMFMwWDdJRkhidUN5QnZKb0tSTzlOQV9KcUk1M3dha2haaFByX1VZTXVXWnpEVjRiT3NYZG03bHk4X1E0QWRYdEk1QkE?oc=5",
+          "outlet_site": "https://www.ibtimes.co.uk",
+          "published": "Wed, 23 Dec 2026 14:29:38 GMT"
+        },
+        "sources": [
+          {
+            "headline": "GTA 6 Could Look Beyond Christmas for a Winter Event Inspired by a Rare Moment in Miami's Weather History - International Business Times UK",
+            "outlet": "International Business Times UK",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdlFWczFUVmxzQjFrNkZrdVhsUDEwajVKd2tCLXBZb1lVNkt1ZWJKR0hlYUpnSnhkSHA3T01waDg1eE1wMFMwWDdJRkhidUN5QnZKb0tSTzlOQV9KcUk1M3dha2haaFByX1VZTXVXWnpEVjRiT3NYZG03bHk4X1E0QWRYdEk1QkE?oc=5",
+            "outlet_site": "https://www.ibtimes.co.uk",
+            "published": "Wed, 23 Dec 2026 14:29:38 GMT"
+          },
+          {
+            "headline": "GTA 6 Could Look Beyond Christmas for a Winter Event Inspired by a Rare Moment in Miami's Weather History - inkl",
+            "outlet": "inkl",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR0ZWMVJQZlBhZVZVckJiYW51bWtDSnNac2NaRW9xdE5KWGpvZHRkVlUybTJKTHVVSFRwcGpWUC1lMnAzdW5WRVBTZGVjek1TTDZiTlZkV3lGcm13MTdmRklaVVJZM0czcjZOZ2QtTWI3TktLQTNBcXA2MzJrd0YtczNPRmlneEFMSU5EemRfcUN2YkVHNkZGMmNyZk5uZ3dvRmYzNE4xbUYwajhVSnlWby05a01LV3FidVFRdHpMY1RscFNuS20zTUlB?oc=5",
+            "outlet_site": "https://www.inkl.com",
+            "published": "Wed, 23 Dec 2026 14:29:38 GMT"
+          }
+        ]
+      },
+      "description": "Rumour: GTA 6 mein Miami weather history se inspired ek winter event aane ki khabar hai. Fans ab Christmas ke baad iska wait kar rahe hain. Kya aap GTA 6 mein snowfall dekhna chahte ho?\n\nStatus: RUMOUR / LEAK - not confirmed by Rockstar Games\nSource: International Business Times UK\nGTA VI media: Rockstar Games (official press kit).\nStock videos: Pixabay.\n\n#GTA6 #GTA6Christmas #GTA6Hindi #RockstarGames #Shorts #Shorts",
+      "run_id": "51580559158",
+      "file": "20261224_1207.mp4"
+    }
+  },
   "topic_i": 4,
   "pexels_used": [
     "px26619",
@@ -70,7 +172,9 @@
     "px130876",
     "px3129",
     "px26537",
-    "px190483"
+    "px190483",
+    "px267744",
+    "px218714"
   ],
   "slot_i": 17,
   "tg_offset": 392350124,
@@ -81,7 +185,8 @@
     "2026-12-23-am",
     "2026-12-23-am",
     "2026-12-23-pm",
-    "2026-12-24-am"
+    "2026-12-24-am",
+    "2026-12-24-pm"
   ],
   "uploaded": {
     "20261222_0907": "72L_Q7TU-rU",
