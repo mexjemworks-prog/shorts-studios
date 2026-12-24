@@ -1019,7 +1019,18 @@ def build_video(scenes, work, out, assets=None, hook_text=""):
 # ------------------------------------------------------------------ 5. approval (Telegram)
 def tg(method, **kw):
     token = os.environ["TELEGRAM_BOT_TOKEN"]
-    r = requests.post(f"https://api.telegram.org/bot{token}/{method}", timeout=120, **kw)
+    for attempt in range(4):       # a slow network once must not lose the whole video
+        try:
+            for f in (kw.get("files") or {}).values():
+                if hasattr(f, "seek"):
+                    f.seek(0)
+            r = requests.post(f"https://api.telegram.org/bot{token}/{method}", timeout=300, **kw)
+            break
+        except requests.exceptions.RequestException as e:
+            if attempt == 3:
+                raise RuntimeError(f"Telegram {method} failed: {type(e).__name__}") from None
+            print(f"  Telegram {method} network problem - retrying", flush=True)
+            time.sleep(15)
     if not r.ok:  # raise a clean error that never includes the bot token
         raise RuntimeError(f"Telegram {method} failed: {r.status_code} {r.text[:200]}")
     return r.json()
