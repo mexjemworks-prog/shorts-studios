@@ -1,0 +1,129 @@
+{
+  "video_id": "njnsW9uYTfk",
+  "url": "https://youtube.com/shorts/njnsW9uYTfk",
+  "studio_url": "https://studio.youtube.com/video/njnsW9uYTfk/edit",
+  "upload_date": "2026-12-24T18:53:20+05:30",
+  "uploaded_privacy": "private",
+  "status": "Scheduled",
+  "status_checked": "2026-12-24T18:53:20+05:30",
+  "stamp": "20261224_1318",
+  "topic": "GTA 6 NEWS",
+  "source": {
+    "headline": "[REPORTED] 'GTA 6' has snow, but there's a catch - Mashable (Wed, 23 Dec 2026 18:05:16 GMT)",
+    "outlet": "Mashable",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ia3pkN2xtdkpWMmRwMkJNMEFQdWF5LUNya3RueVRPMkdUSnNvY2F4T2xBOTczS1hyTVcwc1JQZVA5X0lMQ05tOFBlZHg2UTgyU3FMdDIySkYtcXktNnhkS0VHVzlvVEtyUlhtbQ?oc=5",
+    "outlet_site": "https://mashable.com",
+    "published": "Wed, 23 Dec 2026 18:05:16 GMT"
+  },
+  "sources": [
+    {
+      "headline": "'GTA 6' has snow, but there's a catch - Mashable",
+      "outlet": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ia3pkN2xtdkpWMmRwMkJNMEFQdWF5LUNya3RueVRPMkdUSnNvY2F4T2xBOTczS1hyTVcwc1JQZVA5X0lMQ05tOFBlZHg2UTgyU3FMdDIySkYtcXktNnhkS0VHVzlvVEtyUlhtbQ?oc=5",
+      "outlet_site": "https://mashable.com",
+      "published": "Wed, 23 Dec 2026 18:05:16 GMT"
+    },
+    {
+      "headline": "GTA 6 finally runs locally on Steam Deck at up to 45 FPS without a PC port, but there is a massive catch - The Times of India",
+      "outlet": "The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPZlpkRzJHdmV0cGdsVTRKZE13cFR2Q1MySEdZYzFvRUVPMkNDNk5KU0Jpb0hZOEtBTlRHUWNxTzJ3OXJvc2FGaWdLNkI3U3lZekdVbUtnQVA5Z3ZwdmwySDEtR2NmQS1mOC1fcDlnTWRTbGY4UnR5MHBsN3duS0tocXg3REowVjNoWHNvN1B2X3BDQl9UYTBlYm5VejloMXV6OGRDaUt4aXN1YXJVdTRVT19nSVNfWGdObUJSMEhFU0RsOU84QktVdGVTQ2stb3ZaQXVnYmNZMTVhYnJWbVAyeEFIRFN1b2FXam1YVE1YTk9hazd0VnBtOFE0TkUyc2RRLW5zd1h5ZjNsaEltSnh0djZB0gGXAkFVX3lxTE9VVEJGaEFqWUViUnN5T045bEZ3cGZfSWNtZnBqOVlPeV9kQlVIUFBZaDhodWdxN0J0Njg3MUNBOWRvRnlibXB4U2pmVDJUek5EVThVRWpIZ0pXQUs2enk1Vmo5bTByVnpFMmRiRkJ1NlFZX212LVlMUmV2QXFfeFgwZEhIZjFBMk9fRjRBcWh2TkFzYllfenpmN190YXNvbUVQMG5uNHZZWkR2WXVqd2h6N1JINmZtVk5CS2szY3k1QUI0RlFnSlZaamRYOW0yY1JTT2lEc2RLeFlzRkZXeEFHb0paUjZrUjRwNzRESjY0TW1RUkRybE90cGZ5MTQtV2ZGZUV0ZnNCTHJGNnFCWE5oeWNNNU1HVQ?oc=5",
+      "outlet_site": "https://timesofindia.indiatimes.com",
+      "published": "Tue, 22 Dec 2026 15:45:00 GMT"
+    }
+  ],
+  "verification": {
+    "level": "REPORTED",
+    "reason": "reported by Mashable, The Times of India",
+    "outlets": [
+      "Mashable",
+      "The Times of India"
+    ]
+  },
+  "script": [
+    {
+      "scene": 1,
+      "voice_hindi": "Kya GTA 6 mein Christmas par snow dikhegi?",
+      "caption": "Kya GTA 6 mein CHRISTMAS par snow dikhegi?",
+      "visual": "official",
+      "asset_hint": "vicecity"
+    },
+    {
+      "scene": 2,
+      "voice_hindi": "Ek nayi report ke mutabik ek twist hai.",
+      "caption": "Ek nayi report ke mutabik ek TWIST hai.",
+      "visual": "official",
+      "asset_hint": "city"
+    },
+    {
+      "scene": 3,
+      "voice_hindi": "GTA 6 mein snow feature ki khabar aayi hai.",
+      "caption": "GTA 6 mein SNOW feature ki khabar aayi.",
+      "visual": "stock",
+      "asset_hint": ""
+    },
+    {
+      "scene": 4,
+      "voice_hindi": "Lekin yeh snow shayaad har jagah nahi milegi.",
+      "caption": "Lekin yeh snow shayad HAR jagah nahi milegi.",
+      "visual": "official",
+      "asset_hint": "town"
+    },
+    {
+      "scene": 5,
+      "voice_hindi": "Fans abhi se is winter event par charcha kar rahe hain.",
+      "caption": "Fans abhi se winter EVENT par charcha kar rahe.",
+      "visual": "stock",
+      "asset_hint": ""
+    },
+    {
+      "scene": 6,
+      "voice_hindi": "Kya aap Vice City mein snowfall dekhna chahoge? Comment karo, subscribe karo aur bell icon dabao!",
+      "caption": "Kya aap Vice City mein SNOWFALL dekhna chahoge?",
+      "visual": "official",
+      "asset_hint": "cover"
+    }
+  ],
+  "transcript": "Kya GTA 6 mein Christmas par snow dikhegi? Ek nayi report ke mutabik ek twist hai. GTA 6 mein snow feature ki khabar aayi hai. Lekin yeh snow shayaad har jagah nahi milegi. Fans abhi se is winter event par charcha kar rahe hain. Kya aap Vice City mein snowfall dekhna chahoge? Comment karo, subscribe karo aur bell icon dabao!",
+  "transcript_roman": "Kya GTA 6 mein CHRISTMAS par snow dikhegi? Ek nayi report ke mutabik ek TWIST hai. GTA 6 mein SNOW feature ki khabar aayi. Lekin yeh snow shayad HAR jagah nahi milegi. Fans abhi se winter EVENT par charcha kar rahe. Kya aap Vice City mein SNOWFALL dekhna chahoge?",
+  "metadata": {
+    "title": "GTA 6 Mein Christmas Snow?",
+    "description": "Report ke mutabik GTA 6 mein snow feature hone ki khabar aayi hai, lekin isme ek bada catch hai. Rockstar Games ne abhi tak sab clear nahi kiya hai. Kya aap Vice City mein snowfall dekhna chahoge?\n\nStatus: Reported by Mashable\nSource: Mashable\nGTA VI media: Rockstar Games (official press kit).\nStock videos: Pixabay.\n\n#GTA6 #GTA6Snow #GTA6Hindi #RockstarGames #GamingNews #Shorts",
+    "tags": [
+      "gta 6",
+      "gta 6 snow",
+      "gta 6 christmas update",
+      "gta 6 hindi",
+      "vice city snow",
+      "rockstar games",
+      "gta 6 news hindi",
+      "gta 6 update",
+      "gaming news",
+      "gaming news hindi",
+      "game update",
+      "new games",
+      "upcoming games",
+      "esports india",
+      "gamer",
+      "gaming hindi"
+    ],
+    "hashtags": [
+      "#GTA6",
+      "#GTA6Snow",
+      "#GTA6Hindi",
+      "#RockstarGames",
+      "#GamingNews"
+    ],
+    "hook_text": "GTA 6 MEIN SNOW?",
+    "category_id": "20",
+    "language": "hi",
+    "thumbnail": "set (frame with hook text)"
+  },
+  "metadata_live": null,
+  "publish_at": "2026-12-24T14:00:00Z",
+  "history": [
+    {
+      "at": "2026-12-24T18:53:20+05:30",
+      "event": "uploaded as private"
+    }
+  ]
+}
