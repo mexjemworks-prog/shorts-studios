@@ -54,6 +54,6 @@ jobs:
         run: |
           git config user.name "studio-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add gta-english-studio/state.json
+          git add -A gta-english-studio
           git diff --cached --quiet || git commit -m "GTA English state"
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

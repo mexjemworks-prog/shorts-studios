@@ -334,6 +334,10 @@ def write_script(news, trending):
               .replace("@HEADLINES@", "\n".join(f"- [{n.get('check', {}).get('level', 'REPORTED')}] {n['title']} ({n['date']})"
                                                 for n in news) + "\n" + LABEL_RULE_EN)
               .replace("@TRENDING@", "\n".join(f"- {t}" for t in trending) or "(none)"))
+    if BRIEF.get("brief"):
+        prompt += ("\n\nTHE CHANNEL OWNER ASKED FOR THIS VIDEO - follow the hook, angle and tags below as closely as the "
+                   "checked headlines allow. If the brief has a number or claim that is not in the headlines, use the headline's facts "
+                   "instead (the brief is a wish, the headlines are the truth):\n" + BRIEF["brief"])
     for attempt in range(3):
         try:
             d = llm_json(prompt)
@@ -1247,18 +1251,38 @@ def get_official_assets():
 
 
 # ------------------------------------------------------------------ main flow
+BRIEF_FILE = ROOT / "next_topic.json"   # your own topic for the next reel (used once, then removed)
+BRIEF = {}
+
+
 def make():
     if cloud.already_made(load_state()):
         return print("This slot's video was already made - nothing to do.")
-    global TOPIC
+    global TOPIC, BRIEF
     state = load_state()
+    BRIEF = {}
+    if BRIEF_FILE.exists():
+        try:
+            BRIEF = json.loads(BRIEF_FILE.read_text(encoding="utf-8"))
+        except Exception as e:
+            print("next_topic.json could not be read:", e)
     slot = state.get("slot_i", -1) + 1
     today = SCHEDULE[slot % len(SCHEDULE)].strip()
     keys = [t["key"] for t in TOPICS]
     start = keys.index(today) if today in keys else state.get("topic_i", -1) + 1
     state["slot_i"] = slot
     news = []
-    for k in range(len(TOPICS)):          # today's topic; if it has no fresh news, the next one
+    if BRIEF.get("query"):
+        TOPIC = next(t for t in TOPICS if t["key"] == "gta")
+        try:
+            news = check_sources(fetch_news(limit=15, query=BRIEF["query"]))
+        except Exception as e:
+            print("Your topic search failed:", str(e)[:120])
+        print("Your topic:", BRIEF["query"], flush=True)
+        if not news:
+            print("No checked headlines for your topic - making a normal reel instead.")
+            BRIEF = {}
+    for k in range(0 if news else len(TOPICS)):          # today's topic; if it has no fresh news, the next one
         TOPIC = TOPICS[(start + k) % len(TOPICS)]
         if TOPIC["key"] == "gta" and os.getenv("SKIP_GTA", "").lower() in ("1", "yes", "on", "true"):
             continue
@@ -1357,6 +1381,8 @@ def make():
     state["made"] = state["made"][-200:]
     save_state(state)
     send_reel(item)
+    if BRIEF and BRIEF_FILE.exists():
+        BRIEF_FILE.unlink()          # your topic is done
     print("Reel sent to Telegram:", video, f"[{level}]")
 
 
