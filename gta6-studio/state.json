@@ -29,7 +29,8 @@
     "[REPORTED] GTA 6 finally runs locally on Steam Deck at up to 45 FPS without a PC port, but there is a massive catch - The Times of India (Tue, 22 Dec 2026 15:45:00 GMT)",
     "[CONFIRMED] GTA 6's Lucia Is in Travis Scott's New Video, and It Looks Like a Film - MNEEMO (Wed, 23 Dec 2026 22:32:19 GMT)",
     "[RUMOUR] GTA 6 Could Look Beyond Christmas for a Winter Event Inspired by a Rare Moment in Miami's Weather History - International Business Times UK (Wed, 23 Dec 2026 14:29:38 GMT)",
-    "[REPORTED] 'GTA 6' has snow, but there's a catch - Mashable (Wed, 23 Dec 2026 18:05:16 GMT)"
+    "[REPORTED] 'GTA 6' has snow, but there's a catch - Mashable (Wed, 23 Dec 2026 18:05:16 GMT)",
+    "[REPORTED] KRAFTON India announces BGIS 2027 with ₹2 Crore prize pool, grand finals set for Surat - MobiGyaan (Thu, 24 Dec 2026 10:27:16 GMT)"
   ],
   "pending": {
     "20261224_1207": {
@@ -133,7 +134,7 @@
       "file": "20261224_1207.mp4"
     }
   },
-  "topic_i": 4,
+  "topic_i": 2,
   "pexels_used": [
     "px26619",
     "px31806",
@@ -178,10 +179,14 @@
     "px218714",
     "px44263",
     "px1406",
-    "px202391"
+    "px202391",
+    "px3176",
+    "px47743",
+    "px205193",
+    "px84938"
   ],
-  "slot_i": 17,
-  "tg_offset": 392350125,
+  "slot_i": 18,
+  "tg_offset": 392350126,
   "made_slots": [
     "2026-12-22-am",
     "2026-12-22-am",
@@ -191,7 +196,8 @@
     "2026-12-23-pm",
     "2026-12-24-am",
     "2026-12-24-pm",
-    "2026-12-24-pm"
+    "2026-12-24-pm",
+    "2026-12-25-am"
   ],
   "uploaded": {
     "20261222_0907": "72L_Q7TU-rU",
@@ -199,7 +205,8 @@
     "20261223_0523": "vEQQgsoP8ok",
     "20261223_1203": "ObCPSrasBCQ",
     "20261224_0431": "jgdkhovEGsE",
-    "20261224_1318": "njnsW9uYTfk"
+    "20261224_1318": "njnsW9uYTfk",
+    "20261225_0521": "9civwwsYoEQ"
   },
   "uploaded_hashes": {
     "72L_Q7TU-rU": "540788e2654cbf487ae564343fee8cc361b431d9c2dfdb78b0381d0a03bffa68",
@@ -207,6 +214,7 @@
     "vEQQgsoP8ok": "e3c289ec0365c2d212c100e2b00ab6a65e57b705a569edbee9411962709c742b",
     "ObCPSrasBCQ": "cf3a3e4471b735fe6bcd8b0fdd26946e109d3a2c706da5d6cc9ee5533532fad9",
     "jgdkhovEGsE": "4a910046340699c69b49f328e45eb5015a80cf1143ddac72b5785358e845f2d8",
-    "njnsW9uYTfk": "1324f8c8514c30d6e1c6c15382478e95d7d6e85e871d97db9148125c7e764cc5"
+    "njnsW9uYTfk": "1324f8c8514c30d6e1c6c15382478e95d7d6e85e871d97db9148125c7e764cc5",
+    "9civwwsYoEQ": "81a6939cb7dcec7124df5a7cbd84ec67f37ff4daf5c96ff97ae82a080b1f8db1"
   }
 }

@@ -1,11 +1,12 @@
 # GTA 6 Hinglish Daily - studio dashboard
 
-Updated 2026-12-25T09:50:46+05:30 (India time). Uploads are **private**; the studio never publishes on its own.
+Updated 2026-12-25T10:56:19+05:30 (India time). Uploads are **private**; the studio never publishes on its own.
 
-🔵 Scheduled: **1** · 🟡 SEO Review Pending: **5**
+🟡 SEO Review Pending: **6** · 🔵 Scheduled: **1**
 
 | Uploaded | Status | Title | Video | Story check | Main source |
 |---|---|---|---|---|---|
+| 2026-12-25 10:56 | 🟡 SEO Review Pending | BGIS 2027 Prize Pool Kitna Hai? | [9civwwsYoEQ](https://studio.youtube.com/video/9civwwsYoEQ/edit) | REPORTED | [FoneArena.com](https://news.google.com/rss/articles/CBMidEFVX3lxTE1aQlNNOERtYl9BRWgwNWR0U1NMRldvVzRrLUpuUVNKVEtNQjVIMHV4RmxRRXBlYjcxS0lUZzRzZHIyM005dkZzTWcxV3ZUZVVWdFhRRUlUdERNUHJiZHBpdTV0YkVqaHhmYlQxZTd0c1JLMmd10gF6QVVfeXFMTUNDamNkb3Q4czFBeklSQXNhcVZEdV8tbWFHRHBhZ2R3TWpVVU5OSUV4Vk9HZEVZQkV2aTRMSEJZRVhITGQxaFBrSHF1MlcwbmpaZ0JOSDljaTkxbkRLcnVfZWx2TWZ4NG9DdnA0LXV5ZHNTY1UzY28wS0E?oc=5) |
 | 2026-12-24 18:53 | 🔵 Scheduled (2026-12-24T14:00:00Z) | GTA 6 Mein Christmas Snow? | [njnsW9uYTfk](https://studio.youtube.com/video/njnsW9uYTfk/edit) | REPORTED | [Mashable](https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ia3pkN2xtdkpWMmRwMkJNMEFQdWF5LUNya3RueVRPMkdUSnNvY2F4T2xBOTczS1hyTVcwc1JQZVA5X0lMQ05tOFBlZHg2UTgyU3FMdDIySkYtcXktNnhkS0VHVzlvVEtyUlhtbQ?oc=5) |
 | 2026-12-24 10:11 | 🟡 SEO Review Pending | GTA 6 Mein Lucia Ka Asli Video? Big Collab! | [jgdkhovEGsE](https://studio.youtube.com/video/jgdkhovEGsE/edit) | CONFIRMED | [MNEEMO](https://news.google.com/rss/articles/CBMic0FVX3lxTFBFaFc4X3AxRHFSMWhZTERJb2NQYnVmT3ozTFdWMkRzMXZzLUhWOElKN3JOaFdoUkVNblRDSUdXVHlfNmRtZld5eWgtVDNZUUVYaVlYMzEyRi11R3hTTmVkYXJhVWhvaENlVkh3WklnVDhMbzA?oc=5) |
 | 2026-12-23 17:47 | 🟡 SEO Review Pending | GTA 6 Mein Steam Deck Support? Asli Sach! | [ObCPSrasBCQ](https://studio.youtube.com/video/ObCPSrasBCQ/edit) | REPORTED | [The Times of India](https://news.google.com/rss/articles/CBMikgJBVV95cUxPZlpkRzJHdmV0cGdsVTRKZE13cFR2Q1MySEdZYzFvRUVPMkNDNk5KU0Jpb0hZOEtBTlRHUWNxTzJ3OXJvc2FGaWdLNkI3U3lZekdVbUtnQVA5Z3ZwdmwySDEtR2NmQS1mOC1fcDlnTWRTbGY4UnR5MHBsN3duS0tocXg3REowVjNoWHNvN1B2X3BDQl9UYTBlYm5VejloMXV6OGRDaUt4aXN1YXJVdTRVT19nSVNfWGdObUJSMEhFU0RsOU84QktVdGVTQ2stb3ZaQXVnYmNZMTVhYnJWbVAyeEFIRFN1b2FXam1YVE1YTk9hazd0VnBtOFE0TkUyc2RRLW5zd1h5ZjNsaEltSnh0djZB0gGXAkFVX3lxTE9VVEJGaEFqWUViUnN5T045bEZ3cGZfSWNtZnBqOVlPeV9kQlVIUFBZaDhodWdxN0J0Njg3MUNBOWRvRnlibXB4U2pmVDJUek5EVThVRWpIZ0pXQUs2enk1Vmo5bTByVnpFMmRiRkJ1NlFZX212LVlMUmV2QXFfeFgwZEhIZjFBMk9fRjRBcWh2TkFzYllfenpmN190YXNvbUVQMG5uNHZZWkR2WXVqd2h6N1JINmZtVk5CS2szY3k1QUI0RlFnSlZaamRYOW0yY1JTT2lEc2RLeFlzRkZXeEFHb0paUjZrUjRwNzRESjY0TW1RUkRybE90cGZ5MTQtV2ZGZUV0ZnNCTHJGNnFCWE5oeWNNNU1HVQ?oc=5) |
