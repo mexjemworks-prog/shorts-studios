@@ -122,7 +122,7 @@ def listen(tg, handle, load_state, save_state, say, minutes=None):
     import time
     if not IN_CLOUD:
         return
-    minutes = float(minutes or os.getenv("LISTEN_MINUTES", "35"))
+    minutes = float(minutes or os.getenv("LISTEN_MINUTES", "60"))
     end = time.time() + minutes * 60
     print(f"Listening for Approve / Reject for {int(minutes)} minutes ...", flush=True)
     while time.time() < end:
