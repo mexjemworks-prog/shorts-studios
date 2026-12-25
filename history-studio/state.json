@@ -32,7 +32,8 @@
     "Voyage of the James Caird",
     "Battle of Kasahrada",
     "Tarabai",
-    "Battle of Pelusium"
+    "Battle of Pelusium",
+    "Urumi"
   ],
   "pending": {
     "20261221_1831": {
@@ -92,6 +93,25 @@
       "no": 10,
       "run_id": "51740897792",
       "file": "20261225_0643.mp4"
+    },
+    "20261225_1545": {
+      "path": "/home/runner/work/shorts-studios/shorts-studios/history-studio/output/20261225_1545.mp4",
+      "title": "Urumi: India's Deadliest Flexible Whip Sword | Bhoola Hua Itihaas #10",
+      "tags": [
+        "urumi",
+        "urumi sword",
+        "kalaripayattu",
+        "whip sword",
+        "indian history",
+        "ancient weapons",
+        "wootz steel",
+        "itihaas ki kahaniyan"
+      ],
+      "description": "Discover the ancient Indian flexible whip-sword known as the Urumi, worn around the waist like a belt. Originating in Kerala, this deadly weapon even inspired modern anti-viral science.\n\nFacts from Wikipedia: https://en.wikipedia.org/wiki/Urumi\nAnimated illustration, not real footage.\n\n#Urumi #Kalaripayattu #IndianHistory #HistoryFacts #ItihaasKiKahaniyan #Shorts",
+      "check": "Source: https://en.wikipedia.org/wiki/Urumi\n\nClaims used:\n- Urumi is a flexible whip-like sword secretly worn around the waist like a belt.\n- It originated in modern-day Kerala, dating back to as early as the Sangam period.\n- It is made of double-edged sharp flexible steel known as Wootz steel.\n- It is taught last in Indian martial arts like Kalaripayattu.\n- The Sri Lankan variation can have up to 32 blades attached to a single handle.\n- A peptide in South Indian frog mucus was named urumin because it kills the H1N1 flu virus.\n\nNarration:\n1. कमर पर बेल्ट की तरह लपेटी जाने वाली चाबुक जैसी तलवार!\n2. इतिहास की एक और कहानी, जो तुमको शायद ही पता होगी... यह हथियार दोनों तरफ से तेज़ था।\n3. Wootz steel की यह तलवार कलरीपायट्टू में सबसे अंत में सिखाते हैं।\n4. लेकिन असली कहानी तो अब शुरू होती है... श्रीलंका में 32 ब्लेड वाली उरुमी थी!\n5. दक्षिण भारतीय मेंढक का तत्व urumin H1N1 वायरस को मारता है।\n6. इसको चलाने के लिए ताकत से ज्यादा हवा की रफ्तार चाहिए।\n7. रोज़ एक भूला हुआ इतिहास - कल की कहानी और भी चौंकाने वाली है, सब्सक्राइब करो!",
+      "no": 10,
+      "run_id": "51808825711",
+      "file": "20261225_1545.mp4"
     }
   },
   "posted_no": 9,
@@ -103,7 +123,8 @@
     "2026-12-23-pm",
     "2026-12-24-am",
     "2026-12-24-pm",
-    "2026-12-25-am"
+    "2026-12-25-am",
+    "2026-12-25-pm"
   ],
   "tg_offset": 260827088
 }
