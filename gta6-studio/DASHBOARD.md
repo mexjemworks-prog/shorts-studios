@@ -1,11 +1,12 @@
 # GTA 6 Hinglish Daily - studio dashboard
 
-Updated 2026-12-25T12:11:32+05:30 (India time). Uploads are **private**; the studio never publishes on its own.
+Updated 2026-12-25T13:01:56+05:30 (India time). Uploads are **private**; the studio never publishes on its own.
 
-🟡 SEO Review Pending: **6** · 🔵 Scheduled: **1**
+🟡 SEO Review Pending: **7** · 🔵 Scheduled: **1**
 
 | Uploaded | Status | Title | Video | Story check | Main source |
 |---|---|---|---|---|---|
+| 2026-12-25 13:01 | 🟡 SEO Review Pending | GTA 6 Mein 512 Players Server? | [fSKGjpe1Aak](https://studio.youtube.com/video/fSKGjpe1Aak/edit) | REPORTED | [The Times of India](https://news.google.com/rss/articles/CBMikwJBVV95cUxNdjBoRXZ0YndheW1EaGtITjlHYWdneXh5OEN0eHZOb1N1b0R4LWQya1RkUnJjblE3VmtBQUZkUWgwOHd2VkVLdFlUTVJwbjNEQVB5UmtWU1dVdG5MQlAwRXZQaWN0RmgwWUZ2UnRGMmlOMlpvblJjX2pIZEVyYXJKdDBWZzdxekIzMGFpZm8xSXUzZ2hnbkZOckhfeUNHN3RVWU9RUlJJdFFsaFB6VmpjMDBOSHpSZHhILTgwOXlUTEJKdEVLQjRsdGtRVlVhSGZ3elZxNDBkQ3hhalJCRnlpVDV1M0pSc3Y4OVpsczJ1N1ZZQU1PdVVyQWpyS0VBQjhrc1Z5bDM1RDNJOElCQi1XSmxaRdIBmAJBVV95cUxOMHItSnBkZjJEVGhtbmV5YUd4Nk9USGpPRHlhaUdtUnZObmx5S3o3eUt0UXVHcnROTVNUS3hmaU9OY0dQalZHU2doa1hHaUM0VmdmUDdmZk4yM3pKUHpudWFiVTVpdHZwaUIxUURiOEQxVmkwWWYtbGcwQ3h3QXVUemM1dHVObTYwcWZSZHp6ZlV1R2l0eE8xOVJEVjlPS2dYRzRiNWVZQkRUWFpMOWtZbHVaWko5dGhEQWxJa1lQU3lSSkFZb01IaE9vcU8yMWJ5bkpKZ0JDVFZvTHpiQThlSEJHenJLcTFreFJuVG4xTk1fYTdydE43N2ZwQV9ma1RhZEYtbVJ5cmJLVVVUYWtWWVRRdEhGNW9x?oc=5) |
 | 2026-12-25 10:56 | 🟡 SEO Review Pending | BGIS 2027 Prize Pool Kitna Hai? | [9civwwsYoEQ](https://studio.youtube.com/video/9civwwsYoEQ/edit) | REPORTED | [FoneArena.com](https://news.google.com/rss/articles/CBMidEFVX3lxTE1aQlNNOERtYl9BRWgwNWR0U1NMRldvVzRrLUpuUVNKVEtNQjVIMHV4RmxRRXBlYjcxS0lUZzRzZHIyM005dkZzTWcxV3ZUZVVWdFhRRUlUdERNUHJiZHBpdTV0YkVqaHhmYlQxZTd0c1JLMmd10gF6QVVfeXFMTUNDamNkb3Q4czFBeklSQXNhcVZEdV8tbWFHRHBhZ2R3TWpVVU5OSUV4Vk9HZEVZQkV2aTRMSEJZRVhITGQxaFBrSHF1MlcwbmpaZ0JOSDljaTkxbkRLcnVfZWx2TWZ4NG9DdnA0LXV5ZHNTY1UzY28wS0E?oc=5) |
 | 2026-12-24 18:53 | 🔵 Scheduled (2026-12-24T14:00:00Z) | GTA 6 Mein Christmas Snow? | [njnsW9uYTfk](https://studio.youtube.com/video/njnsW9uYTfk/edit) | REPORTED | [Mashable](https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ia3pkN2xtdkpWMmRwMkJNMEFQdWF5LUNya3RueVRPMkdUSnNvY2F4T2xBOTczS1hyTVcwc1JQZVA5X0lMQ05tOFBlZHg2UTgyU3FMdDIySkYtcXktNnhkS0VHVzlvVEtyUlhtbQ?oc=5) |
 | 2026-12-24 10:11 | 🟡 SEO Review Pending | GTA 6 Mein Lucia Ka Asli Video? Big Collab! | [jgdkhovEGsE](https://studio.youtube.com/video/jgdkhovEGsE/edit) | CONFIRMED | [MNEEMO](https://news.google.com/rss/articles/CBMic0FVX3lxTFBFaFc4X3AxRHFSMWhZTERJb2NQYnVmT3ozTFdWMkRzMXZzLUhWOElKN3JOaFdoUkVNblRDSUdXVHlfNmRtZld5eWgtVDNZUUVYaVlYMzEyRi11R3hTTmVkYXJhVWhvaENlVkh3WklnVDhMbzA?oc=5) |
