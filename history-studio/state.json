@@ -31,7 +31,8 @@
     "Jaivana Cannon",
     "Voyage of the James Caird",
     "Battle of Kasahrada",
-    "Tarabai"
+    "Tarabai",
+    "Battle of Pelusium"
   ],
   "pending": {
     "20261221_1831": {
@@ -71,6 +72,26 @@
       "no": 8,
       "run_id": "51373104196",
       "file": "20261223_1553.mp4"
+    },
+    "20261225_0643": {
+      "path": "/home/runner/work/shorts-studios/shorts-studios/history-studio/output/20261225_0643.mp4",
+      "title": "Battle of Pelusium: Billiyon Se Jeeta Yuddh | Bhoola Hua Itihaas #10",
+      "tags": [
+        "battle of pelusium",
+        "pelusium 525 bc",
+        "ancient egypt",
+        "cambyses ii",
+        "persian empire",
+        "ancient warfare",
+        "itihaas ki kahaniyan",
+        "egyptian history",
+        "hindi history shorts"
+      ],
+      "description": "525 BC mein Persian samraat Cambyses II ne Pelusium par aakraman kiya. Polyaenus ke anusaar, billiyon aur pavitra jaanwaron ko dhal banakar usne Misr ko haraya. Is yuddh ke baad Misr par Persian samrajya ka aadhipatya ho gaya.\n\nFacts from Wikipedia: https://en.wikipedia.org/wiki/Battle_of_Pelusium\nAnimated illustration, not real footage.\n\n#itihaas #historyshorts #ancientegypt #battleofpelusium #persianempire #Shorts",
+      "check": "Source: https://en.wikipedia.org/wiki/Battle_of_Pelusium\n\nClaims used:\n- The Battle of Pelusium was fought in 525 BC between Persia and Egypt.\n- Egyptians regarded cats and certain animals as sacred to goddess Bastet.\n- Polyaenus claims Cambyses had soldiers carry sacred animals in front to storm Pelusium.\n- Egyptians did not shoot arrows for fear of injuring sacred animals.\n- According to Ctesias, fifty thousand Egyptians fell during the battle.\n- Pelusium fell and the throne transferred to Cambyses II of Persia.\n\nNarration:\n1. बिल्लियों के आगे मिस्र की सेना ने तीर नहीं चलाए!\n2. इतिहास की एक और कहानी, जो तुमको शायद ही पता होगी... 525 BC में पर्शिया ने हमला किया।\n3. मिस्र के लोग बिल्लियों को बहुत पवित्र और पूजनीय मानते थे।\n4. लेकिन असली कहानी तो अब शुरू होती है... पर्शिया ने जानवर आगे किए!\n5. चोट के डर से मिस्रियों ने तीर नहीं चलाए और पेलूसियम हार गए।\n6. सीटीएस के अनुसार, पचास हज़ार मिस्री सैनिक इस भीषण लड़ाई में मारे गए।\n7. रोज़ एक भूला हुआ इतिहास- कल की कहानी और भी चौंकाने वाली है, सब्सक्राइब करो!",
+      "no": 10,
+      "run_id": "51740897792",
+      "file": "20261225_0643.mp4"
     }
   },
   "posted_no": 9,
@@ -81,7 +102,8 @@
     "2026-12-23-am",
     "2026-12-23-pm",
     "2026-12-24-am",
-    "2026-12-24-pm"
+    "2026-12-24-pm",
+    "2026-12-25-am"
   ],
-  "tg_offset": 260827087
+  "tg_offset": 260827088
 }
