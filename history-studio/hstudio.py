@@ -1384,6 +1384,7 @@ def handle(action, vid, chat, message):
             st["posted_no"] = max(st.get("posted_no", 0), item["no"])
             save_state(st)
         say(chat, f"Posted to YouTube: https://youtube.com/shorts/{yt_id}")
+        print("Posted to YouTube:", yt_id, flush=True)
         if fb_ready():
             try:
                 facebook_reel(item["path"], fb_caption(item))
@@ -1405,6 +1406,7 @@ def handle(action, vid, chat, message):
             send_for_approval(vid, item)
         else:
             say(chat, f"YouTube upload failed: {msg[:300]}")
+            print("YouTube upload failed:", msg[:300], flush=True)
 
 
 def bot(max_hours=None):
