@@ -1396,7 +1396,9 @@ def handle(action, vid, chat, message):
     except Exception as e:
         msg = str(e)
         if "invalid_grant" in msg or "RefreshError" in type(e).__name__ or "expired" in msg.lower():
-            say(chat, "YouTube login expired (every 7 days in Testing mode). Double-click login_youtube.bat, sign in, then tap Approve again.")
+            say(chat, ("YouTube login has expired, so nothing was posted (the video is kept). Fix: on your PC double-click login_youtube.bat in "
+                      "history-studio, sign in, then put the new token.json into the GitHub secret HISTORY_YT_TOKEN. Then tell Claude to post it."
+                      if cloud.IN_CLOUD else "YouTube login expired. Double-click login_youtube.bat, sign in, then tap Approve again."))
             state = load_state()
             state["pending"][vid] = item
             save_state(state)
