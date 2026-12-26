@@ -73,7 +73,7 @@ jobs:
         with:
           name: video-${{ github.run_id }}
           path: history-studio/output/*.mp4
-          retention-days: 5
+          retention-days: 14
           if-no-files-found: ignore
       - name: Save memory
         if: always()

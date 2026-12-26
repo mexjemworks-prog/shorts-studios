@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: "*/10 * * * *"    # every ~10 minutes (GitHub may skip some when busy)
   workflow_dispatch:          # "Run workflow" button = post right after you tap Approve
+    inputs:
+      history_approve:
+        description: "History video id to post by hand (e.g. 20261223_1553) - leave empty normally"
+        required: false
+        default: ""
 permissions:
   contents: write
   actions: read
@@ -76,7 +81,11 @@ jobs:
           printf '%s\n' "$HISTORY_ENV" | tr -d '\r' > .env
           printf '%s' "$HISTORY_YT_TOKEN" > token.json
       - name: Check Telegram for Approve / Reject
-        run: python hstudio.py poll
+        env:
+          APPROVE_ID: ${{ github.event.inputs.history_approve }}
+        run: |
+          if [ -n "$APPROVE_ID" ]; then python hstudio.py approve "$APPROVE_ID"; fi
+          python hstudio.py poll
       - name: Save memory
         if: always()
         working-directory: .

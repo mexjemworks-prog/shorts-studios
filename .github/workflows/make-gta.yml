@@ -58,7 +58,7 @@ jobs:
           path: |
             gta6-studio/output/*.mp4
             gta6-studio/output/*_thumb.jpg
-          retention-days: 5
+          retention-days: 14
           if-no-files-found: ignore
       - name: Save memory
         if: always()

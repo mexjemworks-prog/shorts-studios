@@ -1701,6 +1701,11 @@ if __name__ == "__main__":
         print("Saved TELEGRAM_CHAT_ID to .env and sent you a confirmation in Telegram.")
     elif cmd == "poll":
         cloud.poll_once(tg, handle, load_state, save_state, say)
+    elif cmd == "approve":   # post a waiting video by hand (when a tap was missed): python hstudio.py approve <video id>
+        vid = sys.argv[2] if len(sys.argv) > 2 else ""
+        if vid not in load_state().get("pending", {}):
+            sys.exit(f"No waiting video called {vid!r}. Waiting: {', '.join(load_state().get('pending', {})) or 'none'}")
+        handle("ok", vid, str(os.environ["TELEGRAM_CHAT_ID"]), 0)
     elif cmd == "make":
         make()
         cloud.listen(tg, handle, load_state, save_state, say)
