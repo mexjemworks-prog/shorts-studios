@@ -1,11 +1,12 @@
 # GTA 6 Hinglish Daily - studio dashboard
 
-Updated 2026-12-26T18:34:02+05:30 (India time). Uploads are **private**; the studio never publishes on its own.
+Updated 2026-12-26T19:47:34+05:30 (India time). Uploads are **private**; the studio never publishes on its own.
 
-🟡 SEO Review Pending: **9** · 🔵 Scheduled: **1**
+🟡 SEO Review Pending: **10** · 🔵 Scheduled: **1**
 
 | Uploaded | Status | Title | Video | Story check | Main source |
 |---|---|---|---|---|---|
+| 2026-12-26 19:47 | 🟡 SEO Review Pending | GTA 6 Mein PS5 Pro Par 30FPS? GameStop Worker Claim! | [TZKnl7E-Zyc](https://studio.youtube.com/video/TZKnl7E-Zyc/edit) | REPORTED | [Notebookcheck](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOE8tQ1VfZ3dITHFqM2g4N2c1SVVXalVYcDlfQXlnVjd4dHhRUVlINi1PYVhubHJNV2dLeGx6YUJNajc5Q056UHFBNFNkbU1oRzREYVVDMFlkb3pLOVpHZU5BNWkwamxJeDlKTU1HZDUwelFjYVBNWnAxZEU4ZjFTbmdVTnVQcFlGSnk4MHBvNUVzeUpHZjY2c0VzZ3N5eVBJdEpaSlVYUm9MejZldXNvTWdoMXBadEJGdlRrbS1tbHlwUQ?oc=5) |
 | 2026-12-26 10:50 | 🟡 SEO Review Pending | GTA 6 Mein SixM Kya Hai? PC Port Update! | [IXSIaqQtop0](https://studio.youtube.com/video/IXSIaqQtop0/edit) | REPORTED | [TweakTown](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdm5oQW8zQWxkYk0xN2syOVA4TUYwV2tkRmhBRXl3WjhDME4xd3JUQjR3MDdHSGZTOFV4OVoySHFVclNjUmVqTFhQNG5yZFJ1RDZjMkplUXdNSXhsbDNUaDdfWGJmY0dwT3Qwc1YtVDV5eXNDLXp4XzRpbkRiZTZISE5HV1lvZFo0TEJ3ZDd1QjZTWi1CbkpjTkxEbmtBWjJsN3lVZk1IN1VaWnlpQnpEY21LeE9yZw?oc=5) |
 | 2026-12-25 17:52 | 🟡 SEO Review Pending | GTA 6 Mein Real Missions App? Rumour Update! | [VlGiC0fSYcc](https://studio.youtube.com/video/VlGiC0fSYcc/edit) | RUMOUR | [Business Insider](https://news.google.com/rss/articles/CBMinAFBVV95cUxNUzgzV3JXN1dvc1ZLY1RQZy1MNlRPWmw0c0cxTng1VExNWTRtT3RlazRYS0I5aFNYZTNMM0RHWHNpZmx4UVJ0Y2tEMmhCOHBJRDJScl9vbEVMLVQ2NEtDTFJYX2I2MEI4RWM2YktsOTUwMHNzSVhELWwzRVZMYU52bjZjd3l2MXk0Y2g1ZXF0aUtmbWpHV19fODFTU28?oc=5) |
 | 2026-12-25 13:01 | 🟡 SEO Review Pending | GTA 6 Mein 512 Players Server? | [fSKGjpe1Aak](https://studio.youtube.com/video/fSKGjpe1Aak/edit) | REPORTED | [The Times of India](https://news.google.com/rss/articles/CBMikwJBVV95cUxNdjBoRXZ0YndheW1EaGtITjlHYWdneXh5OEN0eHZOb1N1b0R4LWQya1RkUnJjblE3VmtBQUZkUWgwOHd2VkVLdFlUTVJwbjNEQVB5UmtWU1dVdG5MQlAwRXZQaWN0RmgwWUZ2UnRGMmlOMlpvblJjX2pIZEVyYXJKdDBWZzdxekIzMGFpZm8xSXUzZ2hnbkZOckhfeUNHN3RVWU9RUlJJdFFsaFB6VmpjMDBOSHpSZHhILTgwOXlUTEJKdEVLQjRsdGtRVlVhSGZ3elZxNDBkQ3hhalJCRnlpVDV1M0pSc3Y4OVpsczJ1N1ZZQU1PdVVyQWpyS0VBQjhrc1Z5bDM1RDNJOElCQi1XSmxaRdIBmAJBVV95cUxOMHItSnBkZjJEVGhtbmV5YUd4Nk9USGpPRHlhaUdtUnZObmx5S3o3eUt0UXVHcnROTVNUS3hmaU9OY0dQalZHU2doa1hHaUM0VmdmUDdmZk4yM3pKUHpudWFiVTVpdHZwaUIxUURiOEQxVmkwWWYtbGcwQ3h3QXVUemM1dHVObTYwcWZSZHp6ZlV1R2l0eE8xOVJEVjlPS2dYRzRiNWVZQkRUWFpMOWtZbHVaWko5dGhEQWxJa1lQU3lSSkFZb01IaE9vcU8yMWJ5bkpKZ0JDVFZvTHpiQThlSEJHenJLcTFreFJuVG4xTk1fYTdydE43N2ZwQV9ma1RhZEYtbVJ5cmJLVVVUYWtWWVRRdEhGNW9x?oc=5) |

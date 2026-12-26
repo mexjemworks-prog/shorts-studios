@@ -224,7 +224,8 @@
     "20261225_0521": "9civwwsYoEQ",
     "20261225_0603": "fSKGjpe1Aak",
     "20261225_1158": "VlGiC0fSYcc",
-    "20261226_0514": "IXSIaqQtop0"
+    "20261226_0514": "IXSIaqQtop0",
+    "20261226_1200": "TZKnl7E-Zyc"
   },
   "uploaded_hashes": {
     "72L_Q7TU-rU": "540788e2654cbf487ae564343fee8cc361b431d9c2dfdb78b0381d0a03bffa68",
@@ -236,112 +237,7 @@
     "9civwwsYoEQ": "81a6939cb7dcec7124df5a7cbd84ec67f37ff4daf5c96ff97ae82a080b1f8db1",
     "fSKGjpe1Aak": "ccfbd834299a10d97f0fc1455bf36d36ea4234c3c1c108bdf5102cf836e62101",
     "VlGiC0fSYcc": "8a6794d883c86ccb8297db36e74faf299dc8f0ed24194c68f87e51fe5e66112d",
-    "IXSIaqQtop0": "183d13d672a6135061261295338444493dfdd1104f0a7de179fa73ca0f45b35e"
-  },
-  "approved_wait": [
-    {
-      "vid": "20261226_1200",
-      "message": 97,
-      "item": {
-        "path": "/home/runner/work/shorts-studios/shorts-studios/gta6-studio/output/20261226_1200.mp4",
-        "title": "GTA 6 Mein PS5 Pro Par 30FPS? GameStop Worker Claim!",
-        "tags": [
-          "gta 6",
-          "gta 6 ps5 pro",
-          "ps5 pro gta 6 30fps",
-          "gta 6 fps performance",
-          "gta 6 ps5 pro price",
-          "gamestop worker gta 6",
-          "gta 6 news hinglish",
-          "gta 6 latest update"
-        ],
-        "stamp": "20261226_1200",
-        "publish_at": null,
-        "thumb": "/home/runner/work/shorts-studios/shorts-studios/gta6-studio/output/20261226_1200_thumb.jpg",
-        "meta": {
-          "topic": "GTA 6 NEWS",
-          "hook_text": "GTA 6 SIRF 30 FPS?",
-          "hashtags": [
-            "#GTA6",
-            "#PS5Pro",
-            "#GamingNews",
-            "#GTA6FPS",
-            "#GTA6Updates"
-          ],
-          "scenes": [
-            {
-              "hindi": "क्या PS5 Pro पर GTA 6 30 FPS पर चलेगा?",
-              "caption": "Kya PS5 Pro par GTA 6 30FPS par CHALEGA?",
-              "visual": "official",
-              "asset_hint": "cover"
-            },
-            {
-              "hindi": "रिपोर्ट के मुताबिक एक GameStop वर्कर ने यह कहा।",
-              "caption": "Report ke mutabiq ek GameStop worker ne yeh KAHA.",
-              "visual": "stock",
-              "asset_hint": ""
-            },
-            {
-              "hindi": "वर्कर ने गेमर को 1400 डॉलर का कंसोल मना किया।",
-              "caption": "Worker ne gamer ko $1400 ka console MANA kiya.",
-              "visual": "official",
-              "asset_hint": "city"
-            },
-            {
-              "hindi": "उसने बताया कि 1400 डॉलर में भी 30 FPS मिलेगा।",
-              "caption": "Usne bataya ki $1400 me bhi 30FPS MILEGA.",
-              "visual": "official",
-              "asset_hint": "cars"
-            },
-            {
-              "hindi": "इस वजह से कंसोल प्राइस पर काफी बहस छिड़ गई।",
-              "caption": "Is wajah se console price par BAHAS chhid gayi.",
-              "visual": "official",
-              "asset_hint": "characters"
-            },
-            {
-              "hindi": "तुम क्या सोचते हो? कमेंट करो, सब्सक्राइब करो और बेल आइकन दबाओ!",
-              "caption": "Tum kya SOCHTE ho? Comment, subscribe aur bell-icon dabao!",
-              "visual": "official",
-              "asset_hint": "trailer"
-            }
-          ],
-          "verification": {
-            "level": "REPORTED",
-            "reason": "reported by Arageek, Notebookcheck",
-            "outlets": [
-              "Arageek",
-              "Notebookcheck"
-            ]
-          },
-          "source": {
-            "headline": "[REPORTED] GameStop worker slams $1400 PS5 Pro price and console's GTA 6 30 fps performance - Notebookcheck (Fri, 25 Dec 2026 23:43:00 GMT)",
-            "outlet": "Notebookcheck",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOE8tQ1VfZ3dITHFqM2g4N2c1SVVXalVYcDlfQXlnVjd4dHhRUVlINi1PYVhubHJNV2dLeGx6YUJNajc5Q056UHFBNFNkbU1oRzREYVVDMFlkb3pLOVpHZU5BNWkwamxJeDlKTU1HZDUwelFjYVBNWnAxZEU4ZjFTbmdVTnVQcFlGSnk4MHBvNUVzeUpHZjY2c0VzZ3N5eVBJdEpaSlVYUm9MejZldXNvTWdoMXBadEJGdlRrbS1tbHlwUQ?oc=5",
-            "outlet_site": "https://www.notebookcheck.net",
-            "published": "Fri, 25 Dec 2026 23:43:00 GMT"
-          },
-          "sources": [
-            {
-              "headline": "GameStop worker tells shopper to skip the $1,400 PS5 Pro, citing GTA 6 at 30fps - Arageek",
-              "outlet": "Arageek",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb1NUMlNTRVdnemFnUUVMUTdkTWFEc2lOZzZCWnBZejBuS0UtRXFnVjdnaTQ4c01uZkZSSWdOcTlHS3RTNklFWHN6RDYtM2FxMVdIdVkwQ2RheXdsblVTcXBiVTJ3NzBmdkFwa0p6WFpPVFE4Y2oyVmlucjhaNTNmVnBSdFAxNDZaWGtyMjE2aklWOEJIREpQTHZyYUZhd2hEMnUxeVJn?oc=5",
-              "outlet_site": "https://www.arageek.com",
-              "published": "Sat, 26 Dec 2026 10:16:43 GMT"
-            },
-            {
-              "headline": "GameStop worker slams $1400 PS5 Pro price and console's GTA 6 30 fps performance - Notebookcheck",
-              "outlet": "Notebookcheck",
-              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOE8tQ1VfZ3dITHFqM2g4N2c1SVVXalVYcDlfQXlnVjd4dHhRUVlINi1PYVhubHJNV2dLeGx6YUJNajc5Q056UHFBNFNkbU1oRzREYVVDMFlkb3pLOVpHZU5BNWkwamxJeDlKTU1HZDUwelFjYVBNWnAxZEU4ZjFTbmdVTnVQcFlGSnk4MHBvNUVzeUpHZjY2c0VzZ3N5eVBJdEpaSlVYUm9MejZldXNvTWdoMXBadEJGdlRrbS1tbHlwUQ?oc=5",
-              "outlet_site": "https://www.notebookcheck.net",
-              "published": "Fri, 25 Dec 2026 23:43:00 GMT"
-            }
-          ]
-        },
-        "description": "GTA 6 PS5 Pro performance report. Report ke mutabik ek GameStop worker ne 1400 dollar PS5 Pro console price aur 30 fps GTA 6 performance par sawal uthaya. Tum kya sochte ho?\n\nStatus: Reported by Notebookcheck\nSource: Notebookcheck\nGTA VI media: Rockstar Games (official press kit).\nStock videos: Pixabay.\n\n#GTA6 #PS5Pro #GamingNews #GTA6FPS #GTA6Updates #Shorts",
-        "run_id": "51943917221",
-        "file": "20261226_1200.mp4"
-      }
-    }
-  ]
+    "IXSIaqQtop0": "183d13d672a6135061261295338444493dfdd1104f0a7de179fa73ca0f45b35e",
+    "TZKnl7E-Zyc": "0fed2a9f6c82f68fc20fae00830ab3dbcb74146e2fa642f3bae5e73dbc99190f"
+  }
 }
