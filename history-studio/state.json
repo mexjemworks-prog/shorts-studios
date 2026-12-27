@@ -36,7 +36,8 @@
     "Urumi",
     "Ahilyabai Holkar",
     "Derinkuyu underground city",
-    "Kailasa Temple, Ellora"
+    "Kailasa Temple, Ellora",
+    "Bhimbetka rock shelters"
   ],
   "pending": {
     "20261221_1831": {
@@ -136,7 +137,7 @@
       "file": "20261227_0628.mp4"
     }
   },
-  "posted_no": 10,
+  "posted_no": 11,
   "made_slots": [
     "2026-12-22-am",
     "2026-12-22-am",
@@ -149,7 +150,8 @@
     "2026-12-25-pm",
     "2026-12-26-am",
     "2026-12-26-pm",
-    "2026-12-27-am"
+    "2026-12-27-am",
+    "2026-12-27-pm"
   ],
-  "tg_offset": 260827092
+  "tg_offset": 260827094
 }
