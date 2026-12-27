@@ -34,7 +34,8 @@
     "[REPORTED] What is SixM? Unofficial GTA 6 multiplayer mod promises FiveM-style 512-player roleplay before GTA Online - The Times of India (Thu, 24 Dec 2026 09:11:00 GMT)",
     "[RUMOUR] Wish your boyfriend took errands as seriously as his GTA missions? A former banker vibe-coded an app for that. - Business Insider (Fri, 25 Dec 2026 05:01:01 GMT)",
     "[REPORTED] SixM trademark filed as Rockstar prepares GTA 6 Online and PC port - TweakTown (Fri, 25 Dec 2026 23:45:08 GMT)",
-    "[REPORTED] GameStop worker slams $1400 PS5 Pro price and console's GTA 6 30 fps performance - Notebookcheck (Fri, 25 Dec 2026 23:43:00 GMT)"
+    "[REPORTED] GameStop worker slams $1400 PS5 Pro price and console's GTA 6 30 fps performance - Notebookcheck (Fri, 25 Dec 2026 23:43:00 GMT)",
+    "[RUMOUR] Escape from Tarkov 1.4 Update—Full Patch Notes and New Features - Insider Gaming (Sat, 26 Dec 2026 07:01:00 GMT)"
   ],
   "pending": {
     "20261224_1207": {
@@ -136,9 +137,101 @@
       "description": "Rumour: GTA 6 mein Miami weather history se inspired ek winter event aane ki khabar hai. Fans ab Christmas ke baad iska wait kar rahe hain. Kya aap GTA 6 mein snowfall dekhna chahte ho?\n\nStatus: RUMOUR / LEAK - not confirmed by Rockstar Games\nSource: International Business Times UK\nGTA VI media: Rockstar Games (official press kit).\nStock videos: Pixabay.\n\n#GTA6 #GTA6Christmas #GTA6Hindi #RockstarGames #Shorts #Shorts",
       "run_id": "51580559158",
       "file": "20261224_1207.mp4"
+    },
+    "20261227_0512": {
+      "path": "/home/runner/work/shorts-studios/shorts-studios/gta6-studio/output/20261227_0512.mp4",
+      "title": "Rumour: Escape from Tarkov 1.4 Update Details",
+      "tags": [
+        "escape from tarkov",
+        "tarkov 1.4 update",
+        "tarkov patch notes",
+        "tarkov news",
+        "gaming news hindi",
+        "tarkov leak",
+        "escape from tarkov update",
+        "pc gaming news"
+      ],
+      "stamp": "20261227_0512",
+      "publish_at": null,
+      "thumb": "/home/runner/work/shorts-studios/shorts-studios/gta6-studio/output/20261227_0512_thumb.jpg",
+      "meta": {
+        "topic": "GAMING NEWS",
+        "hook_text": "TARKOV 1.4 UPDATE RUMOUR",
+        "hashtags": [
+          "#EscapeFromTarkov",
+          "#TarkovUpdate",
+          "#GamingNews",
+          "#HinglishGaming",
+          "#Rumour"
+        ],
+        "scenes": [
+          {
+            "hindi": "Escape from Tarkov 1.4 update ka rumour hai!",
+            "caption": "Escape from Tarkov 1.4 update ka RUMOUR hai!",
+            "visual": "ai",
+            "asset_hint": ""
+          },
+          {
+            "hindi": "Insider Gaming ke mutabik yeh leak saamne aaya hai.",
+            "caption": "Insider Gaming ke mutabik yeh LEAK saamne aaya hai.",
+            "visual": "stock",
+            "asset_hint": ""
+          },
+          {
+            "hindi": "Full patch notes ki jankari share ki gayi hai.",
+            "caption": "Full patch notes ki JANKARI share ki gayi hai.",
+            "visual": "ai",
+            "asset_hint": ""
+          },
+          {
+            "hindi": "Naye features is update mein add honge.",
+            "caption": "Naye FEATURES is update mein add honge.",
+            "visual": "stock",
+            "asset_hint": ""
+          },
+          {
+            "hindi": "Official confirm hona abhi baaki hai.",
+            "caption": "Official CONFIRM hona abhi baaki hai.",
+            "visual": "ai",
+            "asset_hint": ""
+          },
+          {
+            "hindi": "Tumhe yeh update kaisa laga? Comment karo, subscribe karo aur bell icon dabao!",
+            "caption": "Tumhe yeh update kaisa laga? COMMENT karo, subscribe karo aur bell icon dabao!",
+            "visual": "stock",
+            "asset_hint": ""
+          }
+        ],
+        "verification": {
+          "level": "RUMOUR",
+          "reason": "leak / rumour wording or only rumour sites (Insider Gaming)",
+          "outlets": [
+            "Insider Gaming"
+          ]
+        },
+        "source": {
+          "headline": "[RUMOUR] Escape from Tarkov 1.4 Update—Full Patch Notes and New Features - Insider Gaming (Sat, 26 Dec 2026 07:01:00 GMT)",
+          "outlet": "Insider Gaming",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSW9pSGlRdlVXbHluNHVDRWNXbkZQYWV5dmprbHZKeFhNeUZLYkVqM1hWaU9vZTZVVnVGMHVuMndCYXRpVDJlRm9MNFlPRGtacXVzdjN0Vk9fMjM0cG45ZHVUU1NhTHhJdkxHRVhxdDVfemJPV2pzeVhSZVlRWl9VSnNzR21SSGN1cWpV?oc=5",
+          "outlet_site": "https://insider-gaming.com",
+          "published": "Sat, 26 Dec 2026 07:01:00 GMT"
+        },
+        "sources": [
+          {
+            "headline": "Escape from Tarkov 1.4 Update—Full Patch Notes and New Features - Insider Gaming",
+            "outlet": "Insider Gaming",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSW9pSGlRdlVXbHluNHVDRWNXbkZQYWV5dmprbHZKeFhNeUZLYkVqM1hWaU9vZTZVVnVGMHVuMndCYXRpVDJlRm9MNFlPRGtacXVzdjN0Vk9fMjM0cG45ZHVUU1NhTHhJdkxHRVhxdDVfemJPV2pzeVhSZVlRWl9VSnNzR21SSGN1cWpV?oc=5",
+            "outlet_site": "https://insider-gaming.com",
+            "published": "Sat, 26 Dec 2026 07:01:00 GMT"
+          }
+        ]
+      },
+      "description": "Rumour: Escape from Tarkov 1.4 update ke details leak ho gaye hain. Naye features aur patch notes saamne aaye hain. Tumhe yeh update kaisa laga?\n\nStatus: RUMOUR / LEAK - not confirmed by Rockstar Games\nSource: Insider Gaming\nStock videos: Pixabay.\n\n#EscapeFromTarkov #TarkovUpdate #GamingNews #HinglishGaming #Rumour #Shorts",
+      "run_id": "52061151788",
+      "file": "20261227_0512.mp4"
     }
   },
-  "topic_i": 4,
+  "topic_i": 0,
   "pexels_used": [
     "px26619",
     "px31806",
@@ -194,9 +287,12 @@
     "px338612",
     "px264525",
     "px140595",
-    "px230707"
+    "px230707",
+    "px180776",
+    "px11414",
+    "px120195"
   ],
-  "slot_i": 21,
+  "slot_i": 22,
   "tg_offset": 392350132,
   "made_slots": [
     "2026-12-22-am",
@@ -212,7 +308,8 @@
     "2026-12-25-am",
     "2026-12-25-pm",
     "2026-12-26-am",
-    "2026-12-26-pm"
+    "2026-12-26-pm",
+    "2026-12-27-am"
   ],
   "uploaded": {
     "20261222_0907": "72L_Q7TU-rU",
