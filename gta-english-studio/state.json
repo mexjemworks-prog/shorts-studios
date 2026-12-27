@@ -9,7 +9,8 @@
     "[REPORTED] GTA 6 Christmas House: Location, how to get there and more details - The Times of India (Thu, 24 Dec 2026 17:05:00 GMT)",
     "[REPORTED] 6 GTA 6 Christmas Easter Eggs and Where to Find Them - VICE",
     "[RUMOUR] New Rockstar Trademark Hints at Major GTA 6 Online Features - VICE (Fri, 25 Dec 2026 19:09:12 GMT)",
-    "[REPORTED] How to get Marc Marquez’s MotoGP bike in GTA 6 - Crash.net (Sat, 26 Dec 2026 09:05:28 GMT)"
+    "[REPORTED] How to get Marc Marquez’s MotoGP bike in GTA 6 - Crash.net (Sat, 26 Dec 2026 09:05:28 GMT)",
+    "[REPORTED] GTA 6: What Happens If Jason Neglects Lucia? - IGN India"
   ],
   "pending": {},
   "made": [
@@ -82,10 +83,17 @@
       "level": "REPORTED",
       "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZDJxSDE5U21mdDVYLVIzcDZ3OUg4c3FubTZRcmFBN2FrZWhWY1RFa01VNkQ1LXNzbVI0TE1CaFdibWJHRlkyZUFpZHJSY19ZN2gwLXpxSENXWFRFM0h6aUNXZnFTOGlhczI5SU9IZmFGVGpkSVZ6MzhEUkhObWdMc21WZHBRY3NSVmU4?oc=5",
       "headline": "[REPORTED] How to get Marc Marquez’s MotoGP bike in GTA 6 - Crash.net (Sat, 26 Dec 2026 09:05:28 GMT)"
+    },
+    {
+      "stamp": "20261227_0743",
+      "title": "GTA 6: What Happens If Jason Neglects Lucia?",
+      "level": "REPORTED",
+      "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc090WExwMFRBV25lWnZHblQ2VTItWjBtY095LWU3Z0dKcDIydmhWVUpoeWxYcTBSSzlVTEtQQkhwSkE4eXAyYUxBYm1kQWJOR1FsNVlUY2REa0l2bnAzbDF3Tnp3dVNuUlBnSWVpZDM4TWNCVmFnWlExSTZQN0tVazZva0hSOFlwLUg2MWpTY1NxQQ?oc=5",
+      "headline": "[REPORTED] GTA 6: What Happens If Jason Neglects Lucia? - IGN India"
     }
   ],
   "topic_i": 4,
-  "slot_i": 9,
+  "slot_i": 10,
   "pexels_used": [
     "px268239",
     "px15936",
@@ -105,7 +113,9 @@
     "px127478",
     "px367098",
     "px19627",
-    "px230707"
+    "px230707",
+    "px9473",
+    "px266383"
   ],
   "made_slots": [
     "2026-12-22-am",
@@ -117,6 +127,7 @@
     "2026-12-25-am",
     "2026-12-25-pm",
     "2026-12-26-am",
-    "2026-12-26-pm"
+    "2026-12-26-pm",
+    "2026-12-27-am"
   ]
 }
