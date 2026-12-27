@@ -35,7 +35,8 @@
     "[RUMOUR] Wish your boyfriend took errands as seriously as his GTA missions? A former banker vibe-coded an app for that. - Business Insider (Fri, 25 Dec 2026 05:01:01 GMT)",
     "[REPORTED] SixM trademark filed as Rockstar prepares GTA 6 Online and PC port - TweakTown (Fri, 25 Dec 2026 23:45:08 GMT)",
     "[REPORTED] GameStop worker slams $1400 PS5 Pro price and console's GTA 6 30 fps performance - Notebookcheck (Fri, 25 Dec 2026 23:43:00 GMT)",
-    "[RUMOUR] Escape from Tarkov 1.4 Update—Full Patch Notes and New Features - Insider Gaming (Sat, 26 Dec 2026 07:01:00 GMT)"
+    "[RUMOUR] Escape from Tarkov 1.4 Update—Full Patch Notes and New Features - Insider Gaming (Sat, 26 Dec 2026 07:01:00 GMT)",
+    "Take-Two Trademarks SixM for GTA 6, FiveM-Style Multiplayer - Report - Khel Now"
   ],
   "pending": {
     "20261224_1207": {
@@ -231,7 +232,7 @@
       "file": "20261227_0512.mp4"
     }
   },
-  "topic_i": 0,
+  "topic_i": 4,
   "pexels_used": [
     "px26619",
     "px31806",
@@ -290,10 +291,11 @@
     "px230707",
     "px180776",
     "px11414",
-    "px120195"
+    "px120195",
+    "px180386"
   ],
-  "slot_i": 22,
-  "tg_offset": 392350132,
+  "slot_i": 23,
+  "tg_offset": 392350133,
   "made_slots": [
     "2026-12-22-am",
     "2026-12-22-am",
@@ -309,7 +311,8 @@
     "2026-12-25-pm",
     "2026-12-26-am",
     "2026-12-26-pm",
-    "2026-12-27-am"
+    "2026-12-27-am",
+    "2026-12-27-pm"
   ],
   "uploaded": {
     "20261222_0907": "72L_Q7TU-rU",
@@ -322,7 +325,8 @@
     "20261225_0603": "fSKGjpe1Aak",
     "20261225_1158": "VlGiC0fSYcc",
     "20261226_0514": "IXSIaqQtop0",
-    "20261226_1200": "TZKnl7E-Zyc"
+    "20261226_1200": "TZKnl7E-Zyc",
+    "20261227_1202": "VP_jdxGk4A4"
   },
   "uploaded_hashes": {
     "72L_Q7TU-rU": "540788e2654cbf487ae564343fee8cc361b431d9c2dfdb78b0381d0a03bffa68",
@@ -335,6 +339,7 @@
     "fSKGjpe1Aak": "ccfbd834299a10d97f0fc1455bf36d36ea4234c3c1c108bdf5102cf836e62101",
     "VlGiC0fSYcc": "8a6794d883c86ccb8297db36e74faf299dc8f0ed24194c68f87e51fe5e66112d",
     "IXSIaqQtop0": "183d13d672a6135061261295338444493dfdd1104f0a7de179fa73ca0f45b35e",
-    "TZKnl7E-Zyc": "0fed2a9f6c82f68fc20fae00830ab3dbcb74146e2fa642f3bae5e73dbc99190f"
+    "TZKnl7E-Zyc": "0fed2a9f6c82f68fc20fae00830ab3dbcb74146e2fa642f3bae5e73dbc99190f",
+    "VP_jdxGk4A4": "0cc5df5d0a69962fcd0565040e69f54601bf5a63430ae4723efdf6df559e70d2"
   }
 }

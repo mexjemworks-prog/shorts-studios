@@ -1,11 +1,12 @@
 # GTA 6 Hinglish Daily - studio dashboard
 
-Updated 2026-12-27T17:15:12+05:30 (India time). Uploads are **private**; the studio never publishes on its own.
+Updated 2026-12-27T17:39:33+05:30 (India time). Uploads are **private**; the studio never publishes on its own.
 
-🟡 SEO Review Pending: **10** · 🔵 Scheduled: **1**
+🟡 SEO Review Pending: **11** · 🔵 Scheduled: **1**
 
 | Uploaded | Status | Title | Video | Story check | Main source |
 |---|---|---|---|---|---|
+| 2026-12-27 17:39 | 🟡 SEO Review Pending | GTA 6 Mein SixM RP Aayega? Rockstar Update! | [VP_jdxGk4A4](https://studio.youtube.com/video/VP_jdxGk4A4/edit) | REPORTED | [Khel Now](https://news.google.com/rss/articles/CBMiekFVX3lxTFB0bUxSUEo4bkFEQm15WENmM01RaC1LbEpUcWVRLVZjTkE3dWxhVjFfSHdZZ2k0NkZ4Z2VYWWttNjh1UEEyTUx6Mm1sYUMwOUZaeUZZb2gxZGd3ZTZxZHNuX21ONlNSNlNCRDVUUHVIc2lRVGpab0VWRDdB?oc=5) |
 | 2026-12-26 19:47 | 🟡 SEO Review Pending | GTA 6 Mein PS5 Pro Par 30FPS? GameStop Worker Claim! | [TZKnl7E-Zyc](https://studio.youtube.com/video/TZKnl7E-Zyc/edit) | REPORTED | [Notebookcheck](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOE8tQ1VfZ3dITHFqM2g4N2c1SVVXalVYcDlfQXlnVjd4dHhRUVlINi1PYVhubHJNV2dLeGx6YUJNajc5Q056UHFBNFNkbU1oRzREYVVDMFlkb3pLOVpHZU5BNWkwamxJeDlKTU1HZDUwelFjYVBNWnAxZEU4ZjFTbmdVTnVQcFlGSnk4MHBvNUVzeUpHZjY2c0VzZ3N5eVBJdEpaSlVYUm9MejZldXNvTWdoMXBadEJGdlRrbS1tbHlwUQ?oc=5) |
 | 2026-12-26 10:50 | 🟡 SEO Review Pending | GTA 6 Mein SixM Kya Hai? PC Port Update! | [IXSIaqQtop0](https://studio.youtube.com/video/IXSIaqQtop0/edit) | REPORTED | [TweakTown](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdm5oQW8zQWxkYk0xN2syOVA4TUYwV2tkRmhBRXl3WjhDME4xd3JUQjR3MDdHSGZTOFV4OVoySHFVclNjUmVqTFhQNG5yZFJ1RDZjMkplUXdNSXhsbDNUaDdfWGJmY0dwT3Qwc1YtVDV5eXNDLXp4XzRpbkRiZTZISE5HV1lvZFo0TEJ3ZDd1QjZTWi1CbkpjTkxEbmtBWjJsN3lVZk1IN1VaWnlpQnpEY21LeE9yZw?oc=5) |
 | 2026-12-25 17:52 | 🟡 SEO Review Pending | GTA 6 Mein Real Missions App? Rumour Update! | [VlGiC0fSYcc](https://studio.youtube.com/video/VlGiC0fSYcc/edit) | RUMOUR | [Business Insider](https://news.google.com/rss/articles/CBMinAFBVV95cUxNUzgzV3JXN1dvc1ZLY1RQZy1MNlRPWmw0c0cxTng1VExNWTRtT3RlazRYS0I5aFNYZTNMM0RHWHNpZmx4UVJ0Y2tEMmhCOHBJRDJScl9vbEVMLVQ2NEtDTFJYX2I2MEI4RWM2YktsOTUwMHNzSVhELWwzRVZMYU52bjZjd3l2MXk0Y2g1ZXF0aUtmbWpHV19fODFTU28?oc=5) |
