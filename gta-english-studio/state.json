@@ -10,7 +10,8 @@
     "[REPORTED] 6 GTA 6 Christmas Easter Eggs and Where to Find Them - VICE",
     "[RUMOUR] New Rockstar Trademark Hints at Major GTA 6 Online Features - VICE (Fri, 25 Dec 2026 19:09:12 GMT)",
     "[REPORTED] How to get Marc Marquez’s MotoGP bike in GTA 6 - Crash.net (Sat, 26 Dec 2026 09:05:28 GMT)",
-    "[REPORTED] GTA 6: What Happens If Jason Neglects Lucia? - IGN India"
+    "[REPORTED] GTA 6: What Happens If Jason Neglects Lucia? - IGN India",
+    "[REPORTED] Take-Two Trademarks SixM for GTA 6, FiveM-Style Multiplayer - Report - Khel Now (Sun, 27 Dec 2026 07:30:00 GMT)"
   ],
   "pending": {},
   "made": [
@@ -90,10 +91,17 @@
       "level": "REPORTED",
       "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc090WExwMFRBV25lWnZHblQ2VTItWjBtY095LWU3Z0dKcDIydmhWVUpoeWxYcTBSSzlVTEtQQkhwSkE4eXAyYUxBYm1kQWJOR1FsNVlUY2REa0l2bnAzbDF3Tnp3dVNuUlBnSWVpZDM4TWNCVmFnWlExSTZQN0tVazZva0hSOFlwLUg2MWpTY1NxQQ?oc=5",
       "headline": "[REPORTED] GTA 6: What Happens If Jason Neglects Lucia? - IGN India"
+    },
+    {
+      "stamp": "20261227_1433",
+      "title": "GTA 6: Is Official Roleplay Multiplayer Coming?",
+      "level": "REPORTED",
+      "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0bUxSUEo4bkFEQm15WENmM01RaC1LbEpUcWVRLVZjTkE3dWxhVjFfSHdZZ2k0NkZ4Z2VYWWttNjh1UEEyTUx6Mm1sYUMwOUZaeUZZb2gxZGd3ZTZxZHNuX21ONlNSNlNCRDVUUHVIc2lRVGpab0VWRDdB?oc=5",
+      "headline": "[REPORTED] Take-Two Trademarks SixM for GTA 6, FiveM-Style Multiplayer - Report - Khel Now (Sun, 27 Dec 2026 07:30:00 GMT)"
     }
   ],
   "topic_i": 4,
-  "slot_i": 10,
+  "slot_i": 11,
   "pexels_used": [
     "px268239",
     "px15936",
@@ -115,7 +123,9 @@
     "px19627",
     "px230707",
     "px9473",
-    "px266383"
+    "px266383",
+    "px37256",
+    "px190486"
   ],
   "made_slots": [
     "2026-12-22-am",
@@ -128,6 +138,7 @@
     "2026-12-25-pm",
     "2026-12-26-am",
     "2026-12-26-pm",
-    "2026-12-27-am"
+    "2026-12-27-am",
+    "2026-12-27-pm"
   ]
 }
