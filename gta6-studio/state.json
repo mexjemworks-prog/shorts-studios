@@ -37,7 +37,8 @@
     "[REPORTED] GameStop worker slams $1400 PS5 Pro price and console's GTA 6 30 fps performance - Notebookcheck (Fri, 25 Dec 2026 23:43:00 GMT)",
     "[RUMOUR] Escape from Tarkov 1.4 Update—Full Patch Notes and New Features - Insider Gaming (Sat, 26 Dec 2026 07:01:00 GMT)",
     "Take-Two Trademarks SixM for GTA 6, FiveM-Style Multiplayer - Report - Khel Now",
-    "[REPORTED] Nexus Mods says GTA 6 PC release date is coming soon while promoting modathon - Notebookcheck (Mon, 28 Dec 2026 02:40:00 GMT)"
+    "[REPORTED] Nexus Mods says GTA 6 PC release date is coming soon while promoting modathon - Notebookcheck (Mon, 28 Dec 2026 02:40:00 GMT)",
+    "[REPORTED] KOTOR Remake: 0 Game Pass Day One Deals Signed - shattered.io (Mon, 28 Dec 2026 05:57:50 GMT)"
   ],
   "pending": {
     "20261224_1207": {
@@ -233,7 +234,7 @@
       "file": "20261227_0512.mp4"
     }
   },
-  "topic_i": 4,
+  "topic_i": 1,
   "pexels_used": [
     "px26619",
     "px31806",
@@ -295,10 +296,15 @@
     "px120195",
     "px180386",
     "px338954",
-    "px30154"
+    "px30154",
+    "px185808",
+    "px19600",
+    "px25104",
+    "px36510",
+    "px122739"
   ],
-  "slot_i": 24,
-  "tg_offset": 392350134,
+  "slot_i": 25,
+  "tg_offset": 392350135,
   "made_slots": [
     "2026-12-22-am",
     "2026-12-22-am",
@@ -316,7 +322,8 @@
     "2026-12-26-pm",
     "2026-12-27-am",
     "2026-12-27-pm",
-    "2026-12-28-am"
+    "2026-12-28-am",
+    "2026-12-28-pm"
   ],
   "uploaded": {
     "20261222_0907": "72L_Q7TU-rU",
@@ -331,7 +338,8 @@
     "20261226_0514": "IXSIaqQtop0",
     "20261226_1200": "TZKnl7E-Zyc",
     "20261227_1202": "VP_jdxGk4A4",
-    "20261228_0536": "UU2x4ONdeLg"
+    "20261228_0536": "UU2x4ONdeLg",
+    "20261228_1206": "uIxZlHKsjwI"
   },
   "uploaded_hashes": {
     "72L_Q7TU-rU": "540788e2654cbf487ae564343fee8cc361b431d9c2dfdb78b0381d0a03bffa68",
@@ -346,6 +354,7 @@
     "IXSIaqQtop0": "183d13d672a6135061261295338444493dfdd1104f0a7de179fa73ca0f45b35e",
     "TZKnl7E-Zyc": "0fed2a9f6c82f68fc20fae00830ab3dbcb74146e2fa642f3bae5e73dbc99190f",
     "VP_jdxGk4A4": "0cc5df5d0a69962fcd0565040e69f54601bf5a63430ae4723efdf6df559e70d2",
-    "UU2x4ONdeLg": "bf20415d2ce0b866302214b72a47cc9af43caa82f1efeb2be433826bb021dddb"
+    "UU2x4ONdeLg": "bf20415d2ce0b866302214b72a47cc9af43caa82f1efeb2be433826bb021dddb",
+    "uIxZlHKsjwI": "067e7ffb5ac9e6e399f1d4f76d48b4dc19ff866b5a3069b6ac3db1b3bb6b054b"
   }
 }
