@@ -37,7 +37,8 @@
     "Ahilyabai Holkar",
     "Derinkuyu underground city",
     "Kailasa Temple, Ellora",
-    "Bhimbetka rock shelters"
+    "Bhimbetka rock shelters",
+    "Göbekli Tepe"
   ],
   "pending": {
     "20261221_1831": {
@@ -137,7 +138,7 @@
       "file": "20261227_0628.mp4"
     }
   },
-  "posted_no": 11,
+  "posted_no": 12,
   "made_slots": [
     "2026-12-22-am",
     "2026-12-22-am",
@@ -151,7 +152,8 @@
     "2026-12-26-am",
     "2026-12-26-pm",
     "2026-12-27-am",
-    "2026-12-27-pm"
+    "2026-12-27-pm",
+    "2026-12-28-am"
   ],
-  "tg_offset": 260827094
+  "tg_offset": 260827095
 }
