@@ -38,7 +38,8 @@
     "Derinkuyu underground city",
     "Kailasa Temple, Ellora",
     "Bhimbetka rock shelters",
-    "Göbekli Tepe"
+    "Göbekli Tepe",
+    "Lalitaditya Muktapida"
   ],
   "pending": {
     "20261221_1831": {
@@ -138,7 +139,7 @@
       "file": "20261227_0628.mp4"
     }
   },
-  "posted_no": 12,
+  "posted_no": 13,
   "made_slots": [
     "2026-12-22-am",
     "2026-12-22-am",
@@ -153,7 +154,8 @@
     "2026-12-26-pm",
     "2026-12-27-am",
     "2026-12-27-pm",
-    "2026-12-28-am"
+    "2026-12-28-am",
+    "2026-12-28-pm"
   ],
-  "tg_offset": 260827095
+  "tg_offset": 260827096
 }
