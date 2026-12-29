@@ -1,11 +1,12 @@
 # GTA 6 Hinglish Daily - studio dashboard
 
-Updated 2026-12-29T16:50:33+05:30 (India time). Uploads are **private**; the studio never publishes on its own.
+Updated 2026-12-29T18:08:23+05:30 (India time). Uploads are **private**; the studio never publishes on its own.
 
-🟡 SEO Review Pending: **14** · 🔵 Scheduled: **1**
+🟡 SEO Review Pending: **15** · 🔵 Scheduled: **1**
 
 | Uploaded | Status | Title | Video | Story check | Main source |
 |---|---|---|---|---|---|
+| 2026-12-29 18:08 | 🟡 SEO Review Pending | GTA 6 Mein Hidden Safehouses? Players Secret Find! | [AYQnFiTSeY8](https://studio.youtube.com/video/AYQnFiTSeY8/edit) | REPORTED | [Khel Now](https://news.google.com/rss/articles/CBMidkFVX3lxTE51N3VZZVJlSElJQUk4dWRKbDMtby1pZ19NemZULUpyb3JUZkRBam9oeUZXWkNXWjdFMDYwWDdxV1hrX3pVRXJZeFJIMHdCREMzUndEblZpWEpPd0J0UDRDMWpJeTdwbko5cHlHTG5DcmNsbkJuU2c?oc=5) |
 | 2026-12-29 11:55 | 🟡 SEO Review Pending | GTA 6 Rumour: New Feature Found! | [8BuqyhAZGD4](https://studio.youtube.com/video/8BuqyhAZGD4/edit) | RUMOUR | [ScreenRant](https://news.google.com/rss/articles/CBMiakFVX3lxTE0xbGZkNGt6NTliZmpRdWhzc2loUmJxbHpYNm9CMVBNeXZEdDkyQ3lDc05LZHN1UFI3d3RNamhQNkV4QU82S3NySE5XbzIzd1dhYjhKQ0gydzZOUDlKTXpJMUYtczR6VEM2VkE?oc=5) |
 | 2026-12-28 18:30 | 🟡 SEO Review Pending | KOTOR Remake Game Pass Par Nahi Aayega? | [uIxZlHKsjwI](https://studio.youtube.com/video/uIxZlHKsjwI/edit) | REPORTED | [shattered.io](https://news.google.com/rss/articles/CBMilgFBVV95cUxNY0JWV3lMdnhwM05PMG1UU2NhSEsxbUlXaXR5RUJydW1rRkNUUVB1NmRYNGZIaWxxUDhnTDlndlRueHpHNkN4UnJEWUczNEpMRGJHUjNCVktNR3MwX1V2dzdFeDlvWFBraW5LVG9tQ1JJRElFNl9ZNEMzRFJ5UzNHRDZTcEtMekwxX0Vod2ptTDdibHZlS1E?oc=5) |
 | 2026-12-28 11:11 | 🟡 SEO Review Pending | GTA 6 Mein PC Release Date Jaldi? | [UU2x4ONdeLg](https://studio.youtube.com/video/UU2x4ONdeLg/edit) | REPORTED | [Notebookcheck](https://news.google.com/rss/articles/CBMivwFBVV95cUxQR1FVQTB6WmE3aVotWk5iNGVsNWF3RkpCMGFpLVZ4bTlCeVJ2Y3NYZFVYRmlPcFVKX3dDMGxDVE9xTnVzYURndjlNNF9VNEdOa2UtU1V0RjQxWkw3cUF1QUJIcldQT1Z3b01oVkhxaG5xY0EwY29hVk9IVThONVFlSXpQTHYtNFJLcDJpd1l0d1kyZmpydVJTcExsOXVCNVFFY1ZvdV9mQ2ZqUkhfdi04RVdLYVdGUV9EaGsxeXJxNA?oc=5) |

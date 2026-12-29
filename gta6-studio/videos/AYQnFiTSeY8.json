@@ -1,0 +1,137 @@
+{
+  "video_id": "AYQnFiTSeY8",
+  "url": "https://youtube.com/shorts/AYQnFiTSeY8",
+  "studio_url": "https://studio.youtube.com/video/AYQnFiTSeY8/edit",
+  "upload_date": "2026-12-29T18:08:23+05:30",
+  "uploaded_privacy": "private",
+  "status": "SEO Review Pending",
+  "status_checked": "2026-12-29T18:08:23+05:30",
+  "stamp": "20261229_1202",
+  "topic": "GTA 6 NEWS",
+  "source": {
+    "headline": "[REPORTED] Players discover hidden GTA 6 CribCrash Airbnb safehouses across Leonida - Khel Now (Tue, 29 Dec 2026 06:40:00 GMT)",
+    "outlet": "Khel Now",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51N3VZZVJlSElJQUk4dWRKbDMtby1pZ19NemZULUpyb3JUZkRBam9oeUZXWkNXWjdFMDYwWDdxV1hrX3pVRXJZeFJIMHdCREMzUndEblZpWEpPd0J0UDRDMWpJeTdwbko5cHlHTG5DcmNsbkJuU2c?oc=5",
+    "outlet_site": "https://khelnow.com",
+    "published": "Tue, 29 Dec 2026 06:40:00 GMT"
+  },
+  "sources": [
+    {
+      "headline": "Players discover hidden GTA 6 CribCrash Airbnb safehouses across Leonida - Khel Now",
+      "outlet": "Khel Now",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51N3VZZVJlSElJQUk4dWRKbDMtby1pZ19NemZULUpyb3JUZkRBam9oeUZXWkNXWjdFMDYwWDdxV1hrX3pVRXJZeFJIMHdCREMzUndEblZpWEpPd0J0UDRDMWpJeTdwbko5cHlHTG5DcmNsbkJuU2c?oc=5",
+      "outlet_site": "https://khelnow.com",
+      "published": "Tue, 29 Dec 2026 06:40:00 GMT"
+    },
+    {
+      "headline": "GTA 6 Players Discover Abandoned Airbnb-Style Locations That Rockstar Never Used - Beebom",
+      "outlet": "Beebom",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS0JXYVVZOUplV25KVGxCcXlJd05OdGpmNTFLbDRCVVZzMUc0NjN4ZjVvN3lVZFZzTEsyTXJ1cjdid1RucVlnVmxnb1VvUmRaT0NsZVhQS2tuZlMxazhmazBNaTlBSDV3YlRMMG5VVnZGSGVUUTBUX0RYZ1ZZNzVzT9IBhgFBVV95cUxOR2dCekpic1k1SUxYdlVOazJJMF91VVZfakwtZ2dhMVdSSmxVbnVWcm9FNjV6d0g0V1ZCd2ViTHJfSVBCaDhtQ0haS0VKX3VCLTdOdTg0eEVOYmFxTGpFY0JZMFlBQVpfXzdBRHgtRHo1RTNzR1hCUVhkZFlnZ1A1RTFXUW1nQQ?oc=5",
+      "outlet_site": "https://beebom.com",
+      "published": "Mon, 28 Dec 2026 09:33:05 GMT"
+    },
+    {
+      "headline": "GTA 6 Players Want Rockstar to Add Airbnb-Style Rentals After Discovering CribCrash - Power Up Gaming",
+      "outlet": "Power Up Gaming",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sZXpKTnhnc2dRREdmQlF5RWtVTlRuVUIwZENrZmpVdDRld1M4Sk1EYlFaLThMWVhPV0wyMU1qX0ducDVrZHNPcDVXMkx3U1ZIUU1iaUk5OXJfWjlBeDlNTGJZTlNWWXk4b3FRRDdob2JNOERYTzJjaWtn?oc=5",
+      "outlet_site": "https://powerupgaming.co.uk",
+      "published": "Mon, 28 Dec 2026 15:33:31 GMT"
+    }
+  ],
+  "verification": {
+    "level": "REPORTED",
+    "reason": "reported by Beebom, Khel Now, Power Up Gaming",
+    "outlets": [
+      "Beebom",
+      "Khel Now",
+      "Power Up Gaming"
+    ]
+  },
+  "script": [
+    {
+      "scene": 1,
+      "voice_hindi": "GTA 6 mein players ko secret safehouses mile hain?",
+      "caption": "GTA 6 mein players ko SECRET safehouses mile hain?",
+      "visual": "official",
+      "asset_hint": "city"
+    },
+    {
+      "scene": 2,
+      "voice_hindi": "Report ke mutabik Leonida mein hidden safehouses dhoondhe gaye.",
+      "caption": "Report ke mutabik Leonida mein HIDDEN safehouses dhoondhe gaye.",
+      "visual": "official",
+      "asset_hint": "vicecity"
+    },
+    {
+      "scene": 3,
+      "voice_hindi": "In hidden locations ko CribCrash safehouses kaha ja raha hai.",
+      "caption": "In hidden locations ko CribCrash SAFEHOUSES kaha ja raha.",
+      "visual": "official",
+      "asset_hint": "town"
+    },
+    {
+      "scene": 4,
+      "voice_hindi": "Yeh Airbnb style safehouses poore map par faile hain.",
+      "caption": "Yeh Airbnb style safehouses poore MAP par faile hain.",
+      "visual": "official",
+      "asset_hint": "cars"
+    },
+    {
+      "scene": 5,
+      "voice_hindi": "Players game ke alag alag areas mein inhe dhoondh rahe hain.",
+      "caption": "Players game ke alag-alag areas mein inhe DHOONDH rahe.",
+      "visual": "official",
+      "asset_hint": "trailer"
+    },
+    {
+      "scene": 6,
+      "voice_hindi": "Kya tum hidden safehouses dhoondh paoge? Comment karo, subscribe karo aur bell icon dabao!",
+      "caption": "Kya tum HIDDEN safehouses dhoondh paoge? Comment aur subscribe karo!",
+      "visual": "official",
+      "asset_hint": "cover"
+    }
+  ],
+  "transcript": "GTA 6 mein players ko secret safehouses mile hain? Report ke mutabik Leonida mein hidden safehouses dhoondhe gaye. In hidden locations ko CribCrash safehouses kaha ja raha hai. Yeh Airbnb style safehouses poore map par faile hain. Players game ke alag alag areas mein inhe dhoondh rahe hain. Kya tum hidden safehouses dhoondh paoge? Comment karo, subscribe karo aur bell icon dabao!",
+  "transcript_roman": "GTA 6 mein players ko SECRET safehouses mile hain? Report ke mutabik Leonida mein HIDDEN safehouses dhoondhe gaye. In hidden locations ko CribCrash SAFEHOUSES kaha ja raha. Yeh Airbnb style safehouses poore MAP par faile hain. Players game ke alag-alag areas mein inhe DHOONDH rahe. Kya tum HIDDEN safehouses dhoondh paoge? Comment aur subscribe karo!",
+  "metadata": {
+    "title": "GTA 6 Mein Hidden Safehouses? Players Secret Find!",
+    "description": "GTA 6 map par players ko secret safehouses mile hain. Report ke mutabik Leonida mein CribCrash Airbnb safehouses dhoondhe gaye hain. Kya tum hidden safehouses dhoondh paoge?\n\nStatus: Reported by Khel Now\nSource: Khel Now\nGTA VI media: Rockstar Games (official press kit).\nStock videos: Pixabay.\n\n#GTA6 #GTA6Leaks #GTA6Gaming #GamingNews #GamingHinglish #Shorts",
+    "tags": [
+      "gta 6",
+      "gta 6 safehouses",
+      "gta 6 hidden secrets",
+      "gta 6 cribcrash",
+      "gta 6 leonida map",
+      "gta 6 secrets hindi",
+      "gta 6 news hinglish",
+      "gta 6 gameplay updates",
+      "gaming news",
+      "gaming news hindi",
+      "game update",
+      "new games",
+      "upcoming games",
+      "esports india",
+      "gamer",
+      "gaming hindi"
+    ],
+    "hashtags": [
+      "#GTA6",
+      "#GTA6Leaks",
+      "#GTA6Gaming",
+      "#GamingNews",
+      "#GamingHinglish"
+    ],
+    "hook_text": "GTA 6 HIDDEN SAFEHOUSES?",
+    "category_id": "20",
+    "language": "hi",
+    "thumbnail": "set (frame with hook text)"
+  },
+  "metadata_live": null,
+  "publish_at": null,
+  "history": [
+    {
+      "at": "2026-12-29T18:08:23+05:30",
+      "event": "uploaded as private"
+    }
+  ]
+}
