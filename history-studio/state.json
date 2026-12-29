@@ -39,7 +39,8 @@
     "Kailasa Temple, Ellora",
     "Bhimbetka rock shelters",
     "Göbekli Tepe",
-    "Lalitaditya Muktapida"
+    "Lalitaditya Muktapida",
+    "Pandita Ramabai"
   ],
   "pending": {
     "20261221_1831": {
@@ -139,7 +140,7 @@
       "file": "20261227_0628.mp4"
     }
   },
-  "posted_no": 13,
+  "posted_no": 14,
   "made_slots": [
     "2026-12-22-am",
     "2026-12-22-am",
@@ -155,7 +156,8 @@
     "2026-12-27-am",
     "2026-12-27-pm",
     "2026-12-28-am",
-    "2026-12-28-pm"
+    "2026-12-28-pm",
+    "2026-12-29-am"
   ],
-  "tg_offset": 260827096
+  "tg_offset": 260827097
 }
