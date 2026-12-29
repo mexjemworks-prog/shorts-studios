@@ -38,7 +38,8 @@
     "[RUMOUR] Escape from Tarkov 1.4 Update—Full Patch Notes and New Features - Insider Gaming (Sat, 26 Dec 2026 07:01:00 GMT)",
     "Take-Two Trademarks SixM for GTA 6, FiveM-Style Multiplayer - Report - Khel Now",
     "[REPORTED] Nexus Mods says GTA 6 PC release date is coming soon while promoting modathon - Notebookcheck (Mon, 28 Dec 2026 02:40:00 GMT)",
-    "[REPORTED] KOTOR Remake: 0 Game Pass Day One Deals Signed - shattered.io (Mon, 28 Dec 2026 05:57:50 GMT)"
+    "[REPORTED] KOTOR Remake: 0 Game Pass Day One Deals Signed - shattered.io (Mon, 28 Dec 2026 05:57:50 GMT)",
+    "[RUMOUR] GTA 6 Dataminer Finds A Much-Requested Feature In Game Files - ScreenRant (Mon, 28 Dec 2026 10:25:14 GMT)"
   ],
   "pending": {
     "20261224_1207": {
@@ -234,7 +235,7 @@
       "file": "20261227_0512.mp4"
     }
   },
-  "topic_i": 1,
+  "topic_i": 0,
   "pexels_used": [
     "px26619",
     "px31806",
@@ -301,10 +302,13 @@
     "px19600",
     "px25104",
     "px36510",
-    "px122739"
+    "px122739",
+    "px32767",
+    "px173899",
+    "px286879"
   ],
-  "slot_i": 25,
-  "tg_offset": 392350135,
+  "slot_i": 26,
+  "tg_offset": 392350136,
   "made_slots": [
     "2026-12-22-am",
     "2026-12-22-am",
@@ -323,7 +327,8 @@
     "2026-12-27-am",
     "2026-12-27-pm",
     "2026-12-28-am",
-    "2026-12-28-pm"
+    "2026-12-28-pm",
+    "2026-12-29-am"
   ],
   "uploaded": {
     "20261222_0907": "72L_Q7TU-rU",
@@ -339,7 +344,8 @@
     "20261226_1200": "TZKnl7E-Zyc",
     "20261227_1202": "VP_jdxGk4A4",
     "20261228_0536": "UU2x4ONdeLg",
-    "20261228_1206": "uIxZlHKsjwI"
+    "20261228_1206": "uIxZlHKsjwI",
+    "20261229_0604": "8BuqyhAZGD4"
   },
   "uploaded_hashes": {
     "72L_Q7TU-rU": "540788e2654cbf487ae564343fee8cc361b431d9c2dfdb78b0381d0a03bffa68",
@@ -355,6 +361,7 @@
     "TZKnl7E-Zyc": "0fed2a9f6c82f68fc20fae00830ab3dbcb74146e2fa642f3bae5e73dbc99190f",
     "VP_jdxGk4A4": "0cc5df5d0a69962fcd0565040e69f54601bf5a63430ae4723efdf6df559e70d2",
     "UU2x4ONdeLg": "bf20415d2ce0b866302214b72a47cc9af43caa82f1efeb2be433826bb021dddb",
-    "uIxZlHKsjwI": "067e7ffb5ac9e6e399f1d4f76d48b4dc19ff866b5a3069b6ac3db1b3bb6b054b"
+    "uIxZlHKsjwI": "067e7ffb5ac9e6e399f1d4f76d48b4dc19ff866b5a3069b6ac3db1b3bb6b054b",
+    "8BuqyhAZGD4": "375ea5db7c2b8958198fb44b12310af260801070b4fcf22af54b39e613c1de3a"
   }
 }

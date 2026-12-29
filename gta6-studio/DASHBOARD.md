@@ -1,11 +1,12 @@
 # GTA 6 Hinglish Daily - studio dashboard
 
-Updated 2026-12-29T11:29:20+05:30 (India time). Uploads are **private**; the studio never publishes on its own.
+Updated 2026-12-29T11:55:04+05:30 (India time). Uploads are **private**; the studio never publishes on its own.
 
-🟡 SEO Review Pending: **13** · 🔵 Scheduled: **1**
+🟡 SEO Review Pending: **14** · 🔵 Scheduled: **1**
 
 | Uploaded | Status | Title | Video | Story check | Main source |
 |---|---|---|---|---|---|
+| 2026-12-29 11:55 | 🟡 SEO Review Pending | GTA 6 Rumour: New Feature Found! | [8BuqyhAZGD4](https://studio.youtube.com/video/8BuqyhAZGD4/edit) | RUMOUR | [ScreenRant](https://news.google.com/rss/articles/CBMiakFVX3lxTE0xbGZkNGt6NTliZmpRdWhzc2loUmJxbHpYNm9CMVBNeXZEdDkyQ3lDc05LZHN1UFI3d3RNamhQNkV4QU82S3NySE5XbzIzd1dhYjhKQ0gydzZOUDlKTXpJMUYtczR6VEM2VkE?oc=5) |
 | 2026-12-28 18:30 | 🟡 SEO Review Pending | KOTOR Remake Game Pass Par Nahi Aayega? | [uIxZlHKsjwI](https://studio.youtube.com/video/uIxZlHKsjwI/edit) | REPORTED | [shattered.io](https://news.google.com/rss/articles/CBMilgFBVV95cUxNY0JWV3lMdnhwM05PMG1UU2NhSEsxbUlXaXR5RUJydW1rRkNUUVB1NmRYNGZIaWxxUDhnTDlndlRueHpHNkN4UnJEWUczNEpMRGJHUjNCVktNR3MwX1V2dzdFeDlvWFBraW5LVG9tQ1JJRElFNl9ZNEMzRFJ5UzNHRDZTcEtMekwxX0Vod2ptTDdibHZlS1E?oc=5) |
 | 2026-12-28 11:11 | 🟡 SEO Review Pending | GTA 6 Mein PC Release Date Jaldi? | [UU2x4ONdeLg](https://studio.youtube.com/video/UU2x4ONdeLg/edit) | REPORTED | [Notebookcheck](https://news.google.com/rss/articles/CBMivwFBVV95cUxQR1FVQTB6WmE3aVotWk5iNGVsNWF3RkpCMGFpLVZ4bTlCeVJ2Y3NYZFVYRmlPcFVKX3dDMGxDVE9xTnVzYURndjlNNF9VNEdOa2UtU1V0RjQxWkw3cUF1QUJIcldQT1Z3b01oVkhxaG5xY0EwY29hVk9IVThONVFlSXpQTHYtNFJLcDJpd1l0d1kyZmpydVJTcExsOXVCNVFFY1ZvdV9mQ2ZqUkhfdi04RVdLYVdGUV9EaGsxeXJxNA?oc=5) |
 | 2026-12-27 17:39 | 🟡 SEO Review Pending | GTA 6 Mein SixM RP Aayega? Rockstar Update! | [VP_jdxGk4A4](https://studio.youtube.com/video/VP_jdxGk4A4/edit) | REPORTED | [Khel Now](https://news.google.com/rss/articles/CBMiekFVX3lxTFB0bUxSUEo4bkFEQm15WENmM01RaC1LbEpUcWVRLVZjTkE3dWxhVjFfSHdZZ2k0NkZ4Z2VYWWttNjh1UEEyTUx6Mm1sYUMwOUZaeUZZb2gxZGd3ZTZxZHNuX21ONlNSNlNCRDVUUHVIc2lRVGpab0VWRDdB?oc=5) |
