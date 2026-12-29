@@ -14,7 +14,8 @@
     "[REPORTED] Take-Two Trademarks SixM for GTA 6, FiveM-Style Multiplayer - Report - Khel Now (Sun, 27 Dec 2026 07:30:00 GMT)",
     "[REPORTED] Nexus Mods says GTA 6 PC release date is coming soon while promoting modathon - Notebookcheck (Mon, 28 Dec 2026 02:40:00 GMT)",
     "[REPORTED] GTA 6 unofficial PC Port returns as Vodka Continued after original project shuts down - The Times of India (Mon, 28 Dec 2026 13:22:00 GMT)",
-    "[RUMOUR] Rockstar Games Sued By Actor Who Claims His Likeness Was Used in 'GTA 6' - TMZ (Mon, 28 Dec 2026 22:18:53 GMT)"
+    "[RUMOUR] Rockstar Games Sued By Actor Who Claims His Likeness Was Used in 'GTA 6' - TMZ (Mon, 28 Dec 2026 22:18:53 GMT)",
+    "[RUMOUR] Rockstar Games sued after actor claims GTA 6 used his face for Boobie Ike without permission - The Times of India (Tue, 29 Dec 2026 09:17:00 GMT)"
   ],
   "pending": {},
   "made": [
@@ -122,10 +123,17 @@
       "level": "RUMOUR",
       "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fV2ViYVN6NnpvdXJlSTFDVzJSb0lGVDBib1RIa1RQZHgwZkZ6VlREcmlSTmRUa1FmQURES3ZtVTNROWV4NmcwY3BpLVZfbzlHRUhtYUNwdFo5M3RiQmU4ajJOWkVhVHpZeHhjV2lZR0h0RUNBOWx6d3RFekE?oc=5",
       "headline": "[RUMOUR] Rockstar Games Sued By Actor Who Claims His Likeness Was Used in 'GTA 6' - TMZ (Mon, 28 Dec 2026 22:18:53 GMT)"
+    },
+    {
+      "stamp": "20261229_1446",
+      "title": "GTA 6 Rumor: Is Rockstar Facing A New Lawsuit?",
+      "level": "RUMOUR",
+      "source": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOcjBuTUx1WDQ4aVEzMU5pNXBZcExWSHhYOE9VY1RhcWU0dmtuYjhyQ3FEd0lJd1VLbFZFODZ5OVBjMnpQSndEQ0J0UDVFVHBnWEdNYVFjdVZJcmRvaWpHU0hCMHQydlBBdWRxTjJIeWppTVRORDV6QU5sclVpVzFaTW1pUlhJWTl0MDRXdDZlVkNLbzBUVjRrMlRnVVNJbVhoNlZfSTJMSnZkbm45SnlnT3B2ZUhtMDhVSm1rZUFTVElmQ296djFWOC1PTzFaMHNaWE15V0I0eXA2MGFKRE5pcURYeFMzVjljSkFxdHZESHN3TUhxdzFidFJnWFpyVDVxeVFr0gGIAkFVX3lxTFBoak1VR3VKeW9OS1A3MWc1WTNRdHF2U0g4Q3FIaVQ3emN6cGNDQjk3YkF5Tms0ZlNnMFFWNFBTMWstcHJyQmtSNUVaN2l2eDdOUVJFQnZDblMxZWx2azd4UmJDQjNKaFA3WnowcnU1RFZVd0hoT3RoSDBKWnNkdmFRcFNLVWtyRjg2MHF3eDRXNDlCYXlicUN4VTFrRGdwdXliVHlQRk0yUHN0d09VTHFHMXpRYkRGWUE2UDRmTlp3SDRjOU96T1FYVHNUZ2t4aGR6RVlKTkRSVjNZeFotQ21MOTQxRndUQ3pDNWJlVy1GTkdHUzZvZk5wUnIycVRPekRETXFha3ZxWg?oc=5",
+      "headline": "[RUMOUR] Rockstar Games sued after actor claims GTA 6 used his face for Boobie Ike without permission - The Times of India (Tue, 29 Dec 2026 09:17:00 GMT)"
     }
   ],
   "topic_i": 4,
-  "slot_i": 14,
+  "slot_i": 15,
   "pexels_used": [
     "px268239",
     "px15936",
@@ -153,7 +161,9 @@
     "px43655",
     "px41957",
     "px198888",
-    "px142363"
+    "px142363",
+    "px3188",
+    "px386260"
   ],
   "made_slots": [
     "2026-12-22-am",
@@ -170,6 +180,7 @@
     "2026-12-27-pm",
     "2026-12-28-am",
     "2026-12-28-pm",
-    "2026-12-29-am"
+    "2026-12-29-am",
+    "2026-12-29-pm"
   ]
 }
