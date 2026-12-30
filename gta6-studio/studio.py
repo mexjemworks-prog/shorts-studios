@@ -53,8 +53,18 @@ IMG_EXT = {".jpg", ".jpeg", ".png", ".webp"}
 VOICE = os.getenv("VOICE", "hi-IN-MadhurNeural")
 CHANNEL = os.getenv("CHANNEL_NAME", "GTA 6 Hinglish Daily")
 
-# Topics rotate one per day. "query" = Google News search, "label" = the tag shown on the video.
+# Topics rotate one per slot. Only the GTA series is covered (GTA 1 to GTA 6), as the channel owner asked on 2026-12-30.
+# "query" = Google News search, "label" = the tag shown on the video.
 TOPICS = [
+    {"key": "gta", "label": "GTA 6 NEWS", "query": "\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\"",
+     "trend": "GTA 6 hindi", "about": ("GTA 6 (Grand Theft Auto VI). Prefer angles Indian gamers search and argue about: questions "
+     "(\"GTA 6 PC par kab?\", \"PS5 par kitne FPS?\"), hidden details and secrets players found, \"what happens if...\" moments, "
+     "price/size/performance, sales and records, updates and GTA 6 Online. Pick the angle that makes people curious, not plain news")},
+    {"key": "gtaseries", "label": "GTA NEWS", "query": "\"GTA 5\" OR \"GTA V\" OR \"GTA Online\" OR \"GTA San Andreas\" OR \"GTA Vice City\" OR \"GTA IV\" OR \"GTA 4\" OR \"GTA III\" OR \"GTA Trilogy\" OR \"GTA Liberty City\" OR \"GTA Chinatown Wars\" -\"GTA 6\" -\"GTA VI\"",
+     "trend": "GTA 5 hindi", "about": ("the older Grand Theft Auto games only (GTA 1, GTA 2, GTA III, Vice City, San Andreas, Liberty City Stories, Chinatown Wars, GTA IV, GTA V and GTA Online): updates, events, records, remasters, anniversaries, hidden details and secrets players found. Always name the exact GTA game in the title and in scene 1. Skip any headline that is not about a GTA game")},
+]
+# Other gaming topics, switched off on 2026-12-30 (GTA series only). Not used anywhere; kept for reference.
+OLD_TOPICS = [
     {"key": "news", "label": "GAMING NEWS", "query": "video game news OR game update OR game patch",
      "trend": "gaming news hindi", "about": "the gaming world: new updates, patches, announcements, sales records, big studio news"},
     {"key": "upcoming", "label": "UPCOMING GAMES", "query": "upcoming game release date OR new game announced OR game trailer",
@@ -63,13 +73,9 @@ TOPICS = [
      "trend": "bgmi tournament hindi", "about": "official esports tournaments: who won, prize pool, schedule, teams, how to register for official events"},
     {"key": "creators", "label": "GAMER NEWS", "query": "gaming YouTuber OR gaming streamer OR esports player India",
      "trend": "gaming youtuber news hindi", "about": "gaming creators, streamers and pro players: milestones, new channels, collaborations, achievements"},
-    {"key": "gta", "label": "GTA 6 NEWS", "query": "\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\"",
-     "trend": "GTA 6 hindi", "about": ("GTA 6 (Grand Theft Auto VI). Prefer angles Indian gamers search and argue about: questions "
-     "(\"GTA 6 PC par kab?\", \"PS5 par kitne FPS?\"), hidden details and secrets players found, \"what happens if...\" moments, "
-     "price/size/performance, sales and records, updates and GTA 6 Online. Pick the angle that makes people curious, not plain news")},
 ]
-# 7 of every 10 days are GTA 6; the other days rotate the wider gaming topics
-SCHEDULE = os.getenv("TOPIC_SCHEDULE", "gta,gta,news,gta,gta,upcoming,gta,gta,esports,gta").split(",")
+# 7 of every 10 slots are GTA 6; the other 3 are the older GTA games. Only the topics above can ever be picked.
+SCHEDULE = os.getenv("TOPIC_SCHEDULE", "gta,gta,gtaseries,gta,gta,gtaseries,gta,gta,gtaseries,gta").split(",")
 TOPIC = TOPICS[0]
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "")  # empty = pick the newest working Flash model automatically
 
