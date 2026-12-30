@@ -41,7 +41,8 @@
     "Göbekli Tepe",
     "Lalitaditya Muktapida",
     "Pandita Ramabai",
-    "London Beer Flood"
+    "London Beer Flood",
+    "Iron pillar of Delhi"
   ],
   "pending": {
     "20261221_1831": {
@@ -141,7 +142,7 @@
       "file": "20261227_0628.mp4"
     }
   },
-  "posted_no": 15,
+  "posted_no": 16,
   "made_slots": [
     "2026-12-22-am",
     "2026-12-22-am",
@@ -159,7 +160,8 @@
     "2026-12-28-am",
     "2026-12-28-pm",
     "2026-12-29-am",
-    "2026-12-29-pm"
+    "2026-12-29-pm",
+    "2026-12-30-am"
   ],
-  "tg_offset": 260827098
+  "tg_offset": 260827099
 }
