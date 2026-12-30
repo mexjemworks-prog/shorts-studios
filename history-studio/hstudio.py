@@ -288,10 +288,14 @@ Rules:
 - "caption" = the SAME sentence written in Roman letters as Hindi/Hinglish (transliteration, e.g. "Yeh kahani bahut purani hai"), NEVER an English translation. Max 12 words, with one key word in ALL CAPS.
 - "delivery" = how the line is spoken: "calm", "excited" (surprising or triumphant), or "dramatic" (tense, mysterious, sad). Mix them, with the hook "excited" or "dramatic".
 - "image_prompt" per scene = English, 25-40 words, ONE clear picture that illustrates that scene (setting, objects, action, lighting). Accurate to the article. Never show a recognisable real person's face; use distant figures, silhouettes, hands, objects or buildings instead. No text in the picture. "hero" = always false. Do not show any boy, child or cartoon character as the main subject; show places, objects, hands, buildings, landscapes and distant silhouettes instead.
-- "title" under 60 characters and must START with the full name of the main person, place or event exactly as people would search it (e.g. "Pandit Nain Singh Rawat: ..."), then a curiosity phrase. "description" 2-3 sentences. "hashtags" 5 items. "tags" 8-10 lowercase search keywords (Hinglish + English).
+- "title" under 50 characters and must START with the full name of the main person, place or event exactly as people would search it (e.g. "Pandit Nain Singh Rawat: ..."), then a short curiosity phrase in Roman Hinglish that the story really answers (no claim the article does not support).
+- "title_hindi" = the same name in Devanagari + "का इतिहास" or "की कहानी" or "का रहस्य" (whichever fits the story), max 25 characters, e.g. "नैन सिंह रावत की कहानी", "रानी की वाव का इतिहास". Hindi viewers search history this way.
+- "description" = 3-4 short sentences in Roman Hinglish. Sentence 1 repeats the full name and says what the story is, with words people search (e.g. "Rani ki Vav ka itihaas Hindi mein: ..."); then the most surprising facts; then one question for the comments.
+- "hashtags" = 4 items: one with the subject's name (e.g. #RaniKiVav), then #itihas, #historyinhindi, and one for the place, era or kind of story (e.g. #MughalHistory, #Gujarat, #AncientHistory). No #Shorts (added later).
+- "tags" = 10-12 lowercase search keywords people really type: first the full name, then "<name> history in hindi", "<name> ki kahani" or "<name> ka itihas", the name in Devanagari, then the place, era and kind of story (Hinglish + English).
 - "facts" = list of the factual claims you used, each short, so a human can check them against the article.
 
-Return only JSON: {"title":"","hook_text":"","description":"","hashtags":[],"tags":[],"facts":[],"scenes":[{"hindi":"","caption":"","delivery":"calm","image_prompt":"","hero":false}]}"""
+Return only JSON: {"title":"","title_hindi":"","hook_text":"","description":"","hashtags":[],"tags":[],"facts":[],"scenes":[{"hindi":"","caption":"","delivery":"calm","image_prompt":"","hero":false}]}"""
 
 
 def wiki_extract(title, search=True):
@@ -1463,8 +1467,32 @@ def youtube_creds():
     return creds
 
 
-BASE_TAGS = ["world history", "history in hindi", "itihas", "untold history", "history facts", "hindi history shorts",
-             "duniya ka itihas", "history hinglish", "indian history"]
+BASE_TAGS = ["history in hindi", "itihas", "itihaas ki kahaniyan", "इतिहास", "इतिहास की कहानी", "hindi history shorts",
+             "untold history", "history facts in hindi", "world history in hindi", "indian history"]
+CHANNEL_LINE = "Roz ek bhoola hua itihaas, Hindi mein. Subscribe karo aur bell icon dabao!"
+
+
+def seo_title(data, tail):
+    """"Name: curiosity phrase | देवनागरी name का इतिहास | series #N", within YouTube's 100 characters (the Hindi part is dropped first)."""
+    main = re.sub(r"\s+", " ", data.get("title", "")).strip(" |:-")
+    hindi = re.sub(r"\s+", " ", str(data.get("title_hindi") or "")).strip(" |:-")
+    if not re.search(r"[\u0900-\u097F]", hindi) or len(hindi) > 40:
+        hindi = ""
+    mid = f" | {hindi}" if hindi else ""
+    if len(main) + len(mid) + len(tail) > 95:      # a little under YouTube's 100 for safety with Devanagari
+        mid = ""
+    return main[:95 - len(mid) - len(tail)].rstrip(" |:-") + mid + tail
+
+
+def seo_hashtags(tags):
+    """4-5 clean hashtags with #itihas and #historyinhindi always in; #Shorts is added in the description."""
+    out = []
+    for h in list(tags or []) + ["#itihas", "#historyinhindi"]:
+        h = "#" + re.sub(r"[^\w]", "", str(h).lstrip("#"))
+        if len(h) > 1 and h.lower() not in ("#shorts", "#short") and h.lower() not in [x.lower() for x in out]:
+            out.append(h)
+    keep = [h for h in out if h.lower() in ("#itihas", "#historyinhindi")]
+    return [h for h in out if h not in keep][:3] + keep
 
 
 def youtube_upload(path, title, description, tags=None):
@@ -1543,7 +1571,8 @@ def make():
     HOOK_TEXT = (data.get("hook_text") or "").strip().upper()
     SERIES_NO = load_state().get("posted_no", 0) + 1
     tail = f" | {SERIES_NAME} #{SERIES_NO}"
-    data["title"] = data["title"][:100 - len(tail)].rstrip(" |:-") + tail
+    data["title"] = seo_title(data, tail)
+    data["hashtags"] = seo_hashtags(data.get("hashtags"))
     try:
         video = build_video(data["scenes"], work, OUT / f"{stamp}.mp4", cards)
     except Exception as e:
@@ -1558,7 +1587,7 @@ def make():
             + ("Animated illustration, not real footage.\n" if world else "")
             + ("Illustrations are AI-generated (storybook style).\n" if any(ai_ok) else "")
             + (f"Pictures:\n{credits}\n" if credits else "")
-            + f"\n{' '.join(data['hashtags'])} #Shorts")
+            + f"\n{CHANNEL_LINE}\n\n{' '.join(data['hashtags'])} #Shorts")
     check = (f"Source: {art['url']}\n\nClaims used:\n" + "\n".join("- " + f for f in data.get("facts", []))
              + "\n\nNarration:\n" + "\n".join(f"{i+1}. {s['hindi']}" for i, s in enumerate(data["scenes"])))
     item = {"path": str(video), "title": data["title"], "tags": data.get("tags", []), "description": desc, "check": check,

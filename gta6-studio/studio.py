@@ -188,8 +188,10 @@ Pick the single most useful, newest story that fits today's topic. Rules:
 - "hindi" = the voiceover in Devanagari script, casual spoken style. Game, company and player names may stay in Latin letters.
 - "caption" = the SAME sentence written in Roman letters as Hindi/Hinglish (transliteration like "Yeh khabar bahut badi hai"), NEVER an English translation. Max 9 words, one key word in ALL CAPS.
 - "title" = under 60 characters, main keyword first (game name first), curious question style works best, in Hinglish (for example "BGMI Tournament Ka Winner Kaun?"). Never leave the title or description in plain English.@TITLE_RULE@
-- "description" = 2-3 sentences in Hinglish (Roman letters) with keywords, ending with the question from scene 5. "hashtags" = 5 hashtags.
-- "tags" = 8 to 10 YouTube search keywords people really type (lowercase, Hinglish + English mix), specific to this story.
+- SEARCH WORDS: write the title, the first description sentence and the tags the way Indian gamers actually type searches on YouTube, in Roman letters (e.g. "gta 6 kab aayega", "gta 6 price in india", "gta 6 pc release date", "gta 6 lucia", "gta 6 map", "gta 6 news hindi"). Use the same main keyword (the exact game name + the subject, e.g. "GTA 6 PC release") in the title, in the first description sentence and in the first tag. Never add a keyword the story is not about.
+- "description" = 3-4 short sentences in Hinglish (Roman letters). Sentence 1 repeats the title's main keyword and says this is GTA news in Hindi (e.g. "GTA 6 PC release ki nayi khabar, Hindi mein."). Then the facts, then end with the question from scene 6. If the story is a rumour or leak, say so in the description too.
+- "hashtags" = 4 hashtags: the exact game first (#GTA6 for GTA 6, else e.g. #GTA5 or #GTASanAndreas), then a Hindi one (e.g. #GTA6Hindi), then 2 specific to this story (e.g. #GTA6PC). No #Shorts (it is added later), no hashtags about other games.
+- "tags" = 10 to 12 YouTube search keywords people really type (lowercase, Roman Hinglish + English mix): first the main keyword, then 3-4 close variations people search (with "hindi", "kab", "kya", "news", "update", "release date", "price in india" where they fit the story), then the GTA name variations ("gta vi", "grand theft auto 6") only if the story is about GTA 6.
 - "visual" per scene: @VISUALS@
 - "headline_used" = the exact headline you based the video on.
 - "asset_hint" per scene (only when "visual" is "official") = ONE word from this list that best matches the scene: @HINTS@.
@@ -206,8 +208,10 @@ VISUALS_GTA = ('"official" = real GTA 6 media from Rockstar (use this for scene 
                'shots (then "stock_query": 2-4 plain English words like "gamer playing console"), or "ai" for abstract ideas (then '
                '"image_prompt": English, 25-40 words, a stylized illustration of the IDEA, no real people, no logos, no text).')
 
-BASE_TAGS = ["gaming news", "gaming news hindi", "game update", "new games", "upcoming games", "esports india",
-             "gamer", "gaming hindi", "gta 6"]
+# Added after the story's own tags. The channel covers only the GTA series (GTA 1 to GTA 6) since 2026-12-30.
+BASE_TAGS = ["gta 6 hindi", "gta 6 news hindi", "gta news hindi", "gta 6", "gta vi", "grand theft auto 6", "rockstar games",
+             "gta hindi", "gaming news hindi"]
+CHANNEL_LINE = "GTA 6 aur GTA series ki har khabar Hindi mein, roz. Subscribe karo aur bell icon dabao!"
 
 
 GEM = "https://generativelanguage.googleapis.com/v1beta/"
@@ -382,13 +386,26 @@ def write_script(news, trending):
             if ok and d.get("title"):
                 d["_used"] = used_item
                 d = soften(d)
-                d["hashtags"] = [h if h.startswith("#") else "#" + h for h in d.get("hashtags", [])]
+                d["hashtags"] = seo_hashtags(d.get("hashtags", []), d.get("title", ""))
                 d["scenes"] = romanize(d["scenes"])
                 return d
         except Exception as e:
             print("Script attempt failed:", str(e).split("?key=")[0][:300])
         time.sleep(3)
     raise SystemExit("Could not get a valid script from the AI. Check GEMINI_API_KEY / GEMINI_MODEL.")
+
+
+def seo_hashtags(tags, title):
+    """4-5 clean hashtags, the game's own hashtag first (#GTA6 when the title is about GTA 6). #Shorts is added in the description."""
+    out = []
+    for h in tags or []:
+        h = "#" + re.sub(r"[^\w]", "", str(h).lstrip("#"))
+        if len(h) > 1 and h.lower() not in ("#shorts", "#short") and h.lower() not in [x.lower() for x in out]:
+            out.append(h)
+    if re.search(r"gta\s*(6|vi)\b", title, re.I):
+        rest = [h for h in out if h.lower() not in ("#gta6", "#gta6hindi")]
+        out = ["#GTA6", "#GTA6Hindi"] + rest
+    return out[:5]
 
 
 SOFT = [(r"\bsexual(ly)?\b", "mature"), (r"\bsex\b", "mature"), (r"\bnud(e|ity)\b", "mature"), (r"\bporn\w*", "mature"),
@@ -1412,7 +1429,7 @@ def make_from(news, state, brief=False):
                      "source": {"headline": data["headline_used"], "outlet": source, "url": used_item.get("link", ""),
                                 "outlet_site": used_item.get("source_url", ""), "published": used_item.get("date", "")},
                      "sources": check.get("links", [])},
-            "description": f"{desc_main}{src_line}" + ("\n\nSome illustrations are AI-generated and are not game footage." if n_ai else "") + ("\nGTA VI media: Rockstar Games (official press kit)." if n_official else "") + (f"\nStock videos: {', '.join(sorted(set(STOCK_SOURCE)))}." if n_stock and STOCK_SOURCE else "") + f"\n\n{' '.join(data['hashtags'])} #Shorts"}
+            "description": f"{desc_main}{src_line}" + ("\n\nSome illustrations are AI-generated and are not game footage." if n_ai else "") + ("\nGTA VI media: Rockstar Games (official press kit)." if n_official else "") + (f"\nStock videos: {', '.join(sorted(set(STOCK_SOURCE)))}." if n_stock and STOCK_SOURCE else "") + f"\n\n{CHANNEL_LINE}\n\n{' '.join(data['hashtags'])} #Shorts"}
     topic_i, slot_i = state.get("topic_i"), state.get("slot_i")
     state = load_state()
     state["topic_i"], state["slot_i"] = topic_i, slot_i
