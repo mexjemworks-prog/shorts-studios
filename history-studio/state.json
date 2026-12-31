@@ -44,7 +44,8 @@
     "London Beer Flood",
     "Iron pillar of Delhi",
     "Rani ki Vav",
-    "Xylospongium"
+    "Xylospongium",
+    "Sarat Chandra Das"
   ],
   "pending": {
     "20261221_1831": {
@@ -125,9 +126,8 @@
       "file": "20261227_0628.mp4"
     }
   },
-  "posted_no": 18,
+  "posted_no": 19,
   "made_slots": [
-    "2026-12-22-am",
     "2026-12-22-am",
     "2026-12-22-pm",
     "2026-12-23-am",
@@ -146,7 +146,8 @@
     "2026-12-29-pm",
     "2026-12-30-am",
     "2026-12-30-pm",
-    "2026-12-31-am"
+    "2026-12-31-am",
+    "2026-12-31-pm"
   ],
-  "tg_offset": 260827102
+  "tg_offset": 260827103
 }
