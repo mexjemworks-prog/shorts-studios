@@ -17,7 +17,8 @@
     "[RUMOUR] Rockstar Games Sued By Actor Who Claims His Likeness Was Used in 'GTA 6' - TMZ (Mon, 28 Dec 2026 22:18:53 GMT)",
     "[RUMOUR] Rockstar Games sued after actor claims GTA 6 used his face for Boobie Ike without permission - The Times of India (Tue, 29 Dec 2026 09:17:00 GMT)",
     "[RUMOUR] GTA 6 update leak: Players could soon get two graphics settings they've been asking for – here's what Rock - The Economic Times (Tue, 29 Dec 2026 15:46:08 GMT)",
-    "[REPORTED] GTA 6 records over 20 million daily active players during Christmas week - Report - Khel Now (Wed, 30 Dec 2026 08:08:00 GMT)"
+    "[REPORTED] GTA 6 records over 20 million daily active players during Christmas week - Report - Khel Now (Wed, 30 Dec 2026 08:08:00 GMT)",
+    "[REPORTED] GTA 6 Actor Slammed For Calling Video Games 'Wasted Time' - SVG (Wed, 30 Dec 2026 23:00:00 GMT)"
   ],
   "pending": {},
   "made": [
@@ -146,10 +147,17 @@
       "level": "REPORTED",
       "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96bU9fLUx2dUYteVlKZnFuek85dlVnOFkxbXVwZG5Gd29JamNjWHg2aktnN2FlQ0Z2YnNsNzBLUnpCV3dqamEwYmZmdTdYeGlucF84M1h4M2tmclNQR0hDQzJqY3pBWl91dmVJdHRIY1J6VnlQb1JBWmN5Yw?oc=5",
       "headline": "[REPORTED] GTA 6 records over 20 million daily active players during Christmas week - Report - Khel Now (Wed, 30 Dec 2026 08:08:00 GMT)"
+    },
+    {
+      "stamp": "20261231_0802",
+      "title": "GTA 6: Did An Actor Call Gaming A Waste?",
+      "level": "REPORTED",
+      "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa0hCckFoM2U4cmxGcG95SFB6bjJ1cHUxR1dHOW9vc0dQMjdfcUV0djhrUW0zUmQxclowMFo4bGk3amRhY0JWZV9OaTNNbFNuRUtLRVIzQU85UjJDUHF4Ui0wVmdBUVVCNnYzbVpfUTRFX0xaTTJTc0Z0bnBvVk9fTEFGOHYxTkRyVkE?oc=5",
+      "headline": "[REPORTED] GTA 6 Actor Slammed For Calling Video Games 'Wasted Time' - SVG (Wed, 30 Dec 2026 23:00:00 GMT)"
     }
   ],
   "topic_i": 4,
-  "slot_i": 17,
+  "slot_i": 18,
   "pexels_used": [
     "px268239",
     "px15936",
@@ -183,7 +191,9 @@
     "px3134",
     "px180776",
     "px21120",
-    "px374491"
+    "px374491",
+    "px141675",
+    "px354315"
   ],
   "made_slots": [
     "2026-12-22-am",
@@ -203,6 +213,7 @@
     "2026-12-29-am",
     "2026-12-29-pm",
     "2026-12-30-am",
-    "2026-12-30-pm"
+    "2026-12-30-pm",
+    "2026-12-31-am"
   ]
 }
