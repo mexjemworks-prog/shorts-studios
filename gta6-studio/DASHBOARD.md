@@ -1,11 +1,12 @@
 # GTA 6 Hinglish Daily - studio dashboard
 
-Updated 2027-01-01T16:50:09+05:30 (India time). Uploads are **private**; the studio never publishes on its own.
+Updated 2027-01-01T18:05:16+05:30 (India time). Uploads are **private**; the studio never publishes on its own.
 
-🟡 SEO Review Pending: **17** · 🔵 Scheduled: **1**
+🟡 SEO Review Pending: **18** · 🔵 Scheduled: **1**
 
 | Uploaded | Status | Title | Video | Story check | Main source |
 |---|---|---|---|---|---|
+| 2027-01-01 18:05 | 🟡 SEO Review Pending | GTA 6 PC Release Leak: Kuch Hafte Mein? | [nRdunhlNa-8](https://studio.youtube.com/video/nRdunhlNa-8/edit) | RUMOUR | [GAMINGbible](https://news.google.com/rss/articles/CBMihgFBVV95cUxObjhXbUhQV0R5R2FjdW5NemZXMmViXzBiZTJIUzBnMlAxemJMQzBaNlE1RmFlT2hId2pQY0ZDWmpBSExIdkxCU2NjV2Y3WmdRQXk5UWMwS2pMeU4wLXZCeEVKWFBYYjBQa3FtbVhuMDFsT2huaWZwMVZoZGhGRnVCdUowTHBQZw?oc=5) |
 | 2026-12-31 10:57 | 🟡 SEO Review Pending | GTA 6 Mein Actor Controversy? Games Timepass? | [g7YWkkT_vQg](https://studio.youtube.com/video/g7YWkkT_vQg/edit) | REPORTED | [SVG](https://news.google.com/rss/articles/CBMiigFBVV95cUxOa0hCckFoM2U4cmxGcG95SFB6bjJ1cHUxR1dHOW9vc0dQMjdfcUV0djhrUW0zUmQxclowMFo4bGk3amRhY0JWZV9OaTNNbFNuRUtLRVIzQU85UjJDUHF4Ui0wVmdBUVVCNnYzbVpfUTRFX0xaTTJTc0Z0bnBvVk9fTEFGOHYxTkRyVkE?oc=5) |
 | 2026-12-30 17:42 | 🟡 SEO Review Pending | GTA 6 Mein 20 Million Players? Christmas Record Update! | [AyI2RhZ1LKI](https://studio.youtube.com/video/AyI2RhZ1LKI/edit) | REPORTED | [Khel Now](https://news.google.com/rss/articles/CBMie0FVX3lxTE96bU9fLUx2dUYteVlKZnFuek85dlVnOFkxbXVwZG5Gd29JamNjWHg2aktnN2FlQ0Z2YnNsNzBLUnpCV3dqamEwYmZmdTdYeGlucF84M1h4M2tmclNQR0hDQzJqY3pBWl91dmVJdHRIY1J6VnlQb1JBWmN5Yw?oc=5) |
 | 2026-12-29 18:08 | 🟡 SEO Review Pending | GTA 6 Mein Hidden Safehouses? Players Secret Find! | [AYQnFiTSeY8](https://studio.youtube.com/video/AYQnFiTSeY8/edit) | REPORTED | [Khel Now](https://news.google.com/rss/articles/CBMidkFVX3lxTE51N3VZZVJlSElJQUk4dWRKbDMtby1pZ19NemZULUpyb3JUZkRBam9oeUZXWkNXWjdFMDYwWDdxV1hrX3pVRXJZeFJIMHdCREMzUndEblZpWEpPd0J0UDRDMWpJeTdwbko5cHlHTG5DcmNsbkJuU2c?oc=5) |

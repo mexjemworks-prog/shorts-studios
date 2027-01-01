@@ -45,7 +45,8 @@
     "[REPORTED] GTA 6 records over 20 million daily active players during Christmas week - Report - Khel Now (Wed, 30 Dec 2026 08:08:00 GMT)",
     "[REPORTED] GTA 6 Actor Slammed For Calling Video Games 'Wasted Time' - SVG (Wed, 30 Dec 2026 23:00:00 GMT)",
     "[RUMOUR] GTA 6's Latest Update Has Made The Game Even Harder, Players Report - ScreenRant (Thu, 31 Dec 2026 10:34:46 GMT)",
-    "[REPORTED] GTA Online Drops Surprise December 30 Update To Celebrate New Year's - OpenCritic (Wed, 30 Dec 2026 23:59:32 GMT)"
+    "[REPORTED] GTA Online Drops Surprise December 30 Update To Celebrate New Year's - OpenCritic (Wed, 30 Dec 2026 23:59:32 GMT)",
+    "[RUMOUR] GTA 6 PC port leak suggests new release could be just weeks away as online mode gets fresh update - GAMINGbible (Fri, 01 Jan 2027 10:00:03 GMT)"
   ],
   "pending": {
     "20261224_1207": {
@@ -543,7 +544,7 @@
       "file": "20270101_0523.mp4"
     }
   },
-  "topic_i": 1,
+  "topic_i": 0,
   "pexels_used": [
     "px26619",
     "px31806",
@@ -630,12 +631,13 @@
     "px1651",
     "px10822",
     "px181093",
-    "px41188"
+    "px41188",
+    "px167329",
+    "px21118"
   ],
-  "slot_i": 32,
-  "tg_offset": 392350139,
+  "slot_i": 33,
+  "tg_offset": 392350143,
   "made_slots": [
-    "2026-12-23-pm",
     "2026-12-24-am",
     "2026-12-24-pm",
     "2026-12-24-pm",
@@ -654,7 +656,8 @@
     "2026-12-30-pm",
     "2026-12-31-am",
     "2026-12-31-pm",
-    "2027-01-01-am"
+    "2027-01-01-am",
+    "2027-01-01-pm"
   ],
   "uploaded": {
     "20261222_0907": "72L_Q7TU-rU",
@@ -674,7 +677,8 @@
     "20261229_0604": "8BuqyhAZGD4",
     "20261229_1202": "AYQnFiTSeY8",
     "20261230_1201": "AyI2RhZ1LKI",
-    "20261231_0522": "g7YWkkT_vQg"
+    "20261231_0522": "g7YWkkT_vQg",
+    "20270101_1200": "nRdunhlNa-8"
   },
   "uploaded_hashes": {
     "72L_Q7TU-rU": "540788e2654cbf487ae564343fee8cc361b431d9c2dfdb78b0381d0a03bffa68",
@@ -694,6 +698,7 @@
     "8BuqyhAZGD4": "375ea5db7c2b8958198fb44b12310af260801070b4fcf22af54b39e613c1de3a",
     "AYQnFiTSeY8": "cca7f8e272fefaee18e565cb771312655b54ed10ebf8a62aa7ecade540bf8da6",
     "AyI2RhZ1LKI": "22c66664bef316d8a767658b61115431bf9fae5dc0af1c553d37cf3850b8f015",
-    "g7YWkkT_vQg": "4f378982a9fd44fcad27b95ccd086bb9f459ae3b9808a2b1b51589503718a2a5"
+    "g7YWkkT_vQg": "4f378982a9fd44fcad27b95ccd086bb9f459ae3b9808a2b1b51589503718a2a5",
+    "nRdunhlNa-8": "12201979ec92a4658768af205dc7a048623fa1b063cb1d73dd54ff78275fe355"
   }
 }
