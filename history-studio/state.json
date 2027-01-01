@@ -46,7 +46,8 @@
     "Rani ki Vav",
     "Xylospongium",
     "Sarat Chandra Das",
-    "Murud-Janjira"
+    "Murud-Janjira",
+    "Dancing plague of 1518"
   ],
   "pending": {
     "20261221_1831": {
@@ -125,11 +126,32 @@
       "no": 11,
       "run_id": "52068185489",
       "file": "20261227_0628.mp4"
+    },
+    "20270101_1054": {
+      "path": "/home/runner/work/shorts-studios/shorts-studios/history-studio/output/20270101_1054.mp4",
+      "title": "Dancing plague of 1518: Jab poora shehar nachne laga | Bhoola Hua Itihaas #21",
+      "tags": [
+        "dancing plague of 1518",
+        "dancing plague of 1518 history in hindi",
+        "dancing plague ki kahani",
+        "dancing plague ka itihas",
+        "1518 का डांसिंग प्लेग",
+        "strasbourg",
+        "france",
+        "holy roman empire",
+        "mass hysteria",
+        "history",
+        "itihaaskikahaniyan"
+      ],
+      "description": "Dancing plague of 1518 ki kahani Hindi mein. July 1518 mein Strasbourg mein Frau Troffea ne sadak par bina sangeet nachna shuru kiya, aur jald hi 400 log unke saath nachne lage. Doctors aur authorities ise samajh nahi paaye. Kya aapne kabhi aisi mass hysteria ke baare mein suna hai?\n\nFacts from Wikipedia: https://en.wikipedia.org/wiki/Dancing_plague_of_1518\nAnimated illustration, not real footage.\n\nRoz ek bhoola hua itihaas, Hindi mein. Subscribe karo aur bell icon dabao!\n\n#DancingPlague #France #itihas #historyinhindi #Shorts",
+      "check": "Source: https://en.wikipedia.org/wiki/Dancing_plague_of_1518\n\nClaims used:\n- In July 1518, the dancing plague began in Strasbourg when Frau Troffea started dancing in the street without music.\n- Between 50 and 400 people joined in dancing over weeks, with blood pooling into their swollen feet.\n- Physicians prescribed that the afflicted should dance themselves free of it, bringing in musicians and guild halls.\n- Public dancing was later banned due to fear of divine punishment from Saint Vitus.\n- Participants were led to a shrine of Saint Vitus wearing red shoes sprinkled with holy water.\n- The dancing plague ultimately ceased in September 1518 at a mountaintop chapel.\n- Modern theories include stress-induced mass hysteria and ergot food poisoning.\n\nNarration:\n1. 1518 mein Strasbourg mein 400 log bina ruke nachne lage!\n2. Itihaas ki ek aur kahani, jo tumko shayad hi pata hogi... Frau Troffea bina sangeet ke nachne lagi.\n3. Unke pairon se khoon behne laga fir bhi nachna nahi ruka.\n4. Lekin asli kahani ab shuru hoti hai... doctors ne aur sangeet bajwa diya!\n5. Log ise Saint Vitus ki saza maan kar aur bhi dar gaye.\n6. Laal shoes pehan kar prarthna karne par September mein yeh ruka.\n7. Roz ek bhoola hua itihaas - kal ki kahani aur bhi shocking hai, subscribe karo!",
+      "no": 21,
+      "run_id": "53127885013",
+      "file": "20270101_1054.mp4"
     }
   },
   "posted_no": 20,
   "made_slots": [
-    "2026-12-22-pm",
     "2026-12-23-am",
     "2026-12-23-pm",
     "2026-12-24-am",
@@ -148,7 +170,8 @@
     "2026-12-30-pm",
     "2026-12-31-am",
     "2026-12-31-pm",
-    "2027-01-01-am"
+    "2027-01-01-am",
+    "2027-01-01-pm"
   ],
   "tg_offset": 260827104
 }
