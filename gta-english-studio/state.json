@@ -19,7 +19,8 @@
     "[RUMOUR] GTA 6 update leak: Players could soon get two graphics settings they've been asking for – here's what Rock - The Economic Times (Tue, 29 Dec 2026 15:46:08 GMT)",
     "[REPORTED] GTA 6 records over 20 million daily active players during Christmas week - Report - Khel Now (Wed, 30 Dec 2026 08:08:00 GMT)",
     "[REPORTED] GTA 6 Actor Slammed For Calling Video Games 'Wasted Time' - SVG (Wed, 30 Dec 2026 23:00:00 GMT)",
-    "[RUMOUR] Did the GTA 6 update make the relationship system harder? A dataminer says the decay timer was halved - Nacionale (Wed, 30 Dec 2026 18:53:48 GMT)"
+    "[RUMOUR] Did the GTA 6 update make the relationship system harder? A dataminer says the decay timer was halved - Nacionale (Wed, 30 Dec 2026 18:53:48 GMT)",
+    "[RUMOUR] GTA 6 Has Reportedly Made $5.7 Billion in Just 40 Days - VICE"
   ],
   "pending": {},
   "made": [
@@ -162,10 +163,17 @@
       "level": "RUMOUR",
       "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ3IxUjNza09wZ0hvZW1fSVM5Uno2Wm42b3MteWZLX3FWUmZKYnh3ZC1VQWgtb2otNmpLSHg5V3RMQWlsZUphZHpEY0VUZ1JPczBwY3I4TkZUOFZTM2JYSXRKdEt5YWNNVGZEVDd6R1V3eXpBTXd0RHFhNzlwZGkyelFSZW80U2Uzck1LWlRGLXNIWWdiZVZpM3VKZXZkdlE0RFg5cEVoc21XcGxza05r?oc=5",
       "headline": "[RUMOUR] Did the GTA 6 update make the relationship system harder? A dataminer says the decay timer was halved - Nacionale (Wed, 30 Dec 2026 18:53:48 GMT)"
+    },
+    {
+      "stamp": "20270101_0802",
+      "title": "GTA 6: Did It Really Make 5.7 Billion? (Rumor)",
+      "level": "RUMOUR",
+      "source": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByVldzN3JnbXNEb2t3b2NTdnNIU2xQR2ZpX2w4eURtNlRwZHhxelE4QVVKYXJob2IxMjVucWJmaWZNMXF0SE5EMjFMOUFiUG9rTUlhRjFxRXdvbmNyY0lZNC01SUlDMW5JRzRuNTNveC1rUXJK?oc=5",
+      "headline": "[RUMOUR] GTA 6 Has Reportedly Made $5.7 Billion in Just 40 Days - VICE"
     }
   ],
-  "topic_i": 0,
-  "slot_i": 19,
+  "topic_i": 4,
+  "slot_i": 20,
   "pexels_used": [
     "px268239",
     "px15936",
@@ -205,10 +213,12 @@
     "px47551",
     "px36503",
     "px2289",
-    "px32021"
+    "px32021",
+    "px91079",
+    "px224155",
+    "px338680"
   ],
   "made_slots": [
-    "2026-12-22-am",
     "2026-12-22-pm",
     "2026-12-23-am",
     "2026-12-23-pm",
@@ -227,6 +237,7 @@
     "2026-12-30-am",
     "2026-12-30-pm",
     "2026-12-31-am",
-    "2026-12-31-pm"
+    "2026-12-31-pm",
+    "2027-01-01-am"
   ]
 }
