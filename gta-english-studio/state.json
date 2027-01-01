@@ -20,7 +20,8 @@
     "[REPORTED] GTA 6 records over 20 million daily active players during Christmas week - Report - Khel Now (Wed, 30 Dec 2026 08:08:00 GMT)",
     "[REPORTED] GTA 6 Actor Slammed For Calling Video Games 'Wasted Time' - SVG (Wed, 30 Dec 2026 23:00:00 GMT)",
     "[RUMOUR] Did the GTA 6 update make the relationship system harder? A dataminer says the decay timer was halved - Nacionale (Wed, 30 Dec 2026 18:53:48 GMT)",
-    "[RUMOUR] GTA 6 Has Reportedly Made $5.7 Billion in Just 40 Days - VICE"
+    "[RUMOUR] GTA 6 Has Reportedly Made $5.7 Billion in Just 40 Days - VICE",
+    "[RUMOUR] GTA 6 PC port could be weeks away as Q1 2027 begins and Take-Two trademarks SixM for online multiplayer - The Times of India (Fri, 01 Jan 2027 12:04:00 GMT)"
   ],
   "pending": {},
   "made": [
@@ -170,10 +171,17 @@
       "level": "RUMOUR",
       "source": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByVldzN3JnbXNEb2t3b2NTdnNIU2xQR2ZpX2w4eURtNlRwZHhxelE4QVVKYXJob2IxMjVucWJmaWZNMXF0SE5EMjFMOUFiUG9rTUlhRjFxRXdvbmNyY0lZNC01SUlDMW5JRzRuNTNveC1rUXJK?oc=5",
       "headline": "[RUMOUR] GTA 6 Has Reportedly Made $5.7 Billion in Just 40 Days - VICE"
+    },
+    {
+      "stamp": "20270101_1445",
+      "title": "GTA 6: PC Port Coming Weeks Away? Leak",
+      "level": "RUMOUR",
+      "source": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQR3NESW1rSzhOYmpkalc3a1Q0ZmJBTkxDeHFlVDRVT2N6M3NYaEsyT3AyNWJEWVlsa0RhQXpzQjVEMnNremZ4bVBIOFByQmdGaUdnMGdlZTlfU1k4VGotcm5qQnBCQlFCTmpsZmphT0tiaVBoOU1IVXV2Wl94ZG5ibU4taWw3elh2dmxwQUhmbHY5ZS15Zi1YSDBqc0IwSVV6VW0zTTRoYjFfVUtwQzY0TFppVmxKSC0xdmtWT2xrMkFDeXNwNFJLcTdSNlUxYm96anVGSm45M2VaSkpqNnFEN20wenUxMnFNVXo5dldjdGxHWmZlaktUSG9ELTY4Q3U0RjVDdVNMZ2tuTzAwVXdUS1BR0gGXAkFVX3lxTFBsV2xELW4zTV9KaVJGTXBmRXJ5TmZVWFRHNHhoSGZ0ZlMySmU0eEVKNEg1M2RuTjhpbE9FS0N1NXp5X2RnN0l3N3M2aFk5ZVJRUlFIMkcybE13Q25PLVFfZ251RlkyVGNHWG96VC12SEloeWNrdUtpaE4wdHZhT1NHT2lDNi15TzRwZzNrU2s1Yk5SbkRnRm0xV3ZaVW8ySm9mRHlOckdXYWtzVllaYV91bm40SWRwZ2FzQWQxTTBobDU4cUhMdGNEYTFLQWlCY3RIbjF1ZEszZUhsbklPN3V5Y3FCY0hrY3BrTTVmODBDa2NxU1BRM1lYQktjenQ1NG9aTEJGb0E3VkRhTmNtWFZ5cHN2TnVBdw?oc=5",
+      "headline": "[RUMOUR] GTA 6 PC port could be weeks away as Q1 2027 begins and Take-Two trademarks SixM for online multiplayer - The Times of India (Fri, 01 Jan 2027 12:04:00 GMT)"
     }
   ],
   "topic_i": 4,
-  "slot_i": 20,
+  "slot_i": 21,
   "pexels_used": [
     "px268239",
     "px15936",
@@ -216,10 +224,11 @@
     "px32021",
     "px91079",
     "px224155",
-    "px338680"
+    "px338680",
+    "px202987",
+    "px253486"
   ],
   "made_slots": [
-    "2026-12-22-pm",
     "2026-12-23-am",
     "2026-12-23-pm",
     "2026-12-24-am",
@@ -238,6 +247,7 @@
     "2026-12-30-pm",
     "2026-12-31-am",
     "2026-12-31-pm",
-    "2027-01-01-am"
+    "2027-01-01-am",
+    "2027-01-01-pm"
   ]
 }
