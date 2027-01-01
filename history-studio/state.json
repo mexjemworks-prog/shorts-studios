@@ -45,7 +45,8 @@
     "Iron pillar of Delhi",
     "Rani ki Vav",
     "Xylospongium",
-    "Sarat Chandra Das"
+    "Sarat Chandra Das",
+    "Murud-Janjira"
   ],
   "pending": {
     "20261221_1831": {
@@ -126,9 +127,8 @@
       "file": "20261227_0628.mp4"
     }
   },
-  "posted_no": 19,
+  "posted_no": 20,
   "made_slots": [
-    "2026-12-22-am",
     "2026-12-22-pm",
     "2026-12-23-am",
     "2026-12-23-pm",
@@ -147,7 +147,8 @@
     "2026-12-30-am",
     "2026-12-30-pm",
     "2026-12-31-am",
-    "2026-12-31-pm"
+    "2026-12-31-pm",
+    "2027-01-01-am"
   ],
-  "tg_offset": 260827103
+  "tg_offset": 260827104
 }
