@@ -189,7 +189,7 @@ Pick the single most useful, newest story that fits today's topic. Rules:
 - "caption" = the SAME sentence written in Roman letters as Hindi/Hinglish (transliteration like "Yeh khabar bahut badi hai"), NEVER an English translation. Max 9 words, one key word in ALL CAPS.
 - "title" = under 60 characters, main keyword first (game name first), curious question style works best, in Hinglish (for example "BGMI Tournament Ka Winner Kaun?"). Never leave the title or description in plain English.@TITLE_RULE@
 - SEARCH WORDS: write the title, the first description sentence and the tags the way Indian gamers actually type searches on YouTube, in Roman letters (e.g. "gta 6 kab aayega", "gta 6 price in india", "gta 6 pc release date", "gta 6 lucia", "gta 6 map", "gta 6 news hindi"). Use the same main keyword (the exact game name + the subject, e.g. "GTA 6 PC release") in the title, in the first description sentence and in the first tag. Never add a keyword the story is not about.
-- "description" = 3-4 short sentences in Hinglish (Roman letters). Sentence 1 repeats the title's main keyword and says this is GTA news in Hindi (e.g. "GTA 6 PC release ki nayi khabar, Hindi mein."). Then the facts, then end with the question from scene 6. If the story is a rumour or leak, say so in the description too.
+- "description" = 3-4 short sentences in Hinglish (Roman letters). Sentence 1 repeats the title's main keyword and says this is GTA news in Hindi (e.g. "GTA 6 PC release ki nayi khabar, Hindi mein."). Then the facts, then end with the question from scene 6, then "Roz GTA 6 ki news Hindi mein - channel SUBSCRIBE karo!". If the story is a rumour or leak, say so in the description too.
 - "hashtags" = 4 hashtags: the exact game first (#GTA6 for GTA 6, else e.g. #GTA5 or #GTASanAndreas), then a Hindi one (e.g. #GTA6Hindi), then 2 specific to this story (e.g. #GTA6PC). No #Shorts (it is added later), no hashtags about other games.
 - "tags" = 10 to 12 YouTube search keywords people really type (lowercase, Roman Hinglish + English mix): first the main keyword, then 3-4 close variations people search (with "hindi", "kab", "kya", "news", "update", "release date", "price in india" where they fit the story), then the GTA name variations ("gta vi", "grand theft auto 6") only if the story is about GTA 6.
 - "visual" per scene: @VISUALS@
@@ -1060,7 +1060,7 @@ def tg(method, **kw):
 
 
 def send_for_approval(vid, item):
-    kb = {"inline_keyboard": [[{"text": "✅ Approve (uploads PRIVATE)", "callback_data": f"ok:{vid}"},
+    kb = {"inline_keyboard": [[{"text": f"✅ Approve (uploads {review.upload_privacy().upper()})", "callback_data": f"ok:{vid}"},
                                {"text": "❌ Reject", "callback_data": f"no:{vid}"}]]}
     v = item.get("meta", {}).get("verification", {})
     check = f"Story check: {v['level']} - {v.get('reason', '')}\n" if v.get("level") else ""
@@ -1118,7 +1118,7 @@ def handle(action, vid, chat, message):
                              f"{item['title']}\n\n{item['description']}")
         if item.get("publish_at"):
             say(chat, "Your topic's publish time has already passed, so it was uploaded PRIVATE instead.")
-        say(chat, f"Uploaded to YouTube as {privacy.upper()} - status: {review.PENDING}.\n"
+        say(chat, f"Uploaded to YouTube as {privacy.upper()} - status: {review.PENDING if privacy == 'private' else review.PUBLISHED}.\n"
                   f"Review / publish it in YouTube Studio: https://studio.youtube.com/video/{yt_id}/edit\n"
                   f"(The studio never makes it public by itself.)\n\n"
                   f"For Instagram + Facebook after review: save the video above and post it as a Reel with this caption:\n\n"
@@ -1308,9 +1308,14 @@ BRIEF = {}
 def make():
     if cloud.already_made(load_state()):
         return print("This slot's video was already made - nothing to do.")
-    global TOPIC, BRIEF
+    global TOPIC, BRIEF, BRIEF_FILE
     state = load_state()
     BRIEF = {}
+    slot_file = ROOT / "briefs" / (cloud.slot_name() + ".json")   # your topic for this exact slot, e.g. briefs/2027-01-02-b.json
+    if slot_file.exists():
+        BRIEF_FILE = slot_file
+    else:
+        BRIEF_FILE = ROOT / "next_topic.json"
     if BRIEF_FILE.exists():
         try:
             BRIEF = json.loads(BRIEF_FILE.read_text(encoding="utf-8"))

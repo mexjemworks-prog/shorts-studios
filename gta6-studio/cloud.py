@@ -19,7 +19,7 @@ IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 def slot_name():
     """'2026-12-22-am' / '-pm' in India time, so the backup schedules never make a second video for the same slot."""
     now = datetime.datetime.now(IST)
-    return now.strftime("%Y-%m-%d-") + ("am" if now.hour < 15 else "pm")
+    return now.strftime("%Y-%m-%d-") + ("a" if now.hour < 12 else "b" if now.hour < 16 else "c")   # ~10:30 / 1:30 / 7 PM
 
 
 def already_made(state):

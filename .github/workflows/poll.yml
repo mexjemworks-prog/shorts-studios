@@ -24,6 +24,7 @@ jobs:
     env:
       GTA_ENV: ${{ secrets.GTA_ENV }}
       GTA_YT_TOKEN: ${{ secrets.GTA_YT_TOKEN }}
+      GTA_UPLOAD_PRIVACY: public
       GH_TOKEN: ${{ github.token }}
       PYTHONUNBUFFERED: "1"
     steps:

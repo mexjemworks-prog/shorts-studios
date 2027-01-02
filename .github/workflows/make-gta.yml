@@ -1,10 +1,12 @@
 name: Make GTA video
 on:
   schedule:
-    - cron: "27 4 * * *"      # ~10:00 AM India time (GitHub can start it a bit late)
-    - cron: "27 5 * * *"      # backup ~11 AM: does nothing if the morning video was already made
-    - cron: "27 11 * * *"     # ~5:00 PM India time
-    - cron: "27 12 * * *"     # backup ~6 PM
+    - cron: "5 4 * * *"       # ~9:35 AM India -> video by ~10:30 (GitHub starts ~45 min late)
+    - cron: "5 5 * * *"       # backup ~10:35 AM: does nothing if that slot's video was already made
+    - cron: "5 7 * * *"       # ~12:35 PM -> video by ~1:30 PM
+    - cron: "5 8 * * *"       # backup ~1:35 PM
+    - cron: "35 11 * * *"     # ~5:05 PM -> video by ~6 PM, goes public at 7 PM
+    - cron: "35 12 * * *"     # backup ~6:05 PM
   workflow_dispatch:          # "Run workflow" button = make one now
 concurrency:
   group: gta
@@ -22,6 +24,7 @@ jobs:
     env:
       GTA_ENV: ${{ secrets.GTA_ENV }}
       GTA_YT_TOKEN: ${{ secrets.GTA_YT_TOKEN }}
+      GTA_UPLOAD_PRIVACY: public      # you asked: Approve = goes PUBLIC (or at your topic's time)
       FONT_PATH: /usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf
       PYTHONUNBUFFERED: "1"
     steps:
