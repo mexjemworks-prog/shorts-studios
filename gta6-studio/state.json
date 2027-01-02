@@ -48,7 +48,8 @@
     "[REPORTED] GTA Online Drops Surprise December 30 Update To Celebrate New Year's - OpenCritic (Wed, 30 Dec 2026 23:59:32 GMT)",
     "[RUMOUR] GTA 6 PC port leak suggests new release could be just weeks away as online mode gets fresh update - GAMINGbible (Fri, 01 Jan 2027 10:00:03 GMT)",
     "[RUMOUR] Take-Two CEO sets CES 2027 keynote appearance, and fans think it's GTA 6 PC port - Sportskeeda (Fri, 01 Jan 2027 17:37:00 GMT)",
-    "[REPORTED] GTA 6 PC & Online hopes surge as Take-Two CEO joins Geoff Keighley at CES 2027: What to expect - The Times of India"
+    "[REPORTED] GTA 6 PC & Online hopes surge as Take-Two CEO joins Geoff Keighley at CES 2027: What to expect - The Times of India",
+    "Here’s An Early Look At GTA VI With Hidden “Reduce Vignetting” Setting Enabled"
   ],
   "pending": {
     "20261224_1207": {
@@ -640,12 +641,13 @@
     "px1191",
     "px203100",
     "px4569",
-    "px233983"
+    "px233983",
+    "px185864",
+    "px190486"
   ],
   "slot_i": 34,
-  "tg_offset": 392350145,
+  "tg_offset": 392350146,
   "made_slots": [
-    "2026-12-24-pm",
     "2026-12-25-am",
     "2026-12-25-am",
     "2026-12-25-pm",
@@ -664,7 +666,8 @@
     "2027-01-01-am",
     "2027-01-01-pm",
     "2027-01-02-a",
-    "2027-01-02-b"
+    "2027-01-02-b",
+    "2027-01-02-c"
   ],
   "uploaded": {
     "20261222_0907": "72L_Q7TU-rU",
@@ -687,7 +690,8 @@
     "20261231_0522": "g7YWkkT_vQg",
     "20270101_1200": "nRdunhlNa-8",
     "20270102_0453": "ctNaSxjIhk0",
-    "20270102_0750": "ufboDVWDD7o"
+    "20270102_0750": "ufboDVWDD7o",
+    "20270102_1207": "itZgIKwsD7s"
   },
   "uploaded_hashes": {
     "72L_Q7TU-rU": "540788e2654cbf487ae564343fee8cc361b431d9c2dfdb78b0381d0a03bffa68",
@@ -710,6 +714,7 @@
     "g7YWkkT_vQg": "4f378982a9fd44fcad27b95ccd086bb9f459ae3b9808a2b1b51589503718a2a5",
     "nRdunhlNa-8": "12201979ec92a4658768af205dc7a048623fa1b063cb1d73dd54ff78275fe355",
     "ctNaSxjIhk0": "b2a2f9744242b175ed21749418fd04e6ccdfa37acec4f4392b5a3699c823d8d0",
-    "ufboDVWDD7o": "a460c3800a322d8fff2f21843519f88fe839439c45a4caf98aed7e4b4183f207"
+    "ufboDVWDD7o": "a460c3800a322d8fff2f21843519f88fe839439c45a4caf98aed7e4b4183f207",
+    "itZgIKwsD7s": "172a6cdd5293f0e357daeee51722de2c00fd2a375c22122040952c0e2373e319"
   }
 }

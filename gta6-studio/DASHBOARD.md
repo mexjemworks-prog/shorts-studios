@@ -1,11 +1,12 @@
 # GTA 6 Hinglish Daily - studio dashboard
 
-Updated 2027-01-02T17:21:52+05:30 (India time). Uploads are **private**; the studio never publishes on its own.
+Updated 2027-01-02T18:00:11+05:30 (India time). Uploads are **private**; the studio never publishes on its own.
 
-🟢 Published: **2** · 🟡 SEO Review Pending: **18** · 🔵 Scheduled: **1**
+🔵 Scheduled: **2** · 🟢 Published: **2** · 🟡 SEO Review Pending: **18**
 
 | Uploaded | Status | Title | Video | Story check | Main source |
 |---|---|---|---|---|---|
+| 2027-01-02 18:00 | 🔵 Scheduled (2027-01-02T13:30:00Z) | GTA 6 Mein Yellow Filter Band Hoga? | [itZgIKwsD7s](https://studio.youtube.com/video/itZgIKwsD7s/edit) | REPORTED | [TwistedVoxel](https://news.google.com/rss/articles/CBMijgFBVV95cUxNZzRzcHpMSHUwVnNTZTJuRlJreENXb2UwUEZvQ0lhU3U3MVJyNHJhQmxmanlFUndzZnJIU2NIT3BLd01IbzdRdTE4bl9kVXFoeFJ3VXlYVnladlVmTjhmalV6TjgtSjdtMC16eUJ0WjFPY0Z6a3lfclh1WkxiSUxXSTdobDZJTjRndERiekZR?oc=5) |
 | 2027-01-02 13:49 | 🟢 Published | GTA 6 Mein PC Launch? CES 2027 Big Update! | [ufboDVWDD7o](https://studio.youtube.com/video/ufboDVWDD7o/edit) | REPORTED | [The Times of India](https://news.google.com/rss/articles/CBMi0gJBVV95cUxNX2t6R0ZZRTlLMktsU0ozWVJEb2JmaS1zbWUwbTZVNXJNZ1ZMZ0p2cXAwUjdfZHF1dFlhNXFEeDVzd2ZMY2dQaDI5VGNIYWlUVWRoUHcxRENzcjdDZ1JycUw0TXI1Z3Y1M0dqRlR5Z0tqeFBUZEx5TXhWLVZ1LVdjd3dwRDh0OENiMkxvSG5zWjFXUUFfa3BDZ2ZaR0s4T0JSbVBMU3Y5OC1uS3YwSFBkSnNqSU1HbV9hOFp2WG00cTBib29fZ3Nram91bHAwYVBIbENNN29ZaTBnUGtxYVpxLXpYSGhLcVRJRWdtSUtNX084THJsS3o2ZDUzZFlrM2FnTURLM1d5SE5ibFYyOFg1QTVlTm4tbmVxdjZKaWhac3VTYXpKTmVldWFfV1JSalJBVTVEdVlqeGszQko4alMzR0FXaGVnZGZYWVNjYVdocURnUdIBhwJBVV95cUxNNDNEOWs1ODlLSTZVNzVhLVZUNlNUVl9QMlJQeTg1TlN3ekl5N010Slkxc2h1Ni1CdEdLVmtuRDVNR1Qxc284M0R3ZkNId1JHSzd1N0RtX2tqb2ZmLS0zYWl4cDhUNXF6MTRyQmZpZ3pfVzZ5WXpkWEFsRTV2dDdoT3FneDEtV3BIQUkxNEFzX3V4YW4xWEQ5dzUxRlVwVGhkelc1cVdSczJwUkVjc3liSzRoVk1KUUt4WVp5bGRoeGNUa1lsclpQbzA3Z2ZZVzB6OFphNmJHclUzUFJ0UWVKay0tMFh3YVVtNjI3ZDJfZDM2a3dRMmZHZWk3cTkzSlhtaEdiVk9hUQ?oc=5) |
 | 2027-01-02 10:30 | 🟢 Published | GTA 6 PC Port Rumour? 7 January CES Update! | [ctNaSxjIhk0](https://studio.youtube.com/video/ctNaSxjIhk0/edit) | REPORTED | [Notebookcheck](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTGpKcWtqQzlqV3dJR0ktaGhvUDk0NEFpMm5MMF9HLXQ2RU40bmJKWUJXUVM0eU5VcXo2YWlPWUNjaWZWYXJqVDlsYS1hZWVvZzdtekNhTXdSWkxvanBqRW1XcHpXVEROR01EckRkbG1ySFdMUUZrSHJVWFBsN3o1OHR0N09hbDQ5OWNVT2RKVVlKMElxY0xUWUhWWlJ5THNHR0Y1WTFTV2VYSmM4cFBVYUtSNmdlRXBZUE5CMw?oc=5) |
 | 2027-01-01 18:05 | 🟡 SEO Review Pending | GTA 6 PC Release Leak: Kuch Hafte Mein? | [nRdunhlNa-8](https://studio.youtube.com/video/nRdunhlNa-8/edit) | RUMOUR | [GAMINGbible](https://news.google.com/rss/articles/CBMihgFBVV95cUxObjhXbUhQV0R5R2FjdW5NemZXMmViXzBiZTJIUzBnMlAxemJMQzBaNlE1RmFlT2hId2pQY0ZDWmpBSExIdkxCU2NjV2Y3WmdRQXk5UWMwS2pMeU4wLXZCeEVKWFBYYjBQa3FtbVhuMDFsT2huaWZwMVZoZGhGRnVCdUowTHBQZw?oc=5) |
