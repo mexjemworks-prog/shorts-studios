@@ -48,7 +48,8 @@
     "Sarat Chandra Das",
     "Murud-Janjira",
     "Dancing plague of 1518",
-    "Kumbhalgarh"
+    "Kumbhalgarh",
+    "Daulatabad Fort"
   ],
   "pending": {
     "20261221_1831": {
@@ -129,9 +130,8 @@
       "file": "20261227_0628.mp4"
     }
   },
-  "posted_no": 22,
+  "posted_no": 23,
   "made_slots": [
-    "2026-12-23-pm",
     "2026-12-24-am",
     "2026-12-24-pm",
     "2026-12-25-am",
@@ -150,7 +150,8 @@
     "2026-12-31-pm",
     "2027-01-01-am",
     "2027-01-01-pm",
-    "2027-01-02-am"
+    "2027-01-02-am",
+    "2027-01-02-pm"
   ],
-  "tg_offset": 260827107
+  "tg_offset": 260827108
 }
