@@ -21,7 +21,8 @@
     "[REPORTED] GTA 6 Actor Slammed For Calling Video Games 'Wasted Time' - SVG (Wed, 30 Dec 2026 23:00:00 GMT)",
     "[RUMOUR] Did the GTA 6 update make the relationship system harder? A dataminer says the decay timer was halved - Nacionale (Wed, 30 Dec 2026 18:53:48 GMT)",
     "[RUMOUR] GTA 6 Has Reportedly Made $5.7 Billion in Just 40 Days - VICE",
-    "[RUMOUR] GTA 6 PC port could be weeks away as Q1 2027 begins and Take-Two trademarks SixM for online multiplayer - The Times of India (Fri, 01 Jan 2027 12:04:00 GMT)"
+    "[RUMOUR] GTA 6 PC port could be weeks away as Q1 2027 begins and Take-Two trademarks SixM for online multiplayer - The Times of India (Fri, 01 Jan 2027 12:04:00 GMT)",
+    "[RUMOUR] GTA 6 PC port leak suggests new release could be just weeks away as online mode gets fresh update - GAMINGbible"
   ],
   "pending": {},
   "made": [
@@ -178,10 +179,17 @@
       "level": "RUMOUR",
       "source": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQR3NESW1rSzhOYmpkalc3a1Q0ZmJBTkxDeHFlVDRVT2N6M3NYaEsyT3AyNWJEWVlsa0RhQXpzQjVEMnNremZ4bVBIOFByQmdGaUdnMGdlZTlfU1k4VGotcm5qQnBCQlFCTmpsZmphT0tiaVBoOU1IVXV2Wl94ZG5ibU4taWw3elh2dmxwQUhmbHY5ZS15Zi1YSDBqc0IwSVV6VW0zTTRoYjFfVUtwQzY0TFppVmxKSC0xdmtWT2xrMkFDeXNwNFJLcTdSNlUxYm96anVGSm45M2VaSkpqNnFEN20wenUxMnFNVXo5dldjdGxHWmZlaktUSG9ELTY4Q3U0RjVDdVNMZ2tuTzAwVXdUS1BR0gGXAkFVX3lxTFBsV2xELW4zTV9KaVJGTXBmRXJ5TmZVWFRHNHhoSGZ0ZlMySmU0eEVKNEg1M2RuTjhpbE9FS0N1NXp5X2RnN0l3N3M2aFk5ZVJRUlFIMkcybE13Q25PLVFfZ251RlkyVGNHWG96VC12SEloeWNrdUtpaE4wdHZhT1NHT2lDNi15TzRwZzNrU2s1Yk5SbkRnRm0xV3ZaVW8ySm9mRHlOckdXYWtzVllaYV91bm40SWRwZ2FzQWQxTTBobDU4cUhMdGNEYTFLQWlCY3RIbjF1ZEszZUhsbklPN3V5Y3FCY0hrY3BrTTVmODBDa2NxU1BRM1lYQktjenQ1NG9aTEJGb0E3VkRhTmNtWFZ5cHN2TnVBdw?oc=5",
       "headline": "[RUMOUR] GTA 6 PC port could be weeks away as Q1 2027 begins and Take-Two trademarks SixM for online multiplayer - The Times of India (Fri, 01 Jan 2027 12:04:00 GMT)"
+    },
+    {
+      "stamp": "20270102_0740",
+      "title": "GTA 6 PC Port Leak: Coming In Weeks?",
+      "level": "RUMOUR",
+      "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObjhXbUhQV0R5R2FjdW5NemZXMmViXzBiZTJIUzBnMlAxemJMQzBaNlE1RmFlT2hId2pQY0ZDWmpBSExIdkxCU2NjV2Y3WmdRQXk5UWMwS2pMeU4wLXZCeEVKWFBYYjBQa3FtbVhuMDFsT2huaWZwMVZoZGhGRnVCdUowTHBQZw?oc=5",
+      "headline": "[RUMOUR] GTA 6 PC port leak suggests new release could be just weeks away as online mode gets fresh update - GAMINGbible"
     }
   ],
   "topic_i": 4,
-  "slot_i": 21,
+  "slot_i": 22,
   "pexels_used": [
     "px268239",
     "px15936",
@@ -226,10 +234,11 @@
     "px224155",
     "px338680",
     "px202987",
-    "px253486"
+    "px253486",
+    "px26537",
+    "px21985"
   ],
   "made_slots": [
-    "2026-12-23-am",
     "2026-12-23-pm",
     "2026-12-24-am",
     "2026-12-24-pm",
@@ -248,6 +257,7 @@
     "2026-12-31-am",
     "2026-12-31-pm",
     "2027-01-01-am",
-    "2027-01-01-pm"
+    "2027-01-01-pm",
+    "2027-01-02-am"
   ]
 }
