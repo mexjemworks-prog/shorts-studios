@@ -47,7 +47,8 @@
     "Xylospongium",
     "Sarat Chandra Das",
     "Murud-Janjira",
-    "Dancing plague of 1518"
+    "Dancing plague of 1518",
+    "Kumbhalgarh"
   ],
   "pending": {
     "20261221_1831": {
@@ -128,9 +129,8 @@
       "file": "20261227_0628.mp4"
     }
   },
-  "posted_no": 21,
+  "posted_no": 22,
   "made_slots": [
-    "2026-12-23-am",
     "2026-12-23-pm",
     "2026-12-24-am",
     "2026-12-24-pm",
@@ -149,7 +149,8 @@
     "2026-12-31-am",
     "2026-12-31-pm",
     "2027-01-01-am",
-    "2027-01-01-pm"
+    "2027-01-01-pm",
+    "2027-01-02-am"
   ],
-  "tg_offset": 260827106
+  "tg_offset": 260827107
 }
