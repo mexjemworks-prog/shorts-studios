@@ -46,7 +46,8 @@
     "[REPORTED] GTA 6 Actor Slammed For Calling Video Games 'Wasted Time' - SVG (Wed, 30 Dec 2026 23:00:00 GMT)",
     "[RUMOUR] GTA 6's Latest Update Has Made The Game Even Harder, Players Report - ScreenRant (Thu, 31 Dec 2026 10:34:46 GMT)",
     "[REPORTED] GTA Online Drops Surprise December 30 Update To Celebrate New Year's - OpenCritic (Wed, 30 Dec 2026 23:59:32 GMT)",
-    "[RUMOUR] GTA 6 PC port leak suggests new release could be just weeks away as online mode gets fresh update - GAMINGbible (Fri, 01 Jan 2027 10:00:03 GMT)"
+    "[RUMOUR] GTA 6 PC port leak suggests new release could be just weeks away as online mode gets fresh update - GAMINGbible (Fri, 01 Jan 2027 10:00:03 GMT)",
+    "[RUMOUR] Take-Two CEO sets CES 2027 keynote appearance, and fans think it's GTA 6 PC port - Sportskeeda (Fri, 01 Jan 2027 17:37:00 GMT)"
   ],
   "pending": {
     "20261224_1207": {
@@ -633,12 +634,14 @@
     "px181093",
     "px41188",
     "px167329",
-    "px21118"
+    "px21118",
+    "px47802",
+    "px1191",
+    "px203100"
   ],
   "slot_i": 33,
-  "tg_offset": 392350143,
+  "tg_offset": 392350144,
   "made_slots": [
-    "2026-12-24-am",
     "2026-12-24-pm",
     "2026-12-24-pm",
     "2026-12-25-am",
@@ -657,7 +660,8 @@
     "2026-12-31-am",
     "2026-12-31-pm",
     "2027-01-01-am",
-    "2027-01-01-pm"
+    "2027-01-01-pm",
+    "2027-01-02-a"
   ],
   "uploaded": {
     "20261222_0907": "72L_Q7TU-rU",
@@ -678,7 +682,8 @@
     "20261229_1202": "AYQnFiTSeY8",
     "20261230_1201": "AyI2RhZ1LKI",
     "20261231_0522": "g7YWkkT_vQg",
-    "20270101_1200": "nRdunhlNa-8"
+    "20270101_1200": "nRdunhlNa-8",
+    "20270102_0453": "ctNaSxjIhk0"
   },
   "uploaded_hashes": {
     "72L_Q7TU-rU": "540788e2654cbf487ae564343fee8cc361b431d9c2dfdb78b0381d0a03bffa68",
@@ -699,6 +704,7 @@
     "AYQnFiTSeY8": "cca7f8e272fefaee18e565cb771312655b54ed10ebf8a62aa7ecade540bf8da6",
     "AyI2RhZ1LKI": "22c66664bef316d8a767658b61115431bf9fae5dc0af1c553d37cf3850b8f015",
     "g7YWkkT_vQg": "4f378982a9fd44fcad27b95ccd086bb9f459ae3b9808a2b1b51589503718a2a5",
-    "nRdunhlNa-8": "12201979ec92a4658768af205dc7a048623fa1b063cb1d73dd54ff78275fe355"
+    "nRdunhlNa-8": "12201979ec92a4658768af205dc7a048623fa1b063cb1d73dd54ff78275fe355",
+    "ctNaSxjIhk0": "b2a2f9744242b175ed21749418fd04e6ccdfa37acec4f4392b5a3699c823d8d0"
   }
 }

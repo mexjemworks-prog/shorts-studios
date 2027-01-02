@@ -1,11 +1,12 @@
 # GTA 6 Hinglish Daily - studio dashboard
 
-Updated 2027-01-02T09:57:13+05:30 (India time). Uploads are **private**; the studio never publishes on its own.
+Updated 2027-01-02T10:30:12+05:30 (India time). Uploads are **private**; the studio never publishes on its own.
 
-🟡 SEO Review Pending: **18** · 🔵 Scheduled: **1**
+🟢 Published: **1** · 🟡 SEO Review Pending: **18** · 🔵 Scheduled: **1**
 
 | Uploaded | Status | Title | Video | Story check | Main source |
 |---|---|---|---|---|---|
+| 2027-01-02 10:30 | 🟢 Published | GTA 6 PC Port Rumour? 7 January CES Update! | [ctNaSxjIhk0](https://studio.youtube.com/video/ctNaSxjIhk0/edit) | REPORTED | [Notebookcheck](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTGpKcWtqQzlqV3dJR0ktaGhvUDk0NEFpMm5MMF9HLXQ2RU40bmJKWUJXUVM0eU5VcXo2YWlPWUNjaWZWYXJqVDlsYS1hZWVvZzdtekNhTXdSWkxvanBqRW1XcHpXVEROR01EckRkbG1ySFdMUUZrSHJVWFBsN3o1OHR0N09hbDQ5OWNVT2RKVVlKMElxY0xUWUhWWlJ5THNHR0Y1WTFTV2VYSmM4cFBVYUtSNmdlRXBZUE5CMw?oc=5) |
 | 2027-01-01 18:05 | 🟡 SEO Review Pending | GTA 6 PC Release Leak: Kuch Hafte Mein? | [nRdunhlNa-8](https://studio.youtube.com/video/nRdunhlNa-8/edit) | RUMOUR | [GAMINGbible](https://news.google.com/rss/articles/CBMihgFBVV95cUxObjhXbUhQV0R5R2FjdW5NemZXMmViXzBiZTJIUzBnMlAxemJMQzBaNlE1RmFlT2hId2pQY0ZDWmpBSExIdkxCU2NjV2Y3WmdRQXk5UWMwS2pMeU4wLXZCeEVKWFBYYjBQa3FtbVhuMDFsT2huaWZwMVZoZGhGRnVCdUowTHBQZw?oc=5) |
 | 2026-12-31 10:57 | 🟡 SEO Review Pending | GTA 6 Mein Actor Controversy? Games Timepass? | [g7YWkkT_vQg](https://studio.youtube.com/video/g7YWkkT_vQg/edit) | REPORTED | [SVG](https://news.google.com/rss/articles/CBMiigFBVV95cUxOa0hCckFoM2U4cmxGcG95SFB6bjJ1cHUxR1dHOW9vc0dQMjdfcUV0djhrUW0zUmQxclowMFo4bGk3amRhY0JWZV9OaTNNbFNuRUtLRVIzQU85UjJDUHF4Ui0wVmdBUVVCNnYzbVpfUTRFX0xaTTJTc0Z0bnBvVk9fTEFGOHYxTkRyVkE?oc=5) |
 | 2026-12-30 17:42 | 🟡 SEO Review Pending | GTA 6 Mein 20 Million Players? Christmas Record Update! | [AyI2RhZ1LKI](https://studio.youtube.com/video/AyI2RhZ1LKI/edit) | REPORTED | [Khel Now](https://news.google.com/rss/articles/CBMie0FVX3lxTE96bU9fLUx2dUYteVlKZnFuek85dlVnOFkxbXVwZG5Gd29JamNjWHg2aktnN2FlQ0Z2YnNsNzBLUnpCV3dqamEwYmZmdTdYeGlucF84M1h4M2tmclNQR0hDQzJqY3pBWl91dmVJdHRIY1J6VnlQb1JBWmN5Yw?oc=5) |
